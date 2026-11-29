@@ -1,0 +1,81 @@
+rent|/rent/|n,v|tiền thuê; thuê|We rent a small apartment near my office.|Chúng tôi thuê một căn hộ nhỏ gần văn phòng tôi.
+lease|/liːs/|n|hợp đồng thuê|The office lease ends in March.|Hợp đồng thuê văn phòng hết hạn vào tháng Ba.
+tenant|/ˈtenənt/|n|người thuê nhà|The tenant paid the rent on time.|Người thuê nhà đã trả tiền thuê đúng hạn.
+landlord|/ˈlændlɔːd/|n|chủ nhà|Call the landlord if the water leaks.|Hãy gọi chủ nhà nếu bị rò nước.
+property|/ˈprɒpəti/|n|bất động sản, tài sản|This property is close to a good school.|Bất động sản này gần một trường học tốt.
+renovate|/ˈrenəveɪt/|v|cải tạo, sửa sang|They are renovating the lobby this month.|Họ đang cải tạo sảnh trong tháng này.
+utility|/juːˈtɪləti/|n|tiện ích (điện, nước)|Utilities are included in the rent.|Tiền điện nước đã bao gồm trong tiền thuê.
+facility|/fəˈsɪləti/|n|cơ sở vật chất|The new facility has a gym and a cafeteria.|Cơ sở mới có phòng tập và nhà ăn.
+construction|/kənˈstrʌkʃn/|n|sự xây dựng|The road is closed for construction.|Con đường bị đóng để thi công.
+building|/ˈbɪldɪŋ/|n|tòa nhà|Our building has ten floors.|Tòa nhà của chúng tôi có mười tầng.
+entrance|/ˈentrəns/|n|lối vào|Please use the side entrance today.|Hôm nay vui lòng dùng lối vào bên hông.
+parking|/ˈpɑːkɪŋ/|n|bãi đỗ xe|Free parking is available for visitors.|Có chỗ đỗ xe miễn phí cho khách.
+neighborhood|/ˈneɪbəhʊd/|n|khu phố|It is a quiet neighborhood for families.|Đó là một khu phố yên tĩnh cho các gia đình.
+appliance|/əˈplaɪəns/|n|thiết bị gia dụng|The kitchen has new appliances.|Nhà bếp có các thiết bị gia dụng mới.
+furniture|/ˈfɜːnɪtʃə(r)/|n|đồ nội thất|We ordered new furniture for the meeting room.|Chúng tôi đã đặt nội thất mới cho phòng họp.
+health|/helθ/|n|sức khỏe|Good sleep is important for your health.|Ngủ đủ giấc rất quan trọng cho sức khỏe.
+clinic|/ˈklɪnɪk/|n|phòng khám|I took my son to the clinic this morning.|Sáng nay tôi đưa con trai đến phòng khám.
+prescription|/prɪˈskrɪpʃn/|n|đơn thuốc|You need a prescription for this medicine.|Bạn cần đơn thuốc để mua loại thuốc này.
+pharmacy|/ˈfɑːməsi/|n|hiệu thuốc|The pharmacy closes at 9 p.m.|Hiệu thuốc đóng cửa lúc 9 giờ tối.
+insurance|/ɪnˈʃʊərəns/|n|bảo hiểm|Does your insurance cover dental care?|Bảo hiểm của anh có chi trả nha khoa không?
+symptom|/ˈsɪmptəm/|n|triệu chứng|Fever is a common symptom of the flu.|Sốt là triệu chứng thường gặp của cúm.
+exercise|/ˈeksəsaɪz/|n,v|tập thể dục|I try to exercise three times a week.|Tôi cố gắng tập thể dục ba lần mỗi tuần.
+weather|/ˈweðə(r)/|n|thời tiết|The weather is perfect for a picnic.|Thời tiết rất lý tưởng cho một buổi dã ngoại.
+forecast|/ˈfɔːkɑːst/|n|dự báo|The forecast says it will rain tomorrow.|Dự báo nói ngày mai trời sẽ mưa.
+event|/ɪˈvent/|n|sự kiện|The company event starts at six.|Sự kiện của công ty bắt đầu lúc sáu giờ.
+organize|/ˈɔːɡənaɪz/|v|tổ chức|HR is organizing a team-building trip.|Phòng nhân sự đang tổ chức chuyến đi gắn kết đội.
+venue|/ˈvenjuː/|n|địa điểm tổ chức|The venue can hold 300 people.|Địa điểm có thể chứa 300 người.
+register|/ˈredʒɪstə(r)/|v|đăng ký|Please register for the workshop online.|Vui lòng đăng ký hội thảo trực tuyến.
+registration|/ˌredʒɪˈstreɪʃn/|n|sự đăng ký|Registration closes on Friday.|Việc đăng ký kết thúc vào thứ Sáu.
+ticket|/ˈtɪkɪt/|n|vé|I bought two tickets for the concert.|Tôi đã mua hai vé xem hòa nhạc.
+exhibition|/ˌeksɪˈbɪʃn/|n|triển lãm|We will show our products at the exhibition.|Chúng tôi sẽ trưng bày sản phẩm tại triển lãm.
+workshop|/ˈwɜːkʃɒp/|n|hội thảo thực hành; xưởng|The workshop teaches basic Excel skills.|Buổi hội thảo dạy các kỹ năng Excel cơ bản.
+seminar|/ˈsemɪnɑː(r)/|n|hội thảo chuyên đề|I attended a seminar on cybersecurity.|Tôi đã dự một hội thảo về an ninh mạng.
+speaker|/ˈspiːkə(r)/|n|diễn giả; loa|The guest speaker is from Singapore.|Diễn giả khách mời đến từ Singapore.
+award|/əˈwɔːd/|n,v|giải thưởng; trao giải|She won an award for best employee.|Cô ấy giành giải nhân viên xuất sắc nhất.
+celebrate|/ˈselɪbreɪt/|v|kỷ niệm, ăn mừng|We celebrated the company's tenth anniversary.|Chúng tôi đã kỷ niệm 10 năm thành lập công ty.
+anniversary|/ˌænɪˈvɜːsəri/|n|ngày kỷ niệm|Today is our wedding anniversary.|Hôm nay là kỷ niệm ngày cưới của chúng tôi.
+donate|/dəʊˈneɪt/|v|quyên góp|Employees donated books to a local school.|Nhân viên đã quyên góp sách cho một trường học địa phương.
+volunteer|/ˌvɒlənˈtɪə(r)/|n,v|tình nguyện viên; tình nguyện|I volunteered to help with the event.|Tôi đã tình nguyện giúp tổ chức sự kiện.
+community|/kəˈmjuːnəti/|n|cộng đồng|The company supports the local community.|Công ty hỗ trợ cộng đồng địa phương.
+policy|/ˈpɒləsi/|n|chính sách|Read the company policy on overtime.|Hãy đọc chính sách làm thêm giờ của công ty.
+permission|/pəˈmɪʃn/|n|sự cho phép|You need permission to enter the server room.|Bạn cần được phép mới vào được phòng máy chủ.
+allow|/əˈlaʊ/|v|cho phép|Smoking is not allowed in the building.|Không được phép hút thuốc trong tòa nhà.
+require|/rɪˈkwaɪə(r)/|v|yêu cầu, đòi hỏi|This job requires good English.|Công việc này đòi hỏi tiếng Anh tốt.
+comply|/kəmˈplaɪ/|v|tuân thủ|All products must comply with safety standards.|Mọi sản phẩm phải tuân thủ tiêu chuẩn an toàn.
+standard|/ˈstændəd/|n,adj|tiêu chuẩn|Our products meet international standards.|Sản phẩm của chúng tôi đạt tiêu chuẩn quốc tế.
+effective|/ɪˈfektɪv/|adj|có hiệu lực; hiệu quả|The new rule is effective from January 1.|Quy định mới có hiệu lực từ ngày 1 tháng Một.
+temporary|/ˈtemprəri/|adj|tạm thời|This is only a temporary solution.|Đây chỉ là giải pháp tạm thời.
+permanent|/ˈpɜːmənənt/|adj|lâu dài, cố định|He got a permanent contract after six months.|Anh ấy có hợp đồng dài hạn sau sáu tháng.
+recently|/ˈriːsntli/|adv|gần đây|I recently changed my phone number.|Gần đây tôi đã đổi số điện thoại.
+currently|/ˈkʌrəntli/|adv|hiện tại|I am currently working as an IT officer.|Hiện tôi đang làm nhân viên IT.
+immediately|/ɪˈmiːdiətli/|adv|ngay lập tức|Please call me immediately if the server goes down.|Vui lòng gọi tôi ngay nếu máy chủ bị sập.
+approximately|/əˈprɒksɪmətli/|adv|khoảng chừng|The trip takes approximately two hours.|Chuyến đi mất khoảng hai giờ.
+regularly|/ˈreɡjələli/|adv|thường xuyên, đều đặn|We back up the database regularly.|Chúng tôi sao lưu cơ sở dữ liệu thường xuyên.
+frequently|/ˈfriːkwəntli/|adv|thường xuyên|This question is frequently asked by new staff.|Câu hỏi này thường được nhân viên mới hỏi.
+carefully|/ˈkeəfəli/|adv|cẩn thận|Read the instructions carefully.|Hãy đọc kỹ hướng dẫn.
+quickly|/ˈkwɪkli/|adv|nhanh chóng|The team quickly solved the problem.|Nhóm đã nhanh chóng giải quyết vấn đề.
+finally|/ˈfaɪnəli/|adv|cuối cùng|The parts finally arrived this afternoon.|Cuối cùng chiều nay linh kiện cũng đến.
+already|/ɔːlˈredi/|adv|đã (rồi)|I have already sent the email.|Tôi đã gửi email rồi.
+still|/stɪl/|adv|vẫn|The printer is still not working.|Máy in vẫn không hoạt động.
+yet|/jet/|adv|chưa (câu phủ định/hỏi)|Have you received the invoice yet?|Anh đã nhận được hóa đơn chưa?
+however|/haʊˈevə(r)/|adv|tuy nhiên|The plan is good; however, it is expensive.|Kế hoạch tốt; tuy nhiên, nó tốn kém.
+therefore|/ˈðeəfɔː(r)/|adv|vì vậy|The server is old; therefore, we must replace it.|Máy chủ đã cũ; vì vậy, chúng ta phải thay nó.
+although|/ɔːlˈðəʊ/|conj|mặc dù|Although it was late, he finished the report.|Mặc dù đã muộn, anh ấy vẫn hoàn thành báo cáo.
+unless|/ənˈles/|conj|trừ khi|Don't restart the server unless I tell you.|Đừng khởi động lại máy chủ trừ khi tôi bảo.
+instead|/ɪnˈsted/|adv|thay vào đó|Let's meet online instead.|Thay vào đó, hãy họp trực tuyến.
+despite|/dɪˈspaɪt/|prep|mặc dù, bất chấp|Despite the rain, everyone came on time.|Bất chấp trời mưa, mọi người đều đến đúng giờ.
+according to|/əˈkɔːdɪŋ tə/|prep|theo như|According to the report, sales went up.|Theo báo cáo, doanh số đã tăng.
+due to|/ˈdjuː tə/|prep|do, bởi vì|The event was canceled due to the storm.|Sự kiện bị hủy do cơn bão.
+in charge of|/ɪn tʃɑːdʒ əv/|phr|phụ trách|I am in charge of the ERP system.|Tôi phụ trách hệ thống ERP.
+look forward to|/lʊk ˈfɔːwəd tə/|phr|mong chờ|I look forward to hearing from you.|Tôi mong sớm nhận được phản hồi của anh.
+take place|/teɪk pleɪs/|phr|diễn ra|The meeting will take place in Room 3.|Cuộc họp sẽ diễn ra ở Phòng 3.
+set up|/set ʌp/|phr|thiết lập, lắp đặt|Can you set up the projector for the meeting?|Anh có thể lắp máy chiếu cho cuộc họp không?
+fill out|/fɪl aʊt/|phr|điền (biểu mẫu)|Please fill out the leave request form.|Vui lòng điền đơn xin nghỉ phép.
+turn in|/tɜːn ɪn/|phr|nộp|Turn in your report by five o'clock.|Hãy nộp báo cáo trước năm giờ.
+run out of|/rʌn aʊt əv/|phr|hết, cạn|We often run out of printer paper.|Chúng tôi hay bị hết giấy in.
+deal with|/diːl wɪð/|phr|giải quyết, xử lý|I deal with computer problems every day.|Ngày nào tôi cũng xử lý các sự cố máy tính.
+carry out|/ˈkæri aʊt/|phr|thực hiện|The team carried out a safety check.|Nhóm đã thực hiện kiểm tra an toàn.
+find out|/faɪnd aʊt/|phr|tìm ra, phát hiện|I need to find out why the system is slow.|Tôi cần tìm ra lý do hệ thống chậm.
+pick up|/pɪk ʌp/|phr|đón; nhặt lên|I pick up my kids from school at five.|Tôi đón các con ở trường lúc năm giờ.
+drop off|/drɒp ɒf/|phr|đưa đến, thả xuống|I drop off my daughter at kindergarten every morning.|Mỗi sáng tôi đưa con gái đến trường mẫu giáo.

@@ -1,0 +1,60 @@
+introduce|/ˌɪntrəˈdjuːs/|v|giới thiệu|Let me introduce myself.|Cho phép tôi tự giới thiệu.
+background|/ˈbækɡraʊnd/|n|nền tảng, lý lịch|I have a background in IT and administration.|Tôi có nền tảng về IT và hành chính.
+strength|/streŋθ/|n|điểm mạnh|My main strength is solving problems.|Điểm mạnh chính của tôi là giải quyết vấn đề.
+weakness|/ˈwiːknəs/|n|điểm yếu|My weakness is public speaking, but I am improving.|Điểm yếu của tôi là nói trước đám đông, nhưng tôi đang cải thiện.
+motivated|/ˈməʊtɪveɪtɪd/|adj|có động lực|I am highly motivated to learn new things.|Tôi rất có động lực học điều mới.
+passionate|/ˈpæʃənət/|adj|đam mê|I am passionate about building useful tools.|Tôi đam mê xây dựng các công cụ hữu ích.
+hardworking|/ˌhɑːdˈwɜːkɪŋ/|adj|chăm chỉ|My boss says I am hardworking and reliable.|Sếp nói tôi chăm chỉ và đáng tin cậy.
+detail-oriented|/ˈdiːteɪl ˈɔːrientɪd/|adj|chú ý đến chi tiết|I am detail-oriented when I check data.|Tôi rất chú ý đến chi tiết khi kiểm tra dữ liệu.
+team player|/tiːm ˈpleɪə(r)/|n|người làm việc nhóm tốt|I am a team player and I like to help others.|Tôi làm việc nhóm tốt và thích giúp đỡ người khác.
+independently|/ˌɪndɪˈpendəntli/|adv|một cách độc lập|I can work independently with little supervision.|Tôi có thể làm việc độc lập mà không cần giám sát nhiều.
+responsibility|/rɪˌspɒnsəˈbɪləti/|n|trách nhiệm|My main responsibility is to keep the systems running.|Trách nhiệm chính của tôi là giữ hệ thống vận hành ổn định.
+accomplishment|/əˈkʌmplɪʃmənt/|n|thành tích|My biggest accomplishment was automating our reports.|Thành tích lớn nhất của tôi là tự động hóa báo cáo.
+handle pressure|/ˈhændl ˈpreʃə(r)/|v|chịu được áp lực|I can handle pressure well during month-end.|Tôi chịu áp lực tốt vào dịp cuối tháng.
+prioritize|/praɪˈɒrətaɪz/|v|sắp xếp ưu tiên|I prioritize tasks by their impact on production.|Tôi ưu tiên công việc theo mức ảnh hưởng đến sản xuất.
+adapt|/əˈdæpt/|v|thích nghi|I adapt quickly to new environments.|Tôi thích nghi nhanh với môi trường mới.
+learn quickly|/lɜːn ˈkwɪkli/|v|học nhanh|I learn quickly and I enjoy new technology.|Tôi học nhanh và thích công nghệ mới.
+salary expectation|/ˈsæləri ˌekspekˈteɪʃn/|n|mức lương mong muốn|What is your salary expectation?|Mức lương mong muốn của anh là bao nhiêu?
+notice period|/ˈnəʊtɪs ˈpɪəriəd/|n|thời gian báo trước khi nghỉ|My notice period is 30 days.|Thời gian báo trước khi nghỉ việc của tôi là 30 ngày.
+long-term|/ˌlɒŋ ˈtɜːm/|adj|dài hạn|My long-term goal is to become an IT manager.|Mục tiêu dài hạn của tôi là trở thành quản lý IT.
+short-term|/ˌʃɔːt ˈtɜːm/|adj|ngắn hạn|My short-term goal is to get 650 on the TOEIC.|Mục tiêu ngắn hạn của tôi là đạt 650 TOEIC.
+grow|/ɡrəʊ/|v|phát triển, lớn lên|I want to grow with your company.|Tôi muốn phát triển cùng công ty của anh chị.
+contribute|/kənˈtrɪbjuːt/|v|đóng góp|I believe I can contribute to your IT team.|Tôi tin mình có thể đóng góp cho nhóm IT của anh chị.
+value|/ˈvæljuː/|n,v|giá trị; coi trọng|I value honesty and teamwork.|Tôi coi trọng sự trung thực và tinh thần đồng đội.
+reason|/ˈriːzn/|n|lý do|The reason I want to change jobs is to grow.|Lý do tôi muốn đổi việc là để phát triển.
+interested in|/ˈɪntrəstɪd ɪn/|adj|quan tâm đến|I am very interested in this position.|Tôi rất quan tâm đến vị trí này.
+fit|/fɪt/|n,v|sự phù hợp; phù hợp|I think I am a good fit for this role.|Tôi nghĩ mình rất phù hợp với vai trò này.
+role|/rəʊl/|n|vai trò|What does this role involve day to day?|Hằng ngày vai trò này gồm những việc gì?
+involve|/ɪnˈvɒlv/|v|bao gồm, liên quan|My job involves both IT and office work.|Công việc của tôi bao gồm cả IT và công việc văn phòng.
+work under pressure|/wɜːk ˈʌndə ˈpreʃə(r)/|v|làm việc dưới áp lực|Can you work under pressure?|Anh có thể làm việc dưới áp lực không?
+deal with conflict|/diːl wɪð ˈkɒnflɪkt/|v|xử lý mâu thuẫn|I deal with conflict by listening first.|Tôi xử lý mâu thuẫn bằng cách lắng nghe trước.
+give an example|/ɡɪv ən ɪɡˈzɑːmpl/|v|đưa ra ví dụ|Can you give an example of a problem you solved?|Anh có thể đưa ra ví dụ về một vấn đề anh đã giải quyết không?
+thank you for your time|/θæŋk juː fə jɔː taɪm/|phr|cảm ơn vì đã dành thời gian|Thank you for your time today.|Cảm ơn anh chị đã dành thời gian hôm nay.
+follow up|/ˈfɒləʊ ʌp/|v|liên hệ lại, theo dõi tiếp|I will follow up with an email tomorrow.|Ngày mai tôi sẽ gửi email liên hệ lại.
+greet|/ɡriːt/|v|chào hỏi|He greeted the visitors at the door.|Anh ấy chào khách ở cửa.
+nice to meet you|/naɪs tə miːt juː/|phr|rất vui được gặp|Nice to meet you, I'm Thuong from the IT team.|Rất vui được gặp anh, tôi là Thương ở nhóm IT.
+how's it going|/haʊz ɪt ˈɡəʊɪŋ/|phr|dạo này thế nào|Hi Tom, how's it going?|Chào Tom, dạo này thế nào?
+small talk|/ˈsmɔːl tɔːk/|n|chuyện phiếm xã giao|Small talk helps build good relationships.|Chuyện phiếm xã giao giúp xây dựng quan hệ tốt.
+by the way|/baɪ ðə weɪ/|phr|nhân tiện|By the way, did you get my email?|Nhân tiện, anh nhận được email của tôi chưa?
+could you|/kʊd juː/|phr|anh/chị có thể... không (lịch sự)|Could you send me the file again?|Anh có thể gửi lại tập tin cho tôi không?
+would you mind|/wʊd juː maɪnd/|phr|anh có phiền... không|Would you mind closing the door?|Anh có phiền đóng cửa giúp không?
+I'm afraid|/aɪm əˈfreɪd/|phr|tôi e là|I'm afraid the system is down right now.|Tôi e là hệ thống đang bị sập.
+let me know|/let miː nəʊ/|phr|cho tôi biết|Let me know if you need anything else.|Cho tôi biết nếu anh cần gì thêm.
+sounds good|/saʊndz ɡʊd/|phr|nghe ổn đấy|Meeting at three? Sounds good to me.|Họp lúc ba giờ à? Tôi thấy ổn.
+I see|/aɪ siː/|phr|tôi hiểu rồi|I see, so the problem is the cable.|Tôi hiểu rồi, vậy vấn đề là sợi cáp.
+pardon|/ˈpɑːdn/|interj|xin lỗi, anh nói lại được không|Pardon? Could you say that again?|Xin lỗi, anh nói lại được không?
+repeat|/rɪˈpiːt/|v|lặp lại|Could you repeat the question, please?|Anh có thể nhắc lại câu hỏi được không?
+slowly|/ˈsləʊli/|adv|chậm rãi|Could you speak more slowly, please?|Anh có thể nói chậm hơn được không?
+clarify|/ˈklærəfaɪ/|v|làm rõ|Could you clarify what you mean?|Anh có thể làm rõ ý anh không?
+understand|/ˌʌndəˈstænd/|v|hiểu|I don't understand this part of the contract.|Tôi không hiểu phần này của hợp đồng.
+agree|/əˈɡriː/|v|đồng ý|I agree with your idea.|Tôi đồng ý với ý tưởng của anh.
+disagree|/ˌdɪsəˈɡriː/|v|không đồng ý|I'm sorry, but I disagree.|Xin lỗi, nhưng tôi không đồng ý.
+point|/pɔɪnt/|n|ý, điểm|That's a good point.|Đó là một ý hay.
+idea|/aɪˈdɪə/|n|ý tưởng|I have an idea to save time.|Tôi có một ý tưởng để tiết kiệm thời gian.
+meeting minutes|/ˈmiːtɪŋ ˈmɪnɪts/|n|biên bản họp|I will send the meeting minutes this afternoon.|Chiều nay tôi sẽ gửi biên bản họp.
+action item|/ˈækʃn ˈaɪtəm/|n|đầu việc cần làm|Each action item has an owner and a deadline.|Mỗi đầu việc đều có người phụ trách và hạn chót.
+on track|/ɒn træk/|phr|đúng tiến độ|The project is on track.|Dự án đang đúng tiến độ.
+behind schedule|/bɪˈhaɪnd ˈskedʒuːl/|phr|chậm tiến độ|We are two days behind schedule.|Chúng tôi đang chậm tiến độ hai ngày.
+ahead of schedule|/əˈhed əv ˈskedʒuːl/|phr|vượt tiến độ|We finished ahead of schedule.|Chúng tôi đã xong trước tiến độ.
+update someone|/ˌʌpˈdeɪt ˈsʌmwʌn/|v|cập nhật tình hình cho ai|I'll update you after the meeting.|Tôi sẽ cập nhật cho anh sau cuộc họp.
+keep someone posted|/kiːp ˈsʌmwʌn ˈpəʊstɪd/|phr|thường xuyên báo tin|Please keep me posted on the repair.|Vui lòng báo tin cho tôi về việc sửa chữa.

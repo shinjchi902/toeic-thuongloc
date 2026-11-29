@@ -1,0 +1,72 @@
+candidate|/ˈkændɪdət/|n|ứng viên|The best candidate will start next month.|Ứng viên tốt nhất sẽ bắt đầu vào tháng tới.
+recruit|/rɪˈkruːt/|v|tuyển dụng|We are recruiting software developers.|Chúng tôi đang tuyển lập trình viên phần mềm.
+personnel|/ˌpɜːsəˈnel/|n|nhân sự|Only authorized personnel may enter.|Chỉ nhân sự được ủy quyền mới được vào.
+evaluate|/ɪˈvæljueɪt/|v|đánh giá|Managers evaluate staff performance every year.|Quản lý đánh giá hiệu quả làm việc của nhân viên hằng năm.
+performance|/pəˈfɔːməns/|n|hiệu suất; màn trình diễn|The server's performance has improved.|Hiệu suất máy chủ đã được cải thiện.
+skill|/skɪl/|n|kỹ năng|Communication skills are very important.|Kỹ năng giao tiếp rất quan trọng.
+ability|/əˈbɪləti/|n|khả năng|He has the ability to learn quickly.|Anh ấy có khả năng học nhanh.
+knowledge|/ˈnɒlɪdʒ/|n|kiến thức|She has good knowledge of SQL.|Cô ấy có kiến thức tốt về SQL.
+career|/kəˈrɪə(r)/|n|sự nghiệp|I want to build my career in a global company.|Tôi muốn xây dựng sự nghiệp ở một công ty toàn cầu.
+opportunity|/ˌɒpəˈtjuːnəti/|n|cơ hội|This job is a great opportunity for me.|Công việc này là một cơ hội tuyệt vời cho tôi.
+reference|/ˈrefrəns/|n|người giới thiệu; tham khảo|My former boss gave me a good reference.|Sếp cũ đã giới thiệu tốt về tôi.
+résumé|/ˈrezjumeɪ/|n|sơ yếu lý lịch|Please attach your résumé in English.|Vui lòng đính kèm sơ yếu lý lịch bằng tiếng Anh.
+interview|/ˈɪntəvjuː/|n,v|phỏng vấn|My interview is on Tuesday morning.|Buổi phỏng vấn của tôi vào sáng thứ Ba.
+probation|/prəˈbeɪʃn/|n|thời gian thử việc|The probation period is two months.|Thời gian thử việc là hai tháng.
+workload|/ˈwɜːkləʊd/|n|khối lượng công việc|My workload is heavy at the end of the month.|Khối lượng công việc của tôi nặng vào cuối tháng.
+deadline extension|/ˈdedlaɪn ɪkˈstenʃn/|n|gia hạn hạn chót|We asked the client for a deadline extension.|Chúng tôi đã xin khách hàng gia hạn hạn chót.
+extend|/ɪkˈstend/|v|gia hạn, kéo dài|They extended the contract for one year.|Họ đã gia hạn hợp đồng thêm một năm.
+expire|/ɪkˈspaɪə(r)/|v|hết hạn|My passport expires next year.|Hộ chiếu của tôi hết hạn vào năm sau.
+renew|/rɪˈnjuː/|v|gia hạn, làm mới|We need to renew the software license.|Chúng tôi cần gia hạn bản quyền phần mềm.
+valid|/ˈvælɪd/|adj|có hiệu lực|This ticket is valid for one month.|Vé này có hiệu lực trong một tháng.
+signature|/ˈsɪɡnətʃə(r)/|n|chữ ký|We need your signature on page two.|Chúng tôi cần chữ ký của anh ở trang hai.
+copy|/ˈkɒpi/|n,v|bản sao; sao chép|Please make a copy of this document.|Vui lòng photo một bản tài liệu này.
+draft|/drɑːft/|n|bản nháp|I sent you the first draft of the report.|Tôi đã gửi anh bản nháp đầu tiên của báo cáo.
+revise|/rɪˈvaɪz/|v|chỉnh sửa|Please revise the plan and send it back.|Vui lòng chỉnh sửa kế hoạch và gửi lại.
+edit|/ˈedɪt/|v|biên tập, sửa|I edited the presentation slides.|Tôi đã sửa các slide thuyết trình.
+publish|/ˈpʌblɪʃ/|v|xuất bản, công bố|The results will be published next week.|Kết quả sẽ được công bố vào tuần tới.
+article|/ˈɑːtɪkl/|n|bài báo|I read an interesting article about AI.|Tôi đã đọc một bài báo thú vị về AI.
+newsletter|/ˈnjuːzletə(r)/|n|bản tin|The company newsletter comes out monthly.|Bản tin công ty phát hành hằng tháng.
+headline|/ˈhedlaɪn/|n|tiêu đề báo|The headline was about the new factory.|Tiêu đề báo nói về nhà máy mới.
+subscribe|/səbˈskraɪb/|v|đăng ký (theo dõi)|I subscribed to an English podcast.|Tôi đã đăng ký theo dõi một podcast tiếng Anh.
+subscription|/səbˈskrɪpʃn/|n|gói đăng ký|The subscription costs ten dollars a month.|Gói đăng ký giá mười đô mỗi tháng.
+charge|/tʃɑːdʒ/|n,v|phí; tính phí; sạc|There is a small charge for delivery.|Có một khoản phí nhỏ cho việc giao hàng.
+fee|/fiː/|n|lệ phí|The TOEIC test fee is not cheap.|Lệ phí thi TOEIC không rẻ.
+bill|/bɪl/|n|hóa đơn (tiền)|I pay the electricity bill online.|Tôi trả hóa đơn tiền điện trực tuyến.
+afford|/əˈfɔːd/|v|có đủ khả năng chi trả|We can't afford a new server this year.|Năm nay chúng tôi không đủ tiền mua máy chủ mới.
+save|/seɪv/|v|tiết kiệm; lưu|This tool saves me an hour every day.|Công cụ này giúp tôi tiết kiệm một giờ mỗi ngày.
+spend|/spend/|v|tiêu (tiền), dành (thời gian)|I spend 45 minutes a day on English.|Tôi dành 45 phút mỗi ngày cho tiếng Anh.
+waste|/weɪst/|v,n|lãng phí|Don't waste paper; print on both sides.|Đừng lãng phí giấy; hãy in hai mặt.
+damage|/ˈdæmɪdʒ/|n,v|hư hại; làm hỏng|The storm caused damage to the roof.|Cơn bão đã làm hư hại mái nhà.
+broken|/ˈbrəʊkən/|adj|bị hỏng|The scanner is broken again.|Máy scan lại bị hỏng.
+replacement|/rɪˈpleɪsmənt/|n|sự thay thế; đồ thay thế|We are waiting for a replacement part.|Chúng tôi đang chờ linh kiện thay thế.
+complaint|/kəmˈpleɪnt/|n|lời phàn nàn|We received a complaint about late delivery.|Chúng tôi nhận được phàn nàn về việc giao hàng trễ.
+apologize|/əˈpɒlədʒaɪz/|v|xin lỗi|We apologize for the inconvenience.|Chúng tôi xin lỗi vì sự bất tiện này.
+inconvenience|/ˌɪnkənˈviːniəns/|n|sự bất tiện|Sorry for any inconvenience caused.|Xin lỗi vì mọi bất tiện đã gây ra.
+satisfied|/ˈsætɪsfaɪd/|adj|hài lòng|The customer was satisfied with our service.|Khách hàng hài lòng với dịch vụ của chúng tôi.
+satisfaction|/ˌsætɪsˈfækʃn/|n|sự hài lòng|Customer satisfaction is our goal.|Sự hài lòng của khách hàng là mục tiêu của chúng tôi.
+assistance|/əˈsɪstəns/|n|sự hỗ trợ|If you need assistance, please call us.|Nếu cần hỗ trợ, vui lòng gọi cho chúng tôi.
+assistant|/əˈsɪstənt/|n|trợ lý|My assistant will send you the details.|Trợ lý của tôi sẽ gửi anh thông tin chi tiết.
+representative|/ˌreprɪˈzentətɪv/|n|người đại diện|A sales representative will call you.|Một đại diện bán hàng sẽ gọi cho anh.
+inquiry|/ɪnˈkwaɪəri/|n|câu hỏi, yêu cầu thông tin|Thank you for your inquiry about our products.|Cảm ơn anh đã hỏi về sản phẩm của chúng tôi.
+detail|/ˈdiːteɪl/|n|chi tiết|Please send me more details.|Vui lòng gửi tôi thêm chi tiết.
+information|/ˌɪnfəˈmeɪʃn/|n|thông tin|You can find more information on our website.|Anh có thể tìm thêm thông tin trên trang web của chúng tôi.
+instructions|/ɪnˈstrʌkʃnz/|n|hướng dẫn|Follow the instructions on the screen.|Làm theo hướng dẫn trên màn hình.
+manual|/ˈmænjuəl/|n,adj|sách hướng dẫn; thủ công|The user manual is in the box.|Sách hướng dẫn sử dụng có trong hộp.
+directory|/dəˈrektəri/|n|danh bạ; thư mục|Check the staff directory for her number.|Hãy tra danh bạ nhân viên để tìm số của cô ấy.
+label|/ˈleɪbl/|n,v|nhãn; dán nhãn|Label each box with the order number.|Dán nhãn số đơn hàng lên mỗi thùng.
+package|/ˈpækɪdʒ/|n|gói hàng; gói (dịch vụ)|A package arrived for you this morning.|Sáng nay có một gói hàng gửi cho anh.
+envelope|/ˈenvələʊp/|n|phong bì|Put the documents in a large envelope.|Bỏ tài liệu vào một phong bì lớn.
+courier|/ˈkʊriə(r)/|n|dịch vụ chuyển phát|We sent the contract by courier.|Chúng tôi gửi hợp đồng bằng dịch vụ chuyển phát.
+express|/ɪkˈspres/|adj|nhanh, hỏa tốc|Express delivery costs a little more.|Giao hàng hỏa tốc tốn thêm một chút.
+track|/træk/|v|theo dõi|You can track your order online.|Anh có thể theo dõi đơn hàng trực tuyến.
+status|/ˈsteɪtəs/|n|tình trạng|What is the status of my request?|Yêu cầu của tôi đang ở tình trạng nào?
+progress|/ˈprəʊɡres/|n|tiến độ|Let me check the progress of the project.|Để tôi kiểm tra tiến độ dự án.
+milestone|/ˈmaɪlstəʊn/|n|cột mốc|Finishing the first month is a big milestone.|Hoàn thành tháng đầu tiên là một cột mốc lớn.
+result|/rɪˈzʌlt/|n|kết quả|The test results will be sent by email.|Kết quả thi sẽ được gửi qua email.
+effort|/ˈefət/|n|nỗ lực|Thank you for your hard effort this year.|Cảm ơn nỗ lực của anh trong năm nay.
+challenge|/ˈtʃælɪndʒ/|n|thử thách|Learning English with two kids is a challenge.|Học tiếng Anh khi có hai con nhỏ là một thử thách.
+opinion|/əˈpɪnjən/|n|ý kiến|In my opinion, we should buy a new server.|Theo ý tôi, chúng ta nên mua máy chủ mới.
+decision|/dɪˈsɪʒn/|n|quyết định|The manager made a quick decision.|Quản lý đã đưa ra quyết định nhanh chóng.
+solution|/səˈluːʃn/|n|giải pháp|We found a cheap solution to the problem.|Chúng tôi đã tìm ra một giải pháp rẻ cho vấn đề.
+option|/ˈɒpʃn/|n|lựa chọn|We have three options for the new system.|Chúng tôi có ba lựa chọn cho hệ thống mới.
+alternative|/ɔːlˈtɜːnətɪv/|n,adj|phương án thay thế|Is there an alternative to this software?|Có phần mềm nào thay thế được phần mềm này không?

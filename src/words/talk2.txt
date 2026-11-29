@@ -1,0 +1,59 @@
+dear|/dɪə(r)/|adj|kính gửi (mở đầu thư)|Dear Mr. Smith, thank you for your email.|Kính gửi ông Smith, cảm ơn email của ông.
+regards|/rɪˈɡɑːdz/|n|trân trọng (cuối thư)|Best regards, Thuong.|Trân trọng, Thương.
+sincerely|/sɪnˈsɪəli/|adv|trân trọng (cuối thư trang trọng)|Yours sincerely, Thuong Nguyen.|Trân trọng, Nguyễn Thương.
+please find attached|/pliːz faɪnd əˈtætʃt/|phr|vui lòng xem tệp đính kèm|Please find attached the monthly report.|Vui lòng xem báo cáo tháng trong tệp đính kèm.
+as discussed|/əz dɪˈskʌst/|phr|như đã trao đổi|As discussed, I will send the quote today.|Như đã trao đổi, hôm nay tôi sẽ gửi báo giá.
+for your reference|/fə jɔː ˈrefrəns/|phr|để anh tham khảo|I attached the old contract for your reference.|Tôi đính kèm hợp đồng cũ để anh tham khảo.
+at your earliest convenience|/ət jɔː ˈɜːliɪst kənˈviːniəns/|phr|khi anh thuận tiện sớm nhất|Please reply at your earliest convenience.|Vui lòng phản hồi khi anh thuận tiện sớm nhất.
+feel free|/fiːl friː/|phr|cứ tự nhiên|Feel free to ask me any questions.|Cứ tự nhiên hỏi tôi bất cứ câu gì.
+appreciate|/əˈpriːʃieɪt/|v|đánh giá cao, cảm kích|I really appreciate your help.|Tôi thật sự cảm kích sự giúp đỡ của anh.
+grateful|/ˈɡreɪtfl/|adj|biết ơn|I am grateful for this opportunity.|Tôi biết ơn vì cơ hội này.
+sorry for the delay|/ˈsɒri fə ðə dɪˈleɪ/|phr|xin lỗi vì trả lời chậm|Sorry for the delay in replying.|Xin lỗi vì đã trả lời chậm.
+unfortunately|/ʌnˈfɔːtʃənətli/|adv|không may là|Unfortunately, the part is out of stock.|Không may là linh kiện đã hết hàng.
+fortunately|/ˈfɔːtʃənətli/|adv|may mắn là|Fortunately, we had a backup.|May mắn là chúng tôi có bản sao lưu.
+kindly|/ˈkaɪndli/|adv|vui lòng (lịch sự)|Kindly confirm receipt of this email.|Vui lòng xác nhận đã nhận email này.
+receipt of|/rɪˈsiːt əv/|phr|việc đã nhận|We confirm receipt of your payment.|Chúng tôi xác nhận đã nhận được thanh toán của anh.
+let me check|/let miː tʃek/|phr|để tôi kiểm tra|Let me check and get back to you.|Để tôi kiểm tra và trả lời anh sau.
+get back to|/ɡet bæk tə/|phr|liên hệ lại|I'll get back to you by tomorrow.|Tôi sẽ liên hệ lại anh trước ngày mai.
+on the phone|/ɒn ðə fəʊn/|phr|đang nghe điện thoại|She is on the phone right now.|Cô ấy đang nghe điện thoại.
+hold on|/həʊld ɒn/|phr|chờ máy, đợi một chút|Hold on a second, please.|Vui lòng chờ một chút.
+put through|/pʊt θruː/|phr|nối máy|I'll put you through to the IT department.|Tôi sẽ nối máy anh tới phòng IT.
+leave a message|/liːv ə ˈmesɪdʒ/|phr|để lại lời nhắn|Can I leave a message for Mr. Kim?|Tôi có thể để lại lời nhắn cho ông Kim không?
+call back|/kɔːl bæk/|phr|gọi lại|I will call you back in ten minutes.|Tôi sẽ gọi lại cho anh sau mười phút.
+speak up|/spiːk ʌp/|phr|nói to hơn; lên tiếng|Could you speak up a little? I can't hear you.|Anh nói to lên chút được không? Tôi không nghe rõ.
+video call|/ˈvɪdiəʊ kɔːl/|n|cuộc gọi video|We have a video call with the Japan team at 3.|Chúng tôi có cuộc gọi video với nhóm Nhật lúc 3 giờ.
+mute|/mjuːt/|v|tắt tiếng|Please mute your microphone when not speaking.|Vui lòng tắt micro khi không nói.
+share my screen|/ʃeə maɪ skriːn/|phr|chia sẻ màn hình|Let me share my screen to show you the error.|Để tôi chia sẻ màn hình để cho anh xem lỗi.
+can you hear me|/kæn juː hɪə miː/|phr|anh có nghe tôi không|Hello, can you hear me now?|Alo, giờ anh có nghe tôi không?
+you're breaking up|/jɔː ˈbreɪkɪŋ ʌp/|phr|tiếng anh bị ngắt quãng|Sorry, you're breaking up. The connection is bad.|Xin lỗi, tiếng anh bị ngắt quãng. Kết nối kém quá.
+deadline is tight|/ˈdedlaɪn ɪz taɪt/|phr|hạn chót gấp|The deadline is tight, but we can do it.|Hạn chót gấp nhưng chúng tôi làm được.
+work from home|/wɜːk frəm həʊm/|phr|làm việc tại nhà|I work from home on Fridays.|Tôi làm việc tại nhà vào thứ Sáu.
+day off|/deɪ ɒf/|n|ngày nghỉ|I'm taking a day off to take care of my kids.|Tôi nghỉ một ngày để chăm các con.
+sick leave|/sɪk liːv/|n|nghỉ ốm|He is on sick leave today.|Hôm nay anh ấy nghỉ ốm.
+annual leave|/ˈænjuəl liːv/|n|nghỉ phép năm|I have twelve days of annual leave.|Tôi có mười hai ngày phép năm.
+balance work and family|/ˈbæləns wɜːk ənd ˈfæməli/|phr|cân bằng công việc và gia đình|It's not easy to balance work and family.|Cân bằng công việc và gia đình không dễ.
+routine|/ruːˈtiːn/|n|thói quen hằng ngày|Studying English is now part of my routine.|Học tiếng Anh giờ là một phần thói quen hằng ngày của tôi.
+habit|/ˈhæbɪt/|n|thói quen|Reading every night is a good habit.|Đọc sách mỗi tối là một thói quen tốt.
+practice|/ˈpræktɪs/|n,v|luyện tập|I practice speaking for ten minutes a day.|Tôi luyện nói mười phút mỗi ngày.
+pronounce|/prəˈnaʊns/|v|phát âm|How do you pronounce this word?|Từ này phát âm thế nào?
+fluent|/ˈfluːənt/|adj|trôi chảy|I want to be fluent in English.|Tôi muốn nói tiếng Anh trôi chảy.
+vocabulary|/vəˈkæbjələri/|n|từ vựng|I learn new vocabulary every day.|Tôi học từ vựng mới mỗi ngày.
+improve my English|/ɪmˈpruːv maɪ ˈɪŋɡlɪʃ/|phr|cải thiện tiếng Anh|I'm taking a course to improve my English.|Tôi đang học một khóa để cải thiện tiếng Anh.
+native speaker|/ˈneɪtɪv ˈspiːkə(r)/|n|người bản xứ|I listen to native speakers on podcasts.|Tôi nghe người bản xứ nói trên podcast.
+accent|/ˈæksent/|n|giọng (vùng miền)|His accent is a little hard to understand.|Giọng anh ấy hơi khó nghe.
+mistake|/mɪˈsteɪk/|n|lỗi sai|Don't be afraid of making mistakes.|Đừng sợ mắc lỗi.
+nervous|/ˈnɜːvəs/|adj|lo lắng, hồi hộp|I was nervous before the interview.|Tôi đã hồi hộp trước buổi phỏng vấn.
+relaxed|/rɪˈlækst/|adj|thư giãn|I feel relaxed after a walk.|Tôi cảm thấy thư giãn sau khi đi dạo.
+tired|/ˈtaɪəd/|adj|mệt mỏi|I'm tired, but I will finish my lesson.|Tôi mệt nhưng tôi sẽ học xong bài.
+look after|/lʊk ˈɑːftə(r)/|phr|chăm sóc|My wife and I look after our two kids.|Vợ chồng tôi chăm sóc hai đứa con.
+spend time with|/spend taɪm wɪð/|phr|dành thời gian với|I spend time with my family on Sundays.|Tôi dành thời gian cho gia đình vào Chủ nhật.
+get used to|/ɡet juːst tə/|phr|quen với|It takes time to get used to a new job.|Cần thời gian để quen với một công việc mới.
+used to|/ˈjuːst tə/|phr|đã từng (thói quen cũ)|I used to work in a warehouse.|Tôi đã từng làm việc trong một nhà kho.
+look for|/lʊk fɔː(r)/|phr|tìm kiếm|I'm looking for a job at a foreign company.|Tôi đang tìm việc ở một công ty nước ngoài.
+be good at|/bi ɡʊd ət/|phr|giỏi về|You need to be good at Excel for this job.|Anh cần giỏi Excel cho công việc này.
+be responsible for|/bi rɪˈspɒnsəbl fɔː(r)/|phr|chịu trách nhiệm về|I want to be responsible for a bigger team.|Tôi muốn chịu trách nhiệm một nhóm lớn hơn.
+have experience in|/hæv ɪkˈspɪəriəns ɪn/|phr|có kinh nghiệm về|I have experience in SQL Server and C#.|Tôi có kinh nghiệm về SQL Server và C#.
+take responsibility|/teɪk rɪˌspɒnsəˈbɪləti/|phr|nhận trách nhiệm|I take responsibility for my mistakes.|Tôi nhận trách nhiệm về những sai sót của mình.
+make progress|/meɪk ˈprəʊɡres/|phr|tiến bộ|You make progress when you study every day.|Bạn sẽ tiến bộ khi học mỗi ngày.
+on the other hand|/ɒn ði ˈʌðə hænd/|phr|mặt khác|On the other hand, the cloud is more expensive.|Mặt khác, đám mây đắt hơn.
+in my experience|/ɪn maɪ ɪkˈspɪəriəns/|phr|theo kinh nghiệm của tôi|In my experience, users need simple screens.|Theo kinh nghiệm của tôi, người dùng cần màn hình đơn giản.

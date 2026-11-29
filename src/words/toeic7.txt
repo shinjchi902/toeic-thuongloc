@@ -1,0 +1,66 @@
+rarely|/ˈreəli/|adv|hiếm khi|I rarely work on Sundays.|Tôi hiếm khi làm việc vào Chủ nhật.
+usually|/ˈjuːʒuəli/|adv|thường thường|I usually get to the office at 7:30.|Tôi thường đến văn phòng lúc 7 giờ 30.
+occasionally|/əˈkeɪʒnəli/|adv|thỉnh thoảng|We occasionally have power cuts.|Thỉnh thoảng chúng tôi bị cúp điện.
+shortly|/ˈʃɔːtli/|adv|chẳng bao lâu nữa|The manager will be with you shortly.|Quản lý sẽ gặp anh ngay thôi.
+originally|/əˈrɪdʒənəli/|adv|ban đầu|The meeting was originally planned for Monday.|Cuộc họp ban đầu được lên kế hoạch vào thứ Hai.
+fully|/ˈfʊli/|adv|hoàn toàn|The hotel is fully booked this weekend.|Khách sạn đã kín phòng cuối tuần này.
+widely|/ˈwaɪdli/|adv|rộng rãi|Excel is widely used in offices.|Excel được dùng rộng rãi trong các văn phòng.
+newly|/ˈnjuːli/|adv|mới|The newly opened branch is very busy.|Chi nhánh mới mở rất đông khách.
+relatively|/ˈrelətɪvli/|adv|tương đối|The test was relatively easy.|Bài kiểm tra tương đối dễ.
+separately|/ˈseprətli/|adv|riêng biệt|Please pack these items separately.|Vui lòng đóng gói riêng các món này.
+proud|/praʊd/|adj|tự hào|I am proud of my team.|Tôi tự hào về nhóm của mình.
+confident|/ˈkɒnfɪdənt/|adj|tự tin|I feel more confident speaking English now.|Bây giờ tôi tự tin hơn khi nói tiếng Anh.
+familiar|/fəˈmɪliə(r)/|adj|quen thuộc|Are you familiar with this software?|Anh có quen với phần mềm này không?
+aware|/əˈweə(r)/|adj|nhận thức được|Are you aware of the new rules?|Anh có biết về các quy định mới không?
+capable|/ˈkeɪpəbl/|adj|có khả năng|She is capable of leading the team.|Cô ấy có khả năng dẫn dắt nhóm.
+busy|/ˈbɪzi/|adj|bận rộn|I am busy with month-end reports.|Tôi đang bận với báo cáo cuối tháng.
+crowded|/ˈkraʊdɪd/|adj|đông đúc|The train was very crowded this morning.|Sáng nay tàu rất đông.
+spacious|/ˈspeɪʃəs/|adj|rộng rãi|The new office is bright and spacious.|Văn phòng mới sáng sủa và rộng rãi.
+comfortable|/ˈkʌmftəbl/|adj|thoải mái|These chairs are very comfortable.|Những chiếc ghế này rất thoải mái.
+modern|/ˈmɒdn/|adj|hiện đại|The factory uses modern machines.|Nhà máy sử dụng máy móc hiện đại.
+outdated|/ˌaʊtˈdeɪtɪd/|adj|lỗi thời|Our accounting software is outdated.|Phần mềm kế toán của chúng tôi đã lỗi thời.
+durable|/ˈdjʊərəbl/|adj|bền|This material is light but durable.|Vật liệu này nhẹ nhưng bền.
+fragile|/ˈfrædʒaɪl/|adj|dễ vỡ|Handle the box carefully; it's fragile.|Cầm thùng cẩn thận; đồ dễ vỡ.
+heavy|/ˈhevi/|adj|nặng|This box is too heavy to lift alone.|Thùng này quá nặng để nâng một mình.
+huge|/hjuːdʒ/|adj|khổng lồ, rất lớn|The new warehouse is huge.|Nhà kho mới rất lớn.
+minor|/ˈmaɪnə(r)/|adj|nhỏ, không quan trọng|There are a few minor errors in the report.|Có vài lỗi nhỏ trong báo cáo.
+major|/ˈmeɪdʒə(r)/|adj|lớn, chủ yếu|We had a major power outage last night.|Tối qua chúng tôi bị mất điện diện rộng.
+main|/meɪn/|adj|chính|The main office is on the third floor.|Văn phòng chính ở tầng ba.
+local|/ˈləʊkl/|adj|địa phương|We buy from local suppliers.|Chúng tôi mua hàng từ nhà cung cấp địa phương.
+international|/ˌɪntəˈnæʃnəl/|adj|quốc tế|I want to work for an international company.|Tôi muốn làm việc cho một công ty quốc tế.
+overseas|/ˌəʊvəˈsiːz/|adj,adv|ở nước ngoài|She has worked overseas for five years.|Cô ấy đã làm việc ở nước ngoài năm năm.
+domestic|/dəˈmestɪk/|adj|trong nước|Domestic flights are cheaper this month.|Các chuyến bay nội địa tháng này rẻ hơn.
+foreign|/ˈfɒrən/|adj|nước ngoài|Learning a foreign language takes time.|Học một ngoại ngữ cần thời gian.
+global|/ˈɡləʊbl/|adj|toàn cầu|We work with a global team every day.|Chúng tôi làm việc với một nhóm toàn cầu hằng ngày.
+private|/ˈpraɪvət/|adj|riêng tư, tư nhân|This is a private meeting.|Đây là một cuộc họp riêng.
+public|/ˈpʌblɪk/|adj|công cộng|The park is open to the public.|Công viên mở cửa cho công chúng.
+free of charge|/friː əv tʃɑːdʒ/|phr|miễn phí|Installation is free of charge.|Việc lắp đặt được miễn phí.
+in stock|/ɪn stɒk/|phr|còn hàng|Is this model still in stock?|Mẫu này còn hàng không?
+out of order|/aʊt əv ˈɔːdə(r)/|phr|bị hỏng (không hoạt động)|The elevator is out of order.|Thang máy đang bị hỏng.
+under construction|/ˈʌndə kənˈstrʌkʃn/|phr|đang xây dựng|The new parking lot is under construction.|Bãi đỗ xe mới đang được xây dựng.
+in person|/ɪn ˈpɜːsn/|phr|trực tiếp (gặp mặt)|I'd like to meet you in person.|Tôi muốn gặp trực tiếp anh.
+at least|/ət liːst/|phr|ít nhất|Study at least 30 minutes a day.|Hãy học ít nhất 30 phút mỗi ngày.
+at the latest|/ət ðə ˈleɪtɪst/|phr|muộn nhất|Send it by Friday at the latest.|Gửi muộn nhất là thứ Sáu.
+so far|/səʊ fɑː(r)/|phr|cho đến nay|So far, I have learned 200 new words.|Cho đến nay, tôi đã học được 200 từ mới.
+for instance|/fə(r) ˈɪnstəns/|phr|ví dụ như|Some tasks, for instance backups, run at night.|Một số tác vụ, ví dụ sao lưu, chạy vào ban đêm.
+in addition|/ɪn əˈdɪʃn/|phr|ngoài ra|In addition, we offer free training.|Ngoài ra, chúng tôi đào tạo miễn phí.
+as well as|/əz wel əz/|phr|cũng như|He speaks English as well as Japanese.|Anh ấy nói tiếng Anh cũng như tiếng Nhật.
+in order to|/ɪn ˈɔːdə tə/|phr|để mà|I study every day in order to pass the test.|Tôi học mỗi ngày để thi đỗ.
+make sure|/meɪk ʃʊə(r)/|phr|đảm bảo|Make sure you save your work.|Hãy đảm bảo anh đã lưu công việc.
+keep in mind|/kiːp ɪn maɪnd/|phr|ghi nhớ|Keep in mind that the office closes early today.|Hãy nhớ hôm nay văn phòng đóng cửa sớm.
+get in touch|/ɡet ɪn tʌtʃ/|phr|liên lạc|I will get in touch with you next week.|Tôi sẽ liên lạc với anh vào tuần tới.
+call off|/kɔːl ɒf/|phr|hủy bỏ|They called off the outdoor event because of rain.|Họ đã hủy sự kiện ngoài trời vì mưa.
+put off|/pʊt ɒf/|phr|trì hoãn|Don't put off your English practice.|Đừng trì hoãn việc luyện tiếng Anh.
+look into|/lʊk ˈɪntuː/|phr|xem xét, điều tra|I will look into the problem right away.|Tôi sẽ xem xét vấn đề ngay.
+go over|/ɡəʊ ˈəʊvə(r)/|phr|xem lại, rà soát|Let's go over the plan one more time.|Hãy xem lại kế hoạch thêm một lần nữa.
+hand out|/hænd aʊt/|phr|phát (tài liệu)|Please hand out these forms to the staff.|Vui lòng phát những mẫu đơn này cho nhân viên.
+figure out|/ˈfɪɡə(r) aʊt/|phr|tìm ra, hiểu ra|I finally figured out the cause of the error.|Cuối cùng tôi đã tìm ra nguyên nhân của lỗi.
+sign up|/saɪn ʌp/|phr|đăng ký|I signed up for an online English class.|Tôi đã đăng ký một lớp tiếng Anh trực tuyến.
+show up|/ʃəʊ ʌp/|phr|xuất hiện, có mặt|Only half of the people showed up.|Chỉ một nửa số người có mặt.
+take over|/teɪk ˈəʊvə(r)/|phr|tiếp quản|I will take over his tasks while he is away.|Tôi sẽ tiếp quản công việc của anh ấy khi anh ấy vắng mặt.
+catch up|/kætʃ ʌp/|phr|bắt kịp|I need to catch up on my emails.|Tôi cần xử lý cho kịp số email tồn.
+back up|/bæk ʌp/|phr|sao lưu; hỗ trợ|Always back up your files before an update.|Luôn sao lưu tập tin trước khi cập nhật.
+work on|/wɜːk ɒn/|phr|làm việc về, xử lý|I am working on a new reporting tool.|Tôi đang làm một công cụ báo cáo mới.
+come up with|/kʌm ʌp wɪð/|phr|nghĩ ra|We need to come up with a better plan.|Chúng ta cần nghĩ ra một kế hoạch tốt hơn.
+get along with|/ɡet əˈlɒŋ wɪð/|phr|hòa hợp với|I get along well with my colleagues.|Tôi hòa hợp tốt với đồng nghiệp.
+deputy|/ˈdepjuti/|n,adj|cấp phó, phó|The deputy manager will join the meeting.|Phó quản lý sẽ tham dự cuộc họp.

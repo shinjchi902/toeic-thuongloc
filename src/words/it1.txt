@@ -1,0 +1,71 @@
+server|/ˈsɜːvə(r)/|n|máy chủ|The server restarts every Sunday night.|Máy chủ khởi động lại mỗi tối Chủ nhật.
+database|/ˈdeɪtəbeɪs/|n|cơ sở dữ liệu|All orders are stored in the database.|Tất cả đơn hàng được lưu trong cơ sở dữ liệu.
+network|/ˈnetwɜːk/|n|mạng|The office network is very slow today.|Hôm nay mạng văn phòng rất chậm.
+software|/ˈsɒftweə(r)/|n|phần mềm|We use accounting software from Taiwan.|Chúng tôi dùng phần mềm kế toán của Đài Loan.
+hardware|/ˈhɑːdweə(r)/|n|phần cứng|The problem is with the hardware, not the software.|Vấn đề nằm ở phần cứng, không phải phần mềm.
+application|/ˌæplɪˈkeɪʃn/|n|ứng dụng; đơn xin|I built a small application for the HR team.|Tôi đã làm một ứng dụng nhỏ cho phòng nhân sự.
+user|/ˈjuːzə(r)/|n|người dùng|Each user has a personal password.|Mỗi người dùng có một mật khẩu riêng.
+password|/ˈpɑːswɜːd/|n|mật khẩu|Please change your password every three months.|Vui lòng đổi mật khẩu ba tháng một lần.
+log in|/lɒɡ ɪn/|v|đăng nhập|I can't log in to the ERP system.|Tôi không đăng nhập được vào hệ thống ERP.
+log out|/lɒɡ aʊt/|v|đăng xuất|Always log out when you leave your desk.|Luôn đăng xuất khi rời khỏi bàn.
+account lock|/əˈkaʊnt lɒk/|n|khóa tài khoản|Five wrong passwords will cause an account lock.|Nhập sai mật khẩu năm lần sẽ bị khóa tài khoản.
+permission level|/pəˈmɪʃn ˈlevl/|n|cấp quyền|Each department has a different permission level.|Mỗi phòng ban có cấp quyền khác nhau.
+back up|/ˈbæk ʌp/|v|sao lưu|We back up the database every night.|Chúng tôi sao lưu cơ sở dữ liệu mỗi đêm.
+backup|/ˈbækʌp/|n|bản sao lưu|The backup is stored on another server.|Bản sao lưu được lưu trên một máy chủ khác.
+restore|/rɪˈstɔː(r)/|v|khôi phục|I restored the file from yesterday's backup.|Tôi đã khôi phục tập tin từ bản sao lưu hôm qua.
+upgrade|/ˌʌpˈɡreɪd/|v,n|nâng cấp|We will upgrade the system this weekend.|Chúng tôi sẽ nâng cấp hệ thống cuối tuần này.
+version|/ˈvɜːʃn/|n|phiên bản|Please install the latest version.|Vui lòng cài phiên bản mới nhất.
+bug|/bʌɡ/|n|lỗi phần mềm|I found a bug in the report screen.|Tôi phát hiện một lỗi ở màn hình báo cáo.
+error|/ˈerə(r)/|n|lỗi|An error message appears when I print.|Một thông báo lỗi xuất hiện khi tôi in.
+fix|/fɪks/|v,n|sửa|I fixed the bug in two hours.|Tôi đã sửa lỗi trong hai giờ.
+troubleshoot|/ˈtrʌblʃuːt/|v|khắc phục sự cố|I spent the morning troubleshooting the printer.|Tôi mất cả buổi sáng để xử lý sự cố máy in.
+issue|/ˈɪʃuː/|n|vấn đề|We have an issue with the email server.|Chúng tôi gặp vấn đề với máy chủ email.
+crash|/kræʃ/|v,n|bị sập, treo|The program crashed when I opened the file.|Chương trình bị treo khi tôi mở tập tin.
+freeze|/friːz/|v|bị đơ|My computer freezes when I open Excel.|Máy tính của tôi bị đơ khi mở Excel.
+restart|/ˌriːˈstɑːt/|v|khởi động lại|Please restart your computer and try again.|Vui lòng khởi động lại máy và thử lại.
+shut down|/ʃʌt daʊn/|v|tắt máy|Shut down your PC before you go home.|Tắt máy tính trước khi về nhà.
+connection|/kəˈnekʃn/|n|kết nối|The internet connection keeps dropping.|Kết nối internet cứ bị rớt.
+wireless|/ˈwaɪələs/|adj|không dây|The wireless network covers the whole factory.|Mạng không dây phủ sóng cả nhà máy.
+cable|/ˈkeɪbl/|n|cáp|The network cable is unplugged.|Dây cáp mạng bị rút ra.
+router|/ˈruːtə(r)/|n|bộ định tuyến|I replaced the old router last week.|Tôi đã thay bộ định tuyến cũ tuần trước.
+firewall|/ˈfaɪəwɔːl/|n|tường lửa|The firewall blocks dangerous websites.|Tường lửa chặn các trang web nguy hiểm.
+security|/sɪˈkjʊərəti/|n|bảo mật, an ninh|Data security is very important for us.|Bảo mật dữ liệu rất quan trọng với chúng tôi.
+virus|/ˈvaɪrəs/|n|vi-rút|The antivirus found a virus on the USB drive.|Phần mềm diệt vi-rút phát hiện vi-rút trong USB.
+malware|/ˈmælweə(r)/|n|phần mềm độc hại|Never open attachments from strangers; they may contain malware.|Đừng mở tệp đính kèm từ người lạ; chúng có thể chứa phần mềm độc hại.
+phishing|/ˈfɪʃɪŋ/|n|lừa đảo qua email/web|We trained staff to spot phishing emails.|Chúng tôi đã đào tạo nhân viên nhận biết email lừa đảo.
+encrypt|/ɪnˈkrɪpt/|v|mã hóa|All customer data is encrypted.|Mọi dữ liệu khách hàng đều được mã hóa.
+authentication|/ɔːˌθentɪˈkeɪʃn/|n|xác thực|We use two-factor authentication for email.|Chúng tôi dùng xác thực hai lớp cho email.
+access rights|/ˈækses raɪts/|n|quyền truy cập|I gave him access rights to the sales folder.|Tôi đã cấp cho anh ấy quyền truy cập thư mục bán hàng.
+folder|/ˈfəʊldə(r)/|n|thư mục|Put the files in the shared folder.|Đặt các tập tin vào thư mục dùng chung.
+storage|/ˈstɔːrɪdʒ/|n|bộ nhớ lưu trữ|The server is running out of storage.|Máy chủ sắp hết dung lượng lưu trữ.
+cloud|/klaʊd/|n|đám mây (lưu trữ trực tuyến)|We moved our email to the cloud.|Chúng tôi đã chuyển email lên đám mây.
+data|/ˈdeɪtə/|n|dữ liệu|The data is updated every hour.|Dữ liệu được cập nhật mỗi giờ.
+migrate|/maɪˈɡreɪt/|v|chuyển đổi (hệ thống, dữ liệu)|We migrated the data to the new server.|Chúng tôi đã chuyển dữ liệu sang máy chủ mới.
+deploy|/dɪˈplɔɪ/|v|triển khai|We deployed the new version last night.|Chúng tôi đã triển khai phiên bản mới tối qua.
+configure|/kənˈfɪɡə(r)/|v|cấu hình|I configured the printer for the new office.|Tôi đã cấu hình máy in cho văn phòng mới.
+setting|/ˈsetɪŋ/|n|thiết lập, cài đặt|Change the setting to save paper.|Thay đổi thiết lập để tiết kiệm giấy.
+download|/ˌdaʊnˈləʊd/|v|tải xuống|Download the file and open it in Excel.|Tải tập tin xuống và mở bằng Excel.
+upload|/ˌʌpˈləʊd/|v|tải lên|Upload the photos to the shared drive.|Tải ảnh lên ổ đĩa dùng chung.
+device|/dɪˈvaɪs/|n|thiết bị|Personal devices can't connect to the office Wi-Fi.|Thiết bị cá nhân không được kết nối Wi-Fi văn phòng.
+laptop|/ˈlæptɒp/|n|máy tính xách tay|My laptop battery doesn't last long.|Pin máy tính xách tay của tôi không được lâu.
+monitor|/ˈmɒnɪtə(r)/|n,v|màn hình; giám sát|We monitor the servers 24 hours a day.|Chúng tôi giám sát máy chủ 24 giờ mỗi ngày.
+printer|/ˈprɪntə(r)/|n|máy in|The printer is out of ink.|Máy in hết mực.
+keyboard|/ˈkiːbɔːd/|n|bàn phím|Some keys on my keyboard don't work.|Vài phím trên bàn phím của tôi không hoạt động.
+screen|/skriːn/|n|màn hình|Please send me a picture of the screen.|Vui lòng gửi tôi ảnh chụp màn hình.
+screenshot|/ˈskriːnʃɒt/|n|ảnh chụp màn hình|Take a screenshot of the error and send it to me.|Chụp màn hình lỗi và gửi cho tôi.
+helpdesk|/ˈhelpdesk/|n|bộ phận hỗ trợ kỹ thuật|Call the helpdesk if you need help.|Gọi bộ phận hỗ trợ nếu anh cần giúp.
+ticket|/ˈtɪkɪt/|n|phiếu yêu cầu hỗ trợ|Please open a ticket for this problem.|Vui lòng tạo phiếu yêu cầu cho sự cố này.
+request access|/rɪˈkwest ˈækses/|v|xin quyền truy cập|You need to request access from your manager.|Anh cần xin quyền truy cập từ quản lý.
+remote|/rɪˈməʊt/|adj|từ xa|I can fix it by remote access.|Tôi có thể sửa nó bằng truy cập từ xa.
+downtime|/ˈdaʊntaɪm/|n|thời gian ngừng hoạt động|The upgrade will cause one hour of downtime.|Việc nâng cấp sẽ khiến hệ thống ngừng hoạt động một giờ.
+outage|/ˈaʊtɪdʒ/|n|sự cố mất dịch vụ|There was a network outage this morning.|Sáng nay đã có sự cố mất mạng.
+query|/ˈkwɪəri/|n,v|truy vấn|This SQL query takes too long to run.|Câu truy vấn SQL này chạy quá lâu.
+table|/ˈteɪbl/|n|bảng|The customer table has 5,000 rows.|Bảng khách hàng có 5.000 dòng.
+column|/ˈkɒləm/|n|cột|Add a new column for the phone number.|Thêm một cột mới cho số điện thoại.
+record|/ˈrekɔːd/|n|bản ghi|I deleted the wrong record by mistake.|Tôi đã lỡ xóa nhầm bản ghi.
+field|/fiːld/|n|trường dữ liệu|This field cannot be empty.|Trường này không được để trống.
+duplicate|/ˈdjuːplɪkət/|adj,n|trùng lặp|The system found duplicate customer names.|Hệ thống phát hiện tên khách hàng bị trùng.
+export data|/ˈekspɔːt ˈdeɪtə/|v|xuất dữ liệu|You can export data to Excel.|Anh có thể xuất dữ liệu ra Excel.
+script|/skrɪpt/|n|đoạn mã, kịch bản lệnh|I wrote a script to send reports automatically.|Tôi đã viết một đoạn mã gửi báo cáo tự động.
+automate|/ˈɔːtəmeɪt/|v|tự động hóa|We automated the daily backup.|Chúng tôi đã tự động hóa việc sao lưu hằng ngày.
+automatically|/ˌɔːtəˈmætɪkli/|adv|một cách tự động|The system sends emails automatically.|Hệ thống gửi email tự động.

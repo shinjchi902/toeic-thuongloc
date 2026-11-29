@@ -1,0 +1,84 @@
+travel|/ˈtrævl/|v,n|đi lại, du lịch|I travel to Hanoi twice a month for work.|Tôi đi Hà Nội hai lần mỗi tháng vì công việc.
+business trip|/ˈbɪznəs trɪp/|n|chuyến công tác|He is on a business trip in Japan.|Anh ấy đang đi công tác ở Nhật.
+flight|/flaɪt/|n|chuyến bay|My flight leaves at seven in the morning.|Chuyến bay của tôi cất cánh lúc bảy giờ sáng.
+depart|/dɪˈpɑːt/|v|khởi hành|The train departs from platform three.|Tàu khởi hành từ sân ga số ba.
+arrive|/əˈraɪv/|v|đến nơi|We arrived at the hotel late at night.|Chúng tôi đến khách sạn lúc khuya.
+delay|/dɪˈleɪ/|v,n|trì hoãn; sự chậm trễ|The flight was delayed because of bad weather.|Chuyến bay bị hoãn vì thời tiết xấu.
+boarding pass|/ˈbɔːdɪŋ pɑːs/|n|thẻ lên máy bay|Please show your boarding pass at the gate.|Vui lòng xuất trình thẻ lên máy bay tại cửa.
+luggage|/ˈlʌɡɪdʒ/|n|hành lý|My luggage was lost at the airport.|Hành lý của tôi bị thất lạc ở sân bay.
+destination|/ˌdestɪˈneɪʃn/|n|điểm đến|Da Nang is a popular destination.|Đà Nẵng là một điểm đến nổi tiếng.
+itinerary|/aɪˈtɪnərəri/|n|lịch trình chuyến đi|I will email you the itinerary tonight.|Tối nay tôi sẽ gửi email lịch trình chuyến đi cho anh.
+accommodation|/əˌkɒməˈdeɪʃn/|n|chỗ ở|The company will pay for your accommodation.|Công ty sẽ trả tiền chỗ ở cho anh.
+check in|/tʃek ɪn/|v|làm thủ tục nhận phòng/lên máy bay|You can check in online 24 hours before.|Bạn có thể làm thủ tục trực tuyến trước 24 giờ.
+fare|/feə(r)/|n|giá vé|Bus fares went up this year.|Giá vé xe buýt đã tăng năm nay.
+passenger|/ˈpæsɪndʒə(r)/|n|hành khách|All passengers must fasten their seat belts.|Tất cả hành khách phải thắt dây an toàn.
+round trip|/ˌraʊnd ˈtrɪp/|n|khứ hồi|I bought a round trip ticket to Ho Chi Minh City.|Tôi đã mua vé khứ hồi đi TP. Hồ Chí Minh.
+tour|/tʊə(r)/|n|chuyến tham quan|We took a tour of the new factory.|Chúng tôi đã tham quan nhà máy mới.
+direction|/dəˈrekʃn/|n|hướng, chỉ dẫn|Can you give me directions to the station?|Anh có thể chỉ đường đến nhà ga cho tôi không?
+located|/ləʊˈkeɪtɪd/|adj|nằm ở, tọa lạc|Our office is located near the airport.|Văn phòng chúng tôi nằm gần sân bay.
+nearby|/ˌnɪəˈbaɪ/|adj,adv|gần đó|Is there a pharmacy nearby?|Có hiệu thuốc nào gần đây không?
+restaurant|/ˈrestrɒnt/|n|nhà hàng|Let's take the client to a nice restaurant.|Hãy đưa khách hàng đến một nhà hàng ngon.
+menu|/ˈmenjuː/|n|thực đơn|Could we see the menu, please?|Cho chúng tôi xem thực đơn được không?
+dish|/dɪʃ/|n|món ăn|This dish is a local specialty.|Món này là đặc sản địa phương.
+serve|/sɜːv/|v|phục vụ|Breakfast is served from six to nine.|Bữa sáng được phục vụ từ sáu đến chín giờ.
+catering|/ˈkeɪtərɪŋ/|n|dịch vụ đồ ăn (tiệc)|A catering company will provide lunch.|Một công ty dịch vụ ăn uống sẽ cung cấp bữa trưa.
+banquet|/ˈbæŋkwɪt/|n|tiệc lớn|The year-end banquet will be on Saturday.|Tiệc tất niên sẽ diễn ra vào thứ Bảy.
+beverage|/ˈbevərɪdʒ/|n|đồ uống|Hot beverages are free in the lobby.|Đồ uống nóng được miễn phí ở sảnh.
+recipe|/ˈresəpi/|n|công thức nấu ăn|My wife shared a new recipe with me.|Vợ tôi chia sẻ với tôi một công thức nấu ăn mới.
+ingredient|/ɪnˈɡriːdiənt/|n|nguyên liệu|Fresh ingredients make the food taste better.|Nguyên liệu tươi làm món ăn ngon hơn.
+factory|/ˈfæktri/|n|nhà máy|The factory runs two shifts a day.|Nhà máy chạy hai ca mỗi ngày.
+manufacture|/ˌmænjuˈfæktʃə(r)/|v|sản xuất|We manufacture steel parts for cars.|Chúng tôi sản xuất linh kiện thép cho ô tô.
+production|/prəˈdʌkʃn/|n|sự sản xuất|Production stopped for two hours yesterday.|Việc sản xuất đã dừng hai giờ hôm qua.
+equipment|/ɪˈkwɪpmənt/|n|thiết bị|The new equipment needs regular maintenance.|Thiết bị mới cần được bảo trì định kỳ.
+machine|/məˈʃiːn/|n|máy móc|This machine cuts metal very accurately.|Chiếc máy này cắt kim loại rất chính xác.
+assemble|/əˈsembl/|v|lắp ráp|Workers assemble the parts by hand.|Công nhân lắp ráp linh kiện bằng tay.
+inspect|/ɪnˈspekt/|v|kiểm tra|An engineer inspects every product.|Một kỹ sư kiểm tra từng sản phẩm.
+quality|/ˈkwɒləti/|n|chất lượng|We never compromise on quality.|Chúng tôi không bao giờ thỏa hiệp về chất lượng.
+defect|/ˈdiːfekt/|n|lỗi, khuyết tật|The inspector found a small defect.|Người kiểm tra phát hiện một lỗi nhỏ.
+inventory|/ˈɪnvəntri/|n|hàng tồn kho|We check the inventory every Friday.|Chúng tôi kiểm kê hàng tồn kho mỗi thứ Sáu.
+warehouse|/ˈweəhaʊs/|n|nhà kho|The boxes are stored in the warehouse.|Các thùng hàng được cất trong nhà kho.
+stock|/stɒk/|n|hàng trong kho|This item is out of stock.|Mặt hàng này đã hết hàng.
+material|/məˈtɪəriəl/|n|vật liệu|The price of raw materials has gone up.|Giá nguyên vật liệu đã tăng.
+operate|/ˈɒpəreɪt/|v|vận hành|Only trained staff can operate this machine.|Chỉ nhân viên đã được đào tạo mới được vận hành máy này.
+maintenance|/ˈmeɪntənəns/|n|sự bảo trì|The line will close for maintenance on Sunday.|Dây chuyền sẽ dừng để bảo trì vào Chủ nhật.
+repair|/rɪˈpeə(r)/|v,n|sửa chữa|The technician repaired the air conditioner.|Kỹ thuật viên đã sửa máy điều hòa.
+replace|/rɪˈpleɪs/|v|thay thế|We need to replace the broken parts.|Chúng tôi cần thay các linh kiện bị hỏng.
+install|/ɪnˈstɔːl/|v|lắp đặt, cài đặt|They installed new lights in the warehouse.|Họ đã lắp đèn mới trong nhà kho.
+safety|/ˈseɪfti/|n|sự an toàn|Wear safety glasses in the workshop.|Hãy đeo kính bảo hộ trong xưởng.
+regulation|/ˌreɡjuˈleɪʃn/|n|quy định|All visitors must follow safety regulations.|Mọi khách tham quan phải tuân theo quy định an toàn.
+procedure|/prəˈsiːdʒə(r)/|n|quy trình|Please follow the procedure step by step.|Vui lòng làm theo quy trình từng bước.
+efficient|/ɪˈfɪʃnt/|adj|hiệu quả, năng suất|The new system is more efficient.|Hệ thống mới hiệu quả hơn.
+capacity|/kəˈpæsəti/|n|công suất, sức chứa|The plant is running at full capacity.|Nhà máy đang chạy hết công suất.
+output|/ˈaʊtpʊt/|n|sản lượng|Daily output reached 2,000 units.|Sản lượng hằng ngày đạt 2.000 chiếc.
+shift|/ʃɪft/|n|ca làm việc|I work the morning shift this week.|Tuần này tôi làm ca sáng.
+marketing|/ˈmɑːkɪtɪŋ/|n|tiếp thị|The marketing team launched a new campaign.|Nhóm tiếp thị đã tung ra chiến dịch mới.
+advertise|/ˈædvətaɪz/|v|quảng cáo|They advertise their products online.|Họ quảng cáo sản phẩm trên mạng.
+campaign|/kæmˈpeɪn/|n|chiến dịch|The campaign will run for three months.|Chiến dịch sẽ kéo dài ba tháng.
+launch|/lɔːntʃ/|v,n|ra mắt|We will launch the new app next month.|Chúng tôi sẽ ra mắt ứng dụng mới vào tháng tới.
+brand|/brænd/|n|thương hiệu|This brand is popular with young people.|Thương hiệu này được giới trẻ ưa chuộng.
+competitor|/kəmˈpetɪtə(r)/|n|đối thủ cạnh tranh|Our competitor lowered their prices.|Đối thủ của chúng tôi đã hạ giá.
+market|/ˈmɑːkɪt/|n|thị trường|The company wants to enter the Japanese market.|Công ty muốn thâm nhập thị trường Nhật Bản.
+survey|/ˈsɜːveɪ/|n|cuộc khảo sát|Please complete our customer survey.|Vui lòng hoàn thành khảo sát khách hàng của chúng tôi.
+feedback|/ˈfiːdbæk/|n|phản hồi|Thank you for your helpful feedback.|Cảm ơn phản hồi hữu ích của anh.
+demand|/dɪˈmɑːnd/|n|nhu cầu|Demand for electric cars is growing.|Nhu cầu ô tô điện đang tăng.
+product|/ˈprɒdʌkt/|n|sản phẩm|This product comes with a two-year warranty.|Sản phẩm này đi kèm bảo hành hai năm.
+warranty|/ˈwɒrənti/|n|bảo hành|The laptop is still under warranty.|Máy tính xách tay vẫn còn bảo hành.
+feature|/ˈfiːtʃə(r)/|n|tính năng|The best feature of this phone is the camera.|Tính năng tốt nhất của điện thoại này là camera.
+sample|/ˈsɑːmpl/|n|mẫu thử|They sent us free samples of the new material.|Họ gửi chúng tôi mẫu miễn phí của vật liệu mới.
+promotion|/prəˈməʊʃn/|n|khuyến mãi; thăng chức|The store has a holiday promotion.|Cửa hàng có chương trình khuyến mãi dịp lễ.
+retail|/ˈriːteɪl/|n|bán lẻ|She has ten years of experience in retail.|Cô ấy có mười năm kinh nghiệm bán lẻ.
+store|/stɔː(r)/|n,v|cửa hàng; lưu trữ|Store the files in a safe place.|Hãy lưu các tập tin ở nơi an toàn.
+item|/ˈaɪtəm/|n|món hàng, mục|Each item has a barcode.|Mỗi món hàng đều có mã vạch.
+price|/praɪs/|n|giá|The price includes shipping.|Giá đã bao gồm phí vận chuyển.
+affordable|/əˈfɔːdəbl/|adj|giá phải chăng|We are looking for an affordable solution.|Chúng tôi đang tìm một giải pháp giá phải chăng.
+expensive|/ɪkˈspensɪv/|adj|đắt|This printer is too expensive for us.|Chiếc máy in này quá đắt với chúng tôi.
+bank|/bæŋk/|n|ngân hàng|I need to go to the bank at lunchtime.|Tôi cần ra ngân hàng vào giờ trưa.
+account|/əˈkaʊnt/|n|tài khoản|I opened a new bank account for my salary.|Tôi đã mở tài khoản ngân hàng mới để nhận lương.
+deposit|/dɪˈpɒzɪt/|n,v|tiền đặt cọc; gửi tiền|A 20 percent deposit is required.|Cần đặt cọc 20 phần trăm.
+withdraw|/wɪðˈdrɔː/|v|rút (tiền)|I need to withdraw some cash from the ATM.|Tôi cần rút ít tiền mặt từ cây ATM.
+loan|/ləʊn/|n|khoản vay|They took out a loan to buy a house.|Họ vay tiền để mua nhà.
+balance|/ˈbæləns/|n|số dư|Please check your account balance online.|Vui lòng kiểm tra số dư tài khoản trực tuyến.
+transaction|/trænˈzækʃn/|n|giao dịch|Every transaction is recorded in the system.|Mọi giao dịch đều được ghi lại trong hệ thống.
+financial|/faɪˈnænʃl/|adj|thuộc tài chính|The financial report will be ready next week.|Báo cáo tài chính sẽ sẵn sàng vào tuần tới.
+invest|/ɪnˈvest/|v|đầu tư|The company invested in new machines.|Công ty đã đầu tư vào máy móc mới.
+tax|/tæks/|n|thuế|The price does not include tax.|Giá chưa bao gồm thuế.

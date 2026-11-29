@@ -1,0 +1,19 @@
+# Chỉ dùng nếu anh muốn triển khai bằng dòng lệnh (npx wrangler deploy).
+# Nếu làm trên giao diện web Cloudflare thì không cần file này.
+name = "toeic-thuongloc"
+main = "worker.js"
+compatibility_date = "2026-11-01"
+
+[[kv_namespaces]]
+binding = "DB"
+id = "THAY_BANG_ID_KV_CUA_ANH"
+
+[triggers]
+crons = ["*/15 * * * *"]
+
+[vars]
+GEMINI_MODEL = "gemini-3.5-flash-lite"
+
+# Secret (đặt bằng lệnh, không ghi vào file):
+#   npx wrangler secret put APP_TOKEN
+#   npx wrangler secret put GEMINI_API_KEY

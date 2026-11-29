@@ -1,0 +1,60 @@
+project|/ˈprɒdʒekt/|n|dự án|This project will take three months.|Dự án này sẽ mất ba tháng.
+scope|/skəʊp/|n|phạm vi|The scope of the project is too large.|Phạm vi dự án quá lớn.
+phase|/feɪz/|n|giai đoạn|The first phase ends in December.|Giai đoạn đầu kết thúc vào tháng Mười Hai.
+timeline|/ˈtaɪmlaɪn/|n|tiến độ thời gian|The timeline is very tight.|Tiến độ thời gian rất gấp.
+stakeholder|/ˈsteɪkhəʊldə(r)/|n|bên liên quan|We need approval from all stakeholders.|Chúng tôi cần sự phê duyệt của tất cả các bên liên quan.
+risk|/rɪsk/|n|rủi ro|There is a risk of data loss.|Có rủi ro mất dữ liệu.
+impact|/ˈɪmpækt/|n|tác động|The outage had a big impact on production.|Sự cố đã ảnh hưởng lớn đến sản xuất.
+root cause|/ruːt kɔːz/|n|nguyên nhân gốc|We found the root cause of the problem.|Chúng tôi đã tìm ra nguyên nhân gốc của sự cố.
+workaround|/ˈwɜːkəraʊnd/|n|cách xử lý tạm thời|Here is a workaround until we fix the bug.|Đây là cách xử lý tạm thời cho đến khi chúng tôi sửa lỗi.
+step|/step/|n|bước|Follow these steps to reset your password.|Làm theo các bước sau để đặt lại mật khẩu.
+resolve|/rɪˈzɒlv/|v|giải quyết|The issue was resolved within an hour.|Sự cố đã được giải quyết trong vòng một giờ.
+escalate|/ˈeskəleɪt/|v|chuyển lên cấp cao hơn|If I can't fix it, I will escalate it to the vendor.|Nếu tôi không sửa được, tôi sẽ chuyển lên nhà cung cấp.
+investigate|/ɪnˈvestɪɡeɪt/|v|điều tra, tìm hiểu|We are investigating the cause of the crash.|Chúng tôi đang tìm hiểu nguyên nhân sự cố.
+identify|/aɪˈdentɪfaɪ/|v|xác định|We identified three main problems.|Chúng tôi đã xác định được ba vấn đề chính.
+analyze|/ˈænəlaɪz/|v|phân tích|I analyze sales data every month.|Tôi phân tích dữ liệu bán hàng hằng tháng.
+analysis|/əˈnæləsɪs/|n|sự phân tích|The analysis shows where we lose time.|Bản phân tích cho thấy chúng tôi mất thời gian ở đâu.
+process|/ˈprəʊses/|n,v|quy trình; xử lý|We improved the ordering process.|Chúng tôi đã cải tiến quy trình đặt hàng.
+improvement|/ɪmˈpruːvmənt/|n|sự cải tiến|Small improvements add up over time.|Những cải tiến nhỏ cộng dồn theo thời gian.
+efficiency|/ɪˈfɪʃnsi/|n|hiệu suất|The new tool increased efficiency by 30 percent.|Công cụ mới tăng hiệu suất 30 phần trăm.
+productivity|/ˌprɒdʌkˈtɪvəti/|n|năng suất|Automation improves productivity.|Tự động hóa cải thiện năng suất.
+accuracy|/ˈækjərəsi/|n|độ chính xác|Barcodes improved inventory accuracy.|Mã vạch đã cải thiện độ chính xác của tồn kho.
+real-time|/ˌriːəl ˈtaɪm/|adj|thời gian thực|The dashboard shows real-time data.|Trang tổng quan hiển thị dữ liệu thời gian thực.
+platform|/ˈplætfɔːm/|n|nền tảng|We use a cloud platform for our website.|Chúng tôi dùng một nền tảng đám mây cho trang web.
+solution provider|/səˈluːʃn prəˈvaɪdə(r)/|n|nhà cung cấp giải pháp|We are looking for a new solution provider.|Chúng tôi đang tìm nhà cung cấp giải pháp mới.
+artificial intelligence|/ˌɑːtɪfɪʃl ɪnˈtelɪdʒəns/|n|trí tuệ nhân tạo|Artificial intelligence helps me learn English.|Trí tuệ nhân tạo giúp tôi học tiếng Anh.
+machine learning|/məˈʃiːn ˈlɜːnɪŋ/|n|học máy|Machine learning can predict machine failures.|Học máy có thể dự đoán hỏng hóc máy móc.
+chatbot|/ˈtʃætbɒt/|n|trợ lý trò chuyện tự động|The chatbot answers simple customer questions.|Chatbot trả lời các câu hỏi đơn giản của khách hàng.
+privacy|/ˈprɪvəsi/|n|quyền riêng tư|We respect the privacy of our users.|Chúng tôi tôn trọng quyền riêng tư của người dùng.
+policy compliance|/ˈpɒləsi kəmˈplaɪəns/|n|tuân thủ chính sách|IT checks policy compliance every quarter.|Bộ phận IT kiểm tra việc tuân thủ chính sách mỗi quý.
+audit|/ˈɔːdɪt/|n,v|kiểm toán, kiểm tra|The IT audit is next month.|Đợt kiểm tra IT diễn ra vào tháng tới.
+incident|/ˈɪnsɪdənt/|n|sự cố|Please report any security incident at once.|Vui lòng báo cáo ngay mọi sự cố bảo mật.
+recovery|/rɪˈkʌvəri/|n|sự khôi phục|We tested our disaster recovery plan.|Chúng tôi đã thử kế hoạch khôi phục sau thảm họa.
+redundant|/rɪˈdʌndənt/|adj|dự phòng; dư thừa|We use redundant power supplies.|Chúng tôi dùng nguồn điện dự phòng.
+uptime|/ˈʌptaɪm/|n|thời gian hoạt động liên tục|Our server uptime is 99.9 percent.|Thời gian hoạt động của máy chủ đạt 99,9 phần trăm.
+capacity planning|/kəˈpæsəti ˈplænɪŋ/|n|hoạch định công suất|Capacity planning helps us buy the right servers.|Hoạch định công suất giúp chúng tôi mua đúng máy chủ.
+estimate time|/ˈestɪmeɪt taɪm/|v|ước lượng thời gian|Can you estimate the time for this task?|Anh có thể ước lượng thời gian cho việc này không?
+priority level|/praɪˈɒrəti ˈlevl/|n|mức độ ưu tiên|Set the priority level to high.|Đặt mức độ ưu tiên là cao.
+user training|/ˈjuːzə ˈtreɪnɪŋ/|n|đào tạo người dùng|User training starts next Monday.|Việc đào tạo người dùng bắt đầu thứ Hai tới.
+go live|/ɡəʊ laɪv/|v|chính thức vận hành|The new ERP will go live in January.|Hệ thống ERP mới sẽ chính thức vận hành vào tháng Một.
+rollback|/ˈrəʊlbæk/|n|quay lui phiên bản cũ|If there is a problem, we will do a rollback.|Nếu có vấn đề, chúng tôi sẽ quay về phiên bản cũ.
+test environment|/test ɪnˈvaɪrənmənt/|n|môi trường kiểm thử|Try the update in the test environment first.|Hãy thử bản cập nhật trên môi trường kiểm thử trước.
+production environment|/prəˈdʌkʃn ɪnˈvaɪrənmənt/|n|môi trường chạy thật|Never test in the production environment.|Đừng bao giờ kiểm thử trên môi trường chạy thật.
+source code|/sɔːs kəʊd/|n|mã nguồn|The source code is stored on GitHub.|Mã nguồn được lưu trên GitHub.
+repository|/rɪˈpɒzətri/|n|kho mã nguồn|I created a new repository for the project.|Tôi đã tạo một kho mã nguồn mới cho dự án.
+commit|/kəˈmɪt/|v,n|lưu thay đổi (mã nguồn); cam kết|Commit your changes before you go home.|Hãy lưu thay đổi mã trước khi về nhà.
+review code|/rɪˈvjuː kəʊd/|v|xem xét mã|A senior developer will review your code.|Một lập trình viên cấp cao sẽ xem xét mã của anh.
+debug|/ˌdiːˈbʌɡ/|v|gỡ lỗi|I debugged the program for two hours.|Tôi đã gỡ lỗi chương trình trong hai giờ.
+optimize|/ˈɒptɪmaɪz/|v|tối ưu hóa|I optimized the query to run faster.|Tôi đã tối ưu câu truy vấn để chạy nhanh hơn.
+index|/ˈɪndeks/|n|chỉ mục|Adding an index made the search faster.|Thêm chỉ mục giúp tìm kiếm nhanh hơn.
+stored procedure|/stɔːd prəˈsiːdʒə(r)/|n|thủ tục lưu trữ (SQL)|This stored procedure updates the stock levels.|Thủ tục lưu trữ này cập nhật mức tồn kho.
+timeout|/ˈtaɪmaʊt/|n|hết thời gian chờ|The report failed because of a timeout.|Báo cáo bị lỗi do hết thời gian chờ.
+parameter|/pəˈræmɪtə(r)/|n|tham số|Pass the date as a parameter.|Truyền ngày vào dưới dạng tham số.
+input|/ˈɪnpʊt/|n|dữ liệu đầu vào|Check the user input before saving it.|Kiểm tra dữ liệu người dùng nhập trước khi lưu.
+validate|/ˈvælɪdeɪt/|v|xác thực, kiểm tra hợp lệ|The form validates the phone number.|Biểu mẫu kiểm tra tính hợp lệ của số điện thoại.
+template|/ˈtempleɪt/|n|mẫu có sẵn|Use this template for all monthly reports.|Dùng mẫu này cho mọi báo cáo hằng tháng.
+convert|/kənˈvɜːt/|v|chuyển đổi|Convert the file to PDF before sending it.|Chuyển tập tin sang PDF trước khi gửi.
+compress|/kəmˈpres/|v|nén|Compress the photos before you upload them.|Nén ảnh trước khi tải lên.
+sensitive data|/ˈsensətɪv ˈdeɪtə/|n|dữ liệu nhạy cảm|Don't send sensitive data by personal email.|Đừng gửi dữ liệu nhạy cảm qua email cá nhân.
+access card|/ˈækses kɑːd/|n|thẻ ra vào|Use your access card to enter the server room.|Dùng thẻ ra vào để vào phòng máy chủ.
+surveillance camera|/səˈveɪləns ˈkæmərə/|n|camera giám sát|We installed surveillance cameras in the warehouse.|Chúng tôi đã lắp camera giám sát trong kho.

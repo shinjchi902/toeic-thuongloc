@@ -1,0 +1,74 @@
+corporation|/ˌkɔːpəˈreɪʃn/|n|tập đoàn|She works for a large Japanese corporation.|Cô ấy làm cho một tập đoàn lớn của Nhật.
+firm|/fɜːm/|n|công ty|He works at a law firm.|Anh ấy làm ở một công ty luật.
+merger|/ˈmɜːdʒə(r)/|n|sự sáp nhập|The merger created the biggest bank in the region.|Việc sáp nhập tạo ra ngân hàng lớn nhất khu vực.
+partner|/ˈpɑːtnə(r)/|n|đối tác|Our partner in Korea supplies the chips.|Đối tác Hàn Quốc của chúng tôi cung cấp chip.
+investor|/ɪnˈvestə(r)/|n|nhà đầu tư|The investors were happy with the results.|Các nhà đầu tư hài lòng với kết quả.
+shareholder|/ˈʃeəhəʊldə(r)/|n|cổ đông|The shareholders meet once a year.|Các cổ đông họp mỗi năm một lần.
+board of directors|/bɔːd əv dəˈrektəz/|n|hội đồng quản trị|The board of directors approved the plan.|Hội đồng quản trị đã thông qua kế hoạch.
+executive|/ɪɡˈzekjətɪv/|n|giám đốc điều hành, lãnh đạo|The executive will visit our factory next week.|Vị lãnh đạo sẽ thăm nhà máy chúng tôi tuần sau.
+strategy|/ˈstrætədʒi/|n|chiến lược|We need a new strategy for online sales.|Chúng ta cần một chiến lược mới cho bán hàng trực tuyến.
+growth|/ɡrəʊθ/|n|sự tăng trưởng|The company had strong growth this year.|Công ty tăng trưởng mạnh năm nay.
+decline|/dɪˈklaɪn/|v,n|suy giảm; từ chối|Sales declined in the last quarter.|Doanh số giảm trong quý vừa rồi.
+industry|/ˈɪndəstri/|n|ngành công nghiệp|The auto industry is changing fast.|Ngành ô tô đang thay đổi nhanh.
+economy|/ɪˈkɒnəmi/|n|nền kinh tế|The economy is growing slowly.|Nền kinh tế đang tăng trưởng chậm.
+export|/ˈekspɔːt/|n,v|xuất khẩu|We export machine parts to Japan.|Chúng tôi xuất khẩu linh kiện máy sang Nhật.
+import|/ˈɪmpɔːt/|n,v|nhập khẩu|The company imports raw materials from China.|Công ty nhập khẩu nguyên liệu từ Trung Quốc.
+customs|/ˈkʌstəmz/|n|hải quan|The shipment is waiting at customs.|Lô hàng đang chờ ở hải quan.
+logistics|/ləˈdʒɪstɪks/|n|hậu cần, vận chuyển|Our logistics team plans every delivery.|Đội hậu cần lên kế hoạch cho từng chuyến giao hàng.
+transport|/ˈtrænspɔːt/|n,v|vận chuyển|The goods are transported by truck.|Hàng hóa được vận chuyển bằng xe tải.
+vehicle|/ˈviːəkl/|n|phương tiện, xe cộ|Company vehicles must be parked in Zone B.|Xe công ty phải đỗ ở Khu B.
+traffic|/ˈtræfɪk/|n|giao thông|I was late because of heavy traffic.|Tôi đến muộn vì kẹt xe.
+commute|/kəˈmjuːt/|v,n|đi làm hằng ngày|My commute takes about thirty minutes.|Quãng đường đi làm của tôi mất khoảng ba mươi phút.
+public transportation|/ˌpʌblɪk ˌtrænspɔːˈteɪʃn/|n|phương tiện công cộng|Many people use public transportation in the city.|Nhiều người dùng phương tiện công cộng trong thành phố.
+route|/ruːt/|n|tuyến đường|This bus route goes to the industrial zone.|Tuyến xe buýt này đi đến khu công nghiệp.
+office supplies|/ˈɒfɪs səˌplaɪz/|n|văn phòng phẩm|We order office supplies every month.|Chúng tôi đặt văn phòng phẩm hằng tháng.
+photocopier|/ˈfəʊtəʊkɒpiə(r)/|n|máy photocopy|The photocopier on the second floor is broken.|Máy photocopy ở tầng hai bị hỏng.
+cabinet|/ˈkæbɪnət/|n|tủ (hồ sơ)|The contracts are kept in the locked cabinet.|Các hợp đồng được cất trong tủ có khóa.
+drawer|/drɔː(r)/|n|ngăn kéo|The keys are in the top drawer.|Chìa khóa ở trong ngăn kéo trên cùng.
+desk|/desk/|n|bàn làm việc|Please leave the documents on my desk.|Vui lòng để tài liệu trên bàn của tôi.
+lobby|/ˈlɒbi/|n|sảnh|I will wait for you in the lobby.|Tôi sẽ đợi anh ở sảnh.
+reception|/rɪˈsepʃn/|n|quầy lễ tân; tiệc chiêu đãi|Please sign in at reception.|Vui lòng đăng ký tại quầy lễ tân.
+receptionist|/rɪˈsepʃənɪst/|n|lễ tân|The receptionist answered the phone.|Lễ tân đã nghe điện thoại.
+visitor|/ˈvɪzɪtə(r)/|n|khách tham quan|Visitors must wear a badge.|Khách tham quan phải đeo thẻ.
+cafeteria|/ˌkæfəˈtɪəriə/|n|nhà ăn|Lunch is served in the cafeteria at noon.|Bữa trưa được phục vụ ở nhà ăn lúc mười hai giờ.
+break|/breɪk/|n|giờ nghỉ|Let's take a ten-minute break.|Hãy nghỉ giải lao mười phút.
+lunch break|/lʌntʃ breɪk/|n|giờ nghỉ trưa|I study English during my lunch break.|Tôi học tiếng Anh trong giờ nghỉ trưa.
+weekday|/ˈwiːkdeɪ/|n|ngày trong tuần|The office is open on weekdays only.|Văn phòng chỉ mở cửa vào các ngày trong tuần.
+weekend|/ˌwiːkˈend/|n|cuối tuần|I spend weekends with my wife and kids.|Tôi dành cuối tuần cho vợ và các con.
+holiday|/ˈhɒlədeɪ/|n|ngày lễ, kỳ nghỉ|The office will be closed for the holiday.|Văn phòng sẽ đóng cửa nghỉ lễ.
+vacation|/vəˈkeɪʃn/|n|kỳ nghỉ|We are going on vacation in June.|Chúng tôi sẽ đi nghỉ vào tháng Sáu.
+absent|/ˈæbsənt/|adj|vắng mặt|Two workers were absent today.|Hôm nay có hai công nhân vắng mặt.
+punctual|/ˈpʌŋktʃuəl/|adj|đúng giờ|Please be punctual for the interview.|Vui lòng đến phỏng vấn đúng giờ.
+on time|/ɒn taɪm/|phr|đúng giờ|The train arrived on time.|Tàu đến đúng giờ.
+in advance|/ɪn ədˈvɑːns/|phr|trước (thời hạn)|Please book the room in advance.|Vui lòng đặt phòng trước.
+as soon as|/əz suːn əz/|phr|ngay khi|Call me as soon as you arrive.|Gọi tôi ngay khi anh đến nơi.
+on behalf of|/ɒn bɪˈhɑːf əv/|phr|thay mặt cho|I am writing on behalf of my manager.|Tôi viết thư này thay mặt quản lý của tôi.
+regarding|/rɪˈɡɑːdɪŋ/|prep|về việc|I am calling regarding your order.|Tôi gọi về đơn hàng của anh.
+throughout|/θruːˈaʊt/|prep|suốt, khắp|The system worked well throughout the year.|Hệ thống chạy tốt suốt cả năm.
+within|/wɪˈðɪn/|prep|trong vòng|Please reply within 24 hours.|Vui lòng trả lời trong vòng 24 giờ.
+prior to|/ˈpraɪə tə/|prep|trước khi|Please arrive 15 minutes prior to the interview.|Vui lòng đến trước buổi phỏng vấn 15 phút.
+upon|/əˈpɒn/|prep|ngay khi, khi|Payment is due upon delivery.|Thanh toán khi nhận hàng.
+whether|/ˈweðə(r)/|conj|liệu, có... hay không|I don't know whether he will come.|Tôi không biết liệu anh ấy có đến không.
+both|/bəʊθ/|det|cả hai|Both options are good.|Cả hai phương án đều tốt.
+either|/ˈaɪðə(r)/|det|một trong hai|You can pay by either cash or card.|Anh có thể trả bằng tiền mặt hoặc thẻ.
+neither|/ˈnaɪðə(r)/|det|không cái nào (trong hai)|Neither computer is working.|Không máy tính nào trong hai cái hoạt động.
+each|/iːtʃ/|det|mỗi|Each room has a projector.|Mỗi phòng đều có máy chiếu.
+every|/ˈevri/|det|mọi, mỗi|I practice English every day.|Tôi luyện tiếng Anh mỗi ngày.
+among|/əˈmʌŋ/|prep|trong số|He is among the best engineers in the company.|Anh ấy nằm trong số kỹ sư giỏi nhất công ty.
+between|/bɪˈtwiːn/|prep|giữa (hai)|The meeting is between 2 and 3 p.m.|Cuộc họp diễn ra từ 2 đến 3 giờ chiều.
+during|/ˈdjʊərɪŋ/|prep|trong suốt|Phones must be off during the test.|Điện thoại phải tắt trong suốt bài thi.
+until|/ənˈtɪl/|prep|cho đến khi|The store is open until 10 p.m.|Cửa hàng mở cửa đến 10 giờ tối.
+by|/baɪ/|prep|trước (thời hạn); bởi|Please finish it by Friday.|Vui lòng hoàn thành trước thứ Sáu.
+beyond|/bɪˈjɒnd/|prep|vượt quá|The repair is beyond my skills.|Việc sửa chữa này vượt quá khả năng của tôi.
+nearly|/ˈnɪəli/|adv|gần như|I have nearly finished the project.|Tôi gần như đã xong dự án.
+directly|/dəˈrektli/|adv|trực tiếp|You can contact the supplier directly.|Anh có thể liên hệ trực tiếp với nhà cung cấp.
+promptly|/ˈprɒmptli/|adv|nhanh chóng, đúng giờ|The meeting will start promptly at nine.|Cuộc họp sẽ bắt đầu đúng chín giờ.
+previously|/ˈpriːviəsli/|adv|trước đây|I previously worked as a warehouse clerk.|Trước đây tôi làm nhân viên kho.
+temporarily|/ˈtemprərəli/|adv|tạm thời|The website is temporarily unavailable.|Trang web tạm thời không truy cập được.
+especially|/ɪˈspeʃəli/|adv|đặc biệt là|I like Vietnamese food, especially pho.|Tôi thích món Việt, đặc biệt là phở.
+probably|/ˈprɒbəbli/|adv|có lẽ|He will probably be late today.|Có lẽ hôm nay anh ấy sẽ đến muộn.
+actually|/ˈæktʃuəli/|adv|thực ra|Actually, the problem was the cable.|Thực ra, vấn đề nằm ở sợi cáp.
+easily|/ˈiːzɪli/|adv|dễ dàng|You can easily change the settings.|Anh có thể dễ dàng thay đổi cài đặt.
+highly|/ˈhaɪli/|adv|rất, hết sức|She is highly experienced in accounting.|Cô ấy rất giàu kinh nghiệm kế toán.
+significantly|/sɪɡˈnɪfɪkəntli/|adv|đáng kể|Costs dropped significantly last year.|Chi phí đã giảm đáng kể năm ngoái.
+gradually|/ˈɡrædʒuəli/|adv|dần dần|My English is gradually improving.|Tiếng Anh của tôi đang tiến bộ dần.

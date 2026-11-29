@@ -1,0 +1,60 @@
+code|/kəʊd/|n,v|mã nguồn; viết mã|I write code in C# every day.|Ngày nào tôi cũng viết mã C#.
+developer|/dɪˈveləpə(r)/|n|lập trình viên|The developer fixed the issue quickly.|Lập trình viên đã sửa lỗi nhanh chóng.
+programming|/ˈprəʊɡræmɪŋ/|n|lập trình|Programming takes a lot of practice.|Lập trình cần luyện tập rất nhiều.
+feature request|/ˈfiːtʃə rɪˈkwest/|n|yêu cầu tính năng|The sales team sent a new feature request.|Phòng kinh doanh gửi một yêu cầu tính năng mới.
+requirement analysis|/rɪˈkwaɪəmənt əˈnæləsɪs/|n|phân tích yêu cầu|Requirement analysis is the first step of the project.|Phân tích yêu cầu là bước đầu tiên của dự án.
+test|/test/|v,n|kiểm thử; bài kiểm tra|Please test the new screen before Friday.|Vui lòng kiểm thử màn hình mới trước thứ Sáu.
+release|/rɪˈliːs/|v,n|phát hành|We release updates every two weeks.|Chúng tôi phát hành bản cập nhật hai tuần một lần.
+patch|/pætʃ/|n|bản vá|Microsoft released a security patch today.|Microsoft đã phát hành một bản vá bảo mật hôm nay.
+compatible|/kəmˈpætəbl/|adj|tương thích|This software is not compatible with Windows 7.|Phần mềm này không tương thích với Windows 7.
+interface|/ˈɪntəfeɪs/|n|giao diện|The new interface is easy to use.|Giao diện mới dễ sử dụng.
+user-friendly|/ˌjuːzə ˈfrendli/|adj|thân thiện với người dùng|We want a user-friendly app for the workers.|Chúng tôi muốn một ứng dụng thân thiện cho công nhân.
+function|/ˈfʌŋkʃn/|n,v|chức năng; hoạt động|The search function does not work.|Chức năng tìm kiếm không hoạt động.
+module|/ˈmɒdjuːl/|n|phân hệ, mô-đun|The ERP has a module for inventory.|Hệ thống ERP có một phân hệ cho tồn kho.
+integrate|/ˈɪntɪɡreɪt/|v|tích hợp|We integrated the app with Outlook.|Chúng tôi đã tích hợp ứng dụng với Outlook.
+synchronize|/ˈsɪŋkrənaɪz/|v|đồng bộ|My phone synchronizes with my laptop.|Điện thoại của tôi đồng bộ với máy tính xách tay.
+license|/ˈlaɪsns/|n|giấy phép, bản quyền|We bought 50 Office licenses.|Chúng tôi đã mua 50 bản quyền Office.
+vendor|/ˈvendə(r)/|n|nhà cung cấp (phần mềm/thiết bị)|The ERP vendor will send an engineer.|Nhà cung cấp ERP sẽ cử một kỹ sư đến.
+specification|/ˌspesɪfɪˈkeɪʃn/|n|thông số kỹ thuật|Check the specifications before you buy.|Kiểm tra thông số kỹ thuật trước khi mua.
+performance issue|/pəˈfɔːməns ˈɪʃuː/|n|vấn đề hiệu năng|We have a performance issue with the database.|Chúng tôi gặp vấn đề hiệu năng với cơ sở dữ liệu.
+slow|/sləʊ/|adj|chậm|The system is slow in the morning.|Hệ thống chạy chậm vào buổi sáng.
+speed|/spiːd/|n|tốc độ|The new switch improved network speed.|Bộ chuyển mạch mới đã cải thiện tốc độ mạng.
+memory|/ˈmeməri/|n|bộ nhớ (RAM)|This computer needs more memory.|Máy tính này cần thêm bộ nhớ.
+disk|/dɪsk/|n|ổ đĩa|The disk is almost full.|Ổ đĩa gần đầy.
+log|/lɒɡ/|n|nhật ký hệ thống|Check the log to find the error.|Kiểm tra nhật ký hệ thống để tìm lỗi.
+schedule a task|/ˈskedʒuːl ə tɑːsk/|v|lập lịch tác vụ|I scheduled a task to run at midnight.|Tôi đã lập lịch cho một tác vụ chạy lúc nửa đêm.
+alert|/əˈlɜːt/|n,v|cảnh báo|The system sends an alert when the disk is full.|Hệ thống gửi cảnh báo khi ổ đĩa đầy.
+notification|/ˌnəʊtɪfɪˈkeɪʃn/|n|thông báo|Turn on notifications to get reminders.|Bật thông báo để nhận lời nhắc.
+email address|/ˈiːmeɪl əˈdres/|n|địa chỉ email|Please type your email address carefully.|Vui lòng gõ cẩn thận địa chỉ email của anh.
+attachment|/əˈtætʃmənt/|n|tệp đính kèm|The attachment is too large to send.|Tệp đính kèm quá lớn để gửi.
+spam|/spæm/|n|thư rác|The email went to my spam folder.|Email đã vào thư mục thư rác của tôi.
+contact list|/ˈkɒntækt lɪst/|n|danh bạ|I imported the contact list into Outlook.|Tôi đã nhập danh bạ vào Outlook.
+calendar|/ˈkælɪndə(r)/|n|lịch|I added the meeting to my calendar.|Tôi đã thêm cuộc họp vào lịch.
+spreadsheet|/ˈspredʃiːt/|n|bảng tính|I keep all the data in a spreadsheet.|Tôi lưu toàn bộ dữ liệu trong một bảng tính.
+formula|/ˈfɔːmjələ(r)/|n|công thức|This formula calculates the total cost.|Công thức này tính tổng chi phí.
+chart|/tʃɑːt/|n|biểu đồ|The chart shows sales for each month.|Biểu đồ thể hiện doanh số từng tháng.
+dashboard|/ˈdæʃbɔːd/|n|bảng điều khiển, trang tổng quan|The manager checks the dashboard every morning.|Quản lý xem trang tổng quan mỗi sáng.
+report generation|/rɪˈpɔːt ˌdʒenəˈreɪʃn/|n|tạo báo cáo|Report generation now takes only a minute.|Việc tạo báo cáo giờ chỉ mất một phút.
+workflow|/ˈwɜːkfləʊ/|n|quy trình làm việc|The new workflow saves a lot of time.|Quy trình làm việc mới tiết kiệm nhiều thời gian.
+approval process|/əˈpruːvl ˈprəʊses/|n|quy trình phê duyệt|The approval process is now online.|Quy trình phê duyệt giờ đã được đưa lên mạng.
+digital|/ˈdɪdʒɪtl/|adj|kỹ thuật số|We are moving from paper to digital forms.|Chúng tôi đang chuyển từ biểu mẫu giấy sang biểu mẫu số.
+digital transformation|/ˈdɪdʒɪtl ˌtrænsfəˈmeɪʃn/|n|chuyển đổi số|Digital transformation is a big goal for our factory.|Chuyển đổi số là một mục tiêu lớn của nhà máy chúng tôi.
+paperless|/ˈpeɪpələs/|adj|không dùng giấy|We want a paperless office by next year.|Chúng tôi muốn có văn phòng không giấy tờ vào năm sau.
+scan|/skæn/|v,n|quét|Scan the invoice and save it as a PDF.|Quét hóa đơn và lưu dưới dạng PDF.
+barcode|/ˈbɑːkəʊd/|n|mã vạch|Workers scan the barcode on each box.|Công nhân quét mã vạch trên từng thùng.
+online|/ˌɒnˈlaɪn/|adj,adv|trực tuyến|The training is online this year.|Năm nay khóa đào tạo diễn ra trực tuyến.
+offline|/ˌɒfˈlaɪn/|adj,adv|ngoại tuyến|The app also works offline.|Ứng dụng cũng hoạt động khi ngoại tuyến.
+website|/ˈwebsaɪt/|n|trang web|Our website was updated last month.|Trang web của chúng tôi đã được cập nhật tháng trước.
+browser|/ˈbraʊzə(r)/|n|trình duyệt|Please clear your browser cache.|Vui lòng xóa bộ nhớ đệm của trình duyệt.
+link|/lɪŋk/|n|đường dẫn|Click the link to reset your password.|Nhấp vào đường dẫn để đặt lại mật khẩu.
+click|/klɪk/|v|nhấp chuột|Click the Save button at the top.|Nhấp nút Lưu ở phía trên.
+select|/sɪˈlekt/|v|chọn|Select the date range and press OK.|Chọn khoảng ngày và nhấn OK.
+enter|/ˈentə(r)/|v|nhập; đi vào|Enter your employee ID to continue.|Nhập mã nhân viên để tiếp tục.
+delete|/dɪˈliːt/|v|xóa|Don't delete any files from this folder.|Đừng xóa tập tin nào trong thư mục này.
+recover|/rɪˈkʌvə(r)/|v|phục hồi|Can you recover the deleted email?|Anh có thể phục hồi email đã xóa không?
+default|/dɪˈfɔːlt/|n,adj|mặc định|The default password must be changed.|Mật khẩu mặc định phải được đổi.
+manually|/ˈmænjuəli/|adv|thủ công, bằng tay|We used to enter the data manually.|Trước đây chúng tôi nhập dữ liệu bằng tay.
+tool|/tuːl/|n|công cụ|I built a tool to import contacts into Outlook.|Tôi đã làm một công cụ nhập danh bạ vào Outlook.
+system administrator|/ˈsɪstəm ədˈmɪnɪstreɪtə(r)/|n|quản trị hệ thống|The system administrator manages all user accounts.|Quản trị hệ thống quản lý mọi tài khoản người dùng.
+infrastructure|/ˈɪnfrəstrʌktʃə(r)/|n|cơ sở hạ tầng|We need to upgrade our IT infrastructure.|Chúng tôi cần nâng cấp hạ tầng IT.
+documentation|/ˌdɒkjumenˈteɪʃn/|n|tài liệu hướng dẫn|Good documentation saves time for new staff.|Tài liệu tốt giúp nhân viên mới tiết kiệm thời gian.

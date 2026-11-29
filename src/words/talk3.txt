@@ -1,0 +1,59 @@
+explain the problem|/ɪkˈspleɪn ðə ˈprɒbləm/|phr|giải thích vấn đề|Let me explain the problem step by step.|Để tôi giải thích vấn đề từng bước.
+walk through|/wɔːk θruː/|phr|hướng dẫn qua từng bước|Can you walk me through the new process?|Anh có thể hướng dẫn tôi từng bước quy trình mới không?
+in short|/ɪn ʃɔːt/|phr|tóm lại|In short, we need a new server.|Tóm lại, chúng ta cần máy chủ mới.
+to be honest|/tə bi ˈɒnɪst/|phr|thành thật mà nói|To be honest, I don't like the new design.|Thành thật mà nói, tôi không thích thiết kế mới.
+as far as I know|/əz fɑːr əz aɪ nəʊ/|phr|theo như tôi biết|As far as I know, the meeting is still on.|Theo như tôi biết, cuộc họp vẫn diễn ra.
+what do you think|/wɒt də juː θɪŋk/|phr|anh nghĩ sao|What do you think about this idea?|Anh nghĩ sao về ý tưởng này?
+I suggest that|/aɪ səˈdʒest ðæt/|phr|tôi đề nghị rằng|I suggest that we test it first.|Tôi đề nghị chúng ta thử nghiệm trước.
+how about|/haʊ əˈbaʊt/|phr|thế còn... thì sao|How about meeting on Thursday?|Họp vào thứ Năm thì sao?
+it depends|/ɪt dɪˈpendz/|phr|còn tùy|It depends on the budget.|Còn tùy vào ngân sách.
+make a decision|/meɪk ə dɪˈsɪʒn/|phr|đưa ra quyết định|We need to make a decision today.|Chúng ta cần đưa ra quyết định hôm nay.
+on the same page|/ɒn ðə seɪm peɪdʒ/|phr|cùng quan điểm, hiểu như nhau|Let's make sure we are on the same page.|Hãy đảm bảo chúng ta hiểu giống nhau.
+brainstorm|/ˈbreɪnstɔːm/|v|động não, cùng nghĩ ý tưởng|Let's brainstorm ideas to cut costs.|Hãy cùng nghĩ ý tưởng để cắt giảm chi phí.
+present|/prɪˈzent/|v|trình bày|I will present the results on Friday.|Tôi sẽ trình bày kết quả vào thứ Sáu.
+slide|/slaɪd/|n|trang trình chiếu|Please look at the next slide.|Mời mọi người xem trang chiếu tiếp theo.
+figure|/ˈfɪɡə(r)/|n|con số; hình|The figures show a clear increase.|Các con số cho thấy sự tăng rõ rệt.
+graph|/ɡrɑːf/|n|đồ thị|This graph shows the number of tickets per week.|Đồ thị này cho thấy số phiếu hỗ trợ mỗi tuần.
+compared to|/kəmˈpeəd tə/|phr|so với|Compared to last year, costs are lower.|So với năm ngoái, chi phí thấp hơn.
+rise|/raɪz/|v,n|tăng lên|Prices usually rise at the end of the year.|Giá thường tăng vào cuối năm.
+drop|/drɒp/|v,n|giảm; rơi|The number of errors dropped by half.|Số lỗi đã giảm một nửa.
+steady|/ˈstedi/|adj|ổn định, đều|Sales remained steady all year.|Doanh số giữ ổn định cả năm.
+question and answer|/ˈkwestʃən ənd ˈɑːnsə(r)/|n|hỏi đáp|We will have a question and answer session at the end.|Cuối buổi sẽ có phần hỏi đáp.
+conclusion|/kənˈkluːʒn/|n|kết luận|In conclusion, the project was a success.|Tóm lại, dự án đã thành công.
+colleague from abroad|/ˈkɒliːɡ frəm əˈbrɔːd/|n|đồng nghiệp nước ngoài|I often talk with colleagues from abroad.|Tôi thường trò chuyện với các đồng nghiệp nước ngoài.
+culture|/ˈkʌltʃə(r)/|n|văn hóa|Every company has its own culture.|Mỗi công ty có văn hóa riêng.
+respect|/rɪˈspekt/|n,v|sự tôn trọng; tôn trọng|We respect different opinions.|Chúng tôi tôn trọng các ý kiến khác nhau.
+polite|/pəˈlaɪt/|adj|lịch sự|Always be polite to customers.|Luôn lịch sự với khách hàng.
+honest|/ˈɒnɪst/|adj|trung thực|Be honest about what you don't know.|Hãy trung thực về những gì anh không biết.
+patient|/ˈpeɪʃnt/|adj|kiên nhẫn|You need to be patient when you learn a language.|Bạn cần kiên nhẫn khi học một ngôn ngữ.
+friendly|/ˈfrendli/|adj|thân thiện|The new manager is very friendly.|Quản lý mới rất thân thiện.
+helpful|/ˈhelpfl/|adj|hữu ích; hay giúp đỡ|Thanks, that was really helpful.|Cảm ơn, điều đó thật sự hữu ích.
+congratulations|/kənˌɡrætʃuˈleɪʃnz/|n|chúc mừng|Congratulations on your promotion!|Chúc mừng anh được thăng chức!
+welcome aboard|/ˈwelkəm əˈbɔːd/|phr|chào mừng gia nhập|Welcome aboard! We're happy to have you.|Chào mừng gia nhập! Chúng tôi rất vui có anh.
+farewell|/ˌfeəˈwel/|n|chia tay|We had a farewell party for Mr. Tan.|Chúng tôi đã tổ chức tiệc chia tay ông Tân.
+take care|/teɪk keə(r)/|phr|bảo trọng|See you next week. Take care!|Hẹn gặp tuần sau. Bảo trọng nhé!
+have a nice weekend|/hæv ə naɪs ˌwiːkˈend/|phr|chúc cuối tuần vui vẻ|Bye everyone, have a nice weekend!|Tạm biệt mọi người, chúc cuối tuần vui vẻ!
+it's my pleasure|/ɪts maɪ ˈpleʒə(r)/|phr|rất hân hạnh, không có chi|It's my pleasure to help you.|Rất vui được giúp anh.
+no problem|/nəʊ ˈprɒbləm/|phr|không vấn đề gì|No problem, I'll fix it now.|Không vấn đề gì, tôi sửa ngay.
+of course|/əv kɔːs/|phr|tất nhiên|Of course, I can help you with that.|Tất nhiên, tôi có thể giúp anh việc đó.
+I'm not sure|/aɪm nɒt ʃʊə(r)/|phr|tôi không chắc|I'm not sure, but I can find out.|Tôi không chắc, nhưng tôi có thể tìm hiểu.
+right away|/raɪt əˈweɪ/|phr|ngay lập tức|I'll send it right away.|Tôi sẽ gửi ngay.
+in a minute|/ɪn ə ˈmɪnɪt/|phr|một lát nữa|I'll be there in a minute.|Tôi sẽ đến đó trong một lát.
+on my way|/ɒn maɪ weɪ/|phr|đang trên đường đến|I'm on my way to the server room.|Tôi đang trên đường đến phòng máy chủ.
+running late|/ˈrʌnɪŋ leɪt/|phr|đang bị trễ|Sorry, I'm running late because of traffic.|Xin lỗi, tôi đang bị trễ vì kẹt xe.
+reschedule|/ˌriːˈʃedjuːl/|v|dời lịch|Can we reschedule the meeting to Monday?|Chúng ta có thể dời cuộc họp sang thứ Hai không?
+check with|/tʃek wɪð/|phr|hỏi ý kiến, xác nhận với|Let me check with my manager first.|Để tôi hỏi ý kiến quản lý trước.
+in the meantime|/ɪn ðə ˈmiːntaɪm/|phr|trong lúc chờ đợi|In the meantime, please use the other printer.|Trong lúc chờ, vui lòng dùng máy in kia.
+heads-up|/ˈhedz ʌp/|n|lời báo trước|Thanks for the heads-up about the power cut.|Cảm ơn đã báo trước về việc cúp điện.
+touch base|/tʌtʃ beɪs/|phr|trao đổi nhanh|Let's touch base after lunch.|Hãy trao đổi nhanh sau bữa trưa.
+team-building|/ˈtiːm bɪldɪŋ/|n|hoạt động gắn kết đội|We go on a team-building trip every summer.|Mỗi mùa hè chúng tôi đi du lịch gắn kết đội.
+work-life balance|/ˌwɜːk laɪf ˈbæləns/|n|cân bằng công việc và cuộc sống|This company offers a good work-life balance.|Công ty này mang lại sự cân bằng tốt giữa công việc và cuộc sống.
+career goal|/kəˈrɪə ɡəʊl/|n|mục tiêu nghề nghiệp|My career goal is to work in an international team.|Mục tiêu nghề nghiệp của tôi là làm việc trong một nhóm quốc tế.
+job description|/dʒɒb dɪˈskrɪpʃn/|n|bản mô tả công việc|Please read the job description carefully.|Vui lòng đọc kỹ bản mô tả công việc.
+cover letter|/ˈkʌvə ˈletə(r)/|n|thư xin việc|I wrote a short cover letter in English.|Tôi đã viết một thư xin việc ngắn bằng tiếng Anh.
+job offer|/dʒɒb ˈɒfə(r)/|n|lời mời làm việc|I received a job offer from a Japanese company.|Tôi nhận được lời mời làm việc từ một công ty Nhật.
+negotiate salary|/nɪˈɡəʊʃieɪt ˈsæləri/|v|thương lượng lương|It's normal to negotiate salary politely.|Thương lượng lương một cách lịch sự là bình thường.
+gross salary|/ɡrəʊs ˈsæləri/|n|lương gộp (trước thuế)|The gross salary is 25 million dong.|Lương gộp là 25 triệu đồng.
+net salary|/net ˈsæləri/|n|lương thực nhận|My net salary is lower after tax.|Lương thực nhận của tôi thấp hơn sau thuế.
+health check|/helθ tʃek/|n|khám sức khỏe|New staff must have a health check.|Nhân viên mới phải khám sức khỏe.
+onboarding|/ˈɒnbɔːdɪŋ/|n|quá trình hội nhập nhân viên mới|The onboarding program lasts one week.|Chương trình hội nhập nhân viên mới kéo dài một tuần.

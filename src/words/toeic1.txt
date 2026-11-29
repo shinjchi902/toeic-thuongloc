@@ -1,0 +1,82 @@
+# word|ipa|pos|nghĩa|example_en|example_vi
+agenda|/əˈdʒendə/|n|chương trình họp, nghị sự|Please send me the agenda before the meeting.|Vui lòng gửi tôi chương trình họp trước buổi họp.
+attend|/əˈtend/|v|tham dự|I will attend the training on Friday.|Tôi sẽ tham dự buổi đào tạo vào thứ Sáu.
+schedule|/ˈskedʒuːl/|n,v|lịch trình; lên lịch|Let's schedule a call for next Monday.|Hãy lên lịch một cuộc gọi vào thứ Hai tới.
+postpone|/pəʊstˈpəʊn/|v|hoãn lại|The meeting was postponed until next week.|Cuộc họp đã bị hoãn đến tuần sau.
+deadline|/ˈdedlaɪn/|n|hạn chót|The deadline for this report is Thursday.|Hạn chót của báo cáo này là thứ Năm.
+colleague|/ˈkɒliːɡ/|n|đồng nghiệp|My colleague helped me fix the printer.|Đồng nghiệp đã giúp tôi sửa máy in.
+department|/dɪˈpɑːtmənt/|n|phòng ban|She works in the accounting department.|Cô ấy làm ở phòng kế toán.
+manager|/ˈmænɪdʒə(r)/|n|quản lý|I need to ask my manager first.|Tôi cần hỏi quản lý của tôi trước.
+employee|/ɪmˈplɔɪiː/|n|nhân viên|Every employee must wear a badge.|Mọi nhân viên phải đeo thẻ.
+hire|/haɪə(r)/|v|thuê, tuyển dụng|The company plans to hire two engineers.|Công ty dự định tuyển hai kỹ sư.
+applicant|/ˈæplɪkənt/|n|người nộp đơn, ứng viên|Each applicant must send a resume.|Mỗi ứng viên phải gửi một bản sơ yếu lý lịch.
+position|/pəˈzɪʃn/|n|vị trí, chức vụ|He applied for the IT support position.|Anh ấy ứng tuyển vị trí hỗ trợ IT.
+salary|/ˈsæləri/|n|lương|The salary is paid at the end of each month.|Lương được trả vào cuối mỗi tháng.
+promote|/prəˈməʊt/|v|thăng chức; quảng bá|She was promoted to team leader last year.|Cô ấy được thăng chức trưởng nhóm năm ngoái.
+retire|/rɪˈtaɪə(r)/|v|nghỉ hưu|Mr. Lee will retire next month.|Ông Lee sẽ nghỉ hưu vào tháng tới.
+resign|/rɪˈzaɪn/|v|từ chức, nghỉ việc|He resigned to start his own business.|Anh ấy nghỉ việc để tự kinh doanh.
+benefit|/ˈbenɪfɪt/|n|phúc lợi, lợi ích|Health insurance is one of our benefits.|Bảo hiểm y tế là một trong các phúc lợi của chúng tôi.
+experience|/ɪkˈspɪəriəns/|n|kinh nghiệm|I have five years of experience in IT.|Tôi có năm năm kinh nghiệm trong ngành IT.
+qualified|/ˈkwɒlɪfaɪd/|adj|đủ năng lực, đủ tiêu chuẩn|We need a qualified technician.|Chúng tôi cần một kỹ thuật viên đủ năng lực.
+requirement|/rɪˈkwaɪəmənt/|n|yêu cầu|English is a requirement for this job.|Tiếng Anh là một yêu cầu của công việc này.
+training|/ˈtreɪnɪŋ/|n|sự đào tạo|New staff receive two weeks of training.|Nhân viên mới được đào tạo hai tuần.
+supervisor|/ˈsuːpəvaɪzə(r)/|n|người giám sát|Report any problem to your supervisor.|Hãy báo mọi vấn đề cho người giám sát của bạn.
+staff|/stɑːf/|n|đội ngũ nhân viên|All staff should attend the safety meeting.|Toàn bộ nhân viên nên dự cuộc họp an toàn.
+contract|/ˈkɒntrækt/|n|hợp đồng|Please read the contract carefully before signing.|Vui lòng đọc kỹ hợp đồng trước khi ký.
+sign|/saɪn/|v|ký tên|The director will sign the contract today.|Giám đốc sẽ ký hợp đồng hôm nay.
+negotiate|/nɪˈɡəʊʃieɪt/|v|đàm phán|We negotiated a better price with the supplier.|Chúng tôi đã đàm phán được giá tốt hơn với nhà cung cấp.
+terms|/tɜːmz/|n|điều khoản|Both sides agreed to the terms.|Hai bên đã đồng ý với các điều khoản.
+agreement|/əˈɡriːmənt/|n|thỏa thuận|We reached an agreement after two hours.|Chúng tôi đạt được thỏa thuận sau hai giờ.
+client|/ˈklaɪənt/|n|khách hàng|The client asked for a new quotation.|Khách hàng yêu cầu một báo giá mới.
+customer|/ˈkʌstəmə(r)/|n|khách hàng (mua hàng)|The customer wants a refund.|Khách hàng muốn được hoàn tiền.
+supplier|/səˈplaɪə(r)/|n|nhà cung cấp|Our supplier delivers steel every week.|Nhà cung cấp giao thép cho chúng tôi mỗi tuần.
+order|/ˈɔːdə(r)/|n,v|đơn hàng; đặt hàng|I ordered new keyboards for the office.|Tôi đã đặt bàn phím mới cho văn phòng.
+deliver|/dɪˈlɪvə(r)/|v|giao hàng|The parts will be delivered tomorrow morning.|Linh kiện sẽ được giao vào sáng mai.
+shipment|/ˈʃɪpmənt/|n|lô hàng|The shipment arrived two days late.|Lô hàng đến trễ hai ngày.
+invoice|/ˈɪnvɔɪs/|n|hóa đơn|Please attach the invoice to the email.|Vui lòng đính kèm hóa đơn vào email.
+payment|/ˈpeɪmənt/|n|sự thanh toán|Payment is due within 30 days.|Hạn thanh toán là trong vòng 30 ngày.
+receipt|/rɪˈsiːt/|n|biên lai|Keep the receipt for your records.|Hãy giữ biên lai để lưu hồ sơ.
+refund|/ˈriːfʌnd/|n|tiền hoàn lại|You can get a full refund within a week.|Bạn có thể được hoàn tiền toàn bộ trong vòng một tuần.
+discount|/ˈdɪskaʊnt/|n|giảm giá|They offer a 10 percent discount for large orders.|Họ giảm giá 10 phần trăm cho đơn hàng lớn.
+purchase|/ˈpɜːtʃəs/|v,n|mua; việc mua|We purchased three new laptops this month.|Tháng này chúng tôi đã mua ba máy tính xách tay mới.
+budget|/ˈbʌdʒɪt/|n|ngân sách|The IT budget is limited this year.|Ngân sách IT năm nay có hạn.
+expense|/ɪkˈspens/|n|chi phí|Travel expenses will be paid by the company.|Chi phí đi lại sẽ do công ty chi trả.
+cost|/kɒst/|n,v|chi phí; có giá|How much does the new software cost?|Phần mềm mới có giá bao nhiêu?
+estimate|/ˈestɪmeɪt/|v,n|ước tính|I estimate the repair will take two days.|Tôi ước tính việc sửa chữa sẽ mất hai ngày.
+quotation|/kwəʊˈteɪʃn/|n|bảng báo giá|Could you send us a quotation for 50 units?|Anh có thể gửi chúng tôi báo giá cho 50 chiếc không?
+profit|/ˈprɒfɪt/|n|lợi nhuận|The company's profit rose by 8 percent.|Lợi nhuận của công ty tăng 8 phần trăm.
+revenue|/ˈrevənjuː/|n|doanh thu|Revenue was higher than last year.|Doanh thu cao hơn năm ngoái.
+increase|/ɪnˈkriːs/|v,n|tăng; sự tăng|Sales increased in the third quarter.|Doanh số tăng trong quý ba.
+decrease|/dɪˈkriːs/|v,n|giảm; sự giảm|We want to decrease printing costs.|Chúng tôi muốn giảm chi phí in ấn.
+annual|/ˈænjuəl/|adj|hằng năm|The annual meeting is held in December.|Cuộc họp thường niên được tổ chức vào tháng Mười Hai.
+quarter|/ˈkwɔːtə(r)/|n|quý (3 tháng)|Our goals for this quarter are clear.|Mục tiêu quý này của chúng tôi đã rõ ràng.
+report|/rɪˈpɔːt/|n,v|báo cáo|I send a weekly report to my manager.|Tôi gửi báo cáo hằng tuần cho quản lý.
+summary|/ˈsʌməri/|n|bản tóm tắt|Can you give me a short summary of the meeting?|Anh có thể tóm tắt ngắn cuộc họp cho tôi không?
+review|/rɪˈvjuː/|v,n|xem xét, đánh giá|The manager will review your proposal.|Quản lý sẽ xem xét đề xuất của anh.
+proposal|/prəˈpəʊzl/|n|bản đề xuất|My proposal is to replace the old server.|Đề xuất của tôi là thay máy chủ cũ.
+approve|/əˈpruːv/|v|phê duyệt|The director approved the new budget.|Giám đốc đã phê duyệt ngân sách mới.
+reject|/rɪˈdʒekt/|v|từ chối, bác bỏ|They rejected our first offer.|Họ đã từ chối đề nghị đầu tiên của chúng tôi.
+confirm|/kənˈfɜːm/|v|xác nhận|Please confirm your attendance by email.|Vui lòng xác nhận việc tham dự qua email.
+cancel|/ˈkænsl/|v|hủy|I had to cancel my business trip.|Tôi đã phải hủy chuyến công tác.
+reserve|/rɪˈzɜːv/|v|đặt trước|I reserved a meeting room for 2 p.m.|Tôi đã đặt trước phòng họp lúc 2 giờ chiều.
+available|/əˈveɪləbl/|adj|có sẵn, rảnh|Are you available for a quick call?|Anh có rảnh cho một cuộc gọi ngắn không?
+appointment|/əˈpɔɪntmənt/|n|cuộc hẹn|I have an appointment with the client at ten.|Tôi có hẹn với khách hàng lúc mười giờ.
+conference|/ˈkɒnfərəns/|n|hội nghị|She will speak at the technology conference.|Cô ấy sẽ phát biểu tại hội nghị công nghệ.
+presentation|/ˌpreznˈteɪʃn/|n|bài thuyết trình|My presentation is about network security.|Bài thuyết trình của tôi về bảo mật mạng.
+participant|/pɑːˈtɪsɪpənt/|n|người tham gia|Each participant will receive a certificate.|Mỗi người tham gia sẽ nhận được chứng nhận.
+announce|/əˈnaʊns/|v|thông báo|The company announced a new product today.|Công ty đã công bố sản phẩm mới hôm nay.
+notice|/ˈnəʊtɪs/|n,v|thông báo; nhận thấy|A notice was posted on the board.|Một thông báo đã được dán lên bảng.
+inform|/ɪnˈfɔːm/|v|thông báo cho|Please inform me if anything changes.|Vui lòng báo cho tôi nếu có gì thay đổi.
+memo|/ˈmeməʊ/|n|bản ghi nhớ nội bộ|HR sent a memo about the holiday schedule.|Phòng nhân sự gửi bản ghi nhớ về lịch nghỉ lễ.
+document|/ˈdɒkjumənt/|n|tài liệu|Save the document in the shared folder.|Hãy lưu tài liệu vào thư mục dùng chung.
+file|/faɪl/|n,v|tập tin, hồ sơ; lưu hồ sơ|I can't open this file on my phone.|Tôi không mở được tập tin này trên điện thoại.
+form|/fɔːm/|n|biểu mẫu|Fill out this form and return it to HR.|Hãy điền biểu mẫu này và nộp lại cho phòng nhân sự.
+submit|/səbˈmɪt/|v|nộp, gửi|Submit your timesheet before Friday.|Hãy nộp bảng chấm công trước thứ Sáu.
+complete|/kəmˈpliːt/|v,adj|hoàn thành; đầy đủ|I completed the task ahead of schedule.|Tôi đã hoàn thành công việc sớm hơn kế hoạch.
+due|/djuː/|adj|đến hạn|The rent is due on the first of the month.|Tiền thuê đến hạn vào ngày đầu tháng.
+urgent|/ˈɜːdʒənt/|adj|khẩn cấp|This is an urgent request from the factory.|Đây là một yêu cầu khẩn từ nhà máy.
+priority|/praɪˈɒrəti/|n|sự ưu tiên|Safety is our top priority.|An toàn là ưu tiên hàng đầu của chúng tôi.
+task|/tɑːsk/|n|nhiệm vụ, công việc|My first task today is to back up the data.|Việc đầu tiên hôm nay của tôi là sao lưu dữ liệu.
+responsible|/rɪˈspɒnsəbl/|adj|chịu trách nhiệm|I am responsible for the company network.|Tôi chịu trách nhiệm về mạng của công ty.
+assign|/əˈsaɪn/|v|giao (việc)|The manager assigned me a new project.|Quản lý đã giao cho tôi một dự án mới.
+handle|/ˈhændl/|v|xử lý|Can you handle this problem alone?|Anh có thể tự xử lý vấn đề này không?

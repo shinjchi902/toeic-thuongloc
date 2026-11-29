@@ -1,0 +1,82 @@
+achieve|/əˈtʃiːv/|v|đạt được|We achieved our sales target this month.|Chúng tôi đã đạt chỉ tiêu doanh số tháng này.
+goal|/ɡəʊl/|n|mục tiêu|My goal is to score 650 on the TOEIC.|Mục tiêu của tôi là đạt 650 điểm TOEIC.
+target|/ˈtɑːɡɪt/|n|chỉ tiêu, mục tiêu|The target for this year is very high.|Chỉ tiêu năm nay rất cao.
+improve|/ɪmˈpruːv/|v|cải thiện|I want to improve my English listening.|Tôi muốn cải thiện kỹ năng nghe tiếng Anh.
+develop|/dɪˈveləp/|v|phát triển|We developed a new tool for the warehouse.|Chúng tôi đã phát triển một công cụ mới cho kho.
+expand|/ɪkˈspænd/|v|mở rộng|The company plans to expand to the north.|Công ty dự định mở rộng ra miền Bắc.
+reduce|/rɪˈdjuːs/|v|giảm bớt|The new software reduced paperwork.|Phần mềm mới đã giảm bớt giấy tờ.
+maintain|/meɪnˈteɪn/|v|duy trì, bảo trì|It is hard to maintain old computers.|Rất khó để bảo trì máy tính cũ.
+provide|/prəˈvaɪd/|v|cung cấp|We provide IT support for 200 users.|Chúng tôi cung cấp hỗ trợ IT cho 200 người dùng.
+offer|/ˈɒfə(r)/|v,n|đề nghị; lời mời|They offered me a job in Singapore.|Họ đã mời tôi một công việc ở Singapore.
+include|/ɪnˈkluːd/|v|bao gồm|The package includes a one-year service.|Gói này bao gồm dịch vụ một năm.
+contain|/kənˈteɪn/|v|chứa đựng|This folder contains all the contracts.|Thư mục này chứa tất cả hợp đồng.
+consider|/kənˈsɪdə(r)/|v|cân nhắc|We are considering a new supplier.|Chúng tôi đang cân nhắc một nhà cung cấp mới.
+decide|/dɪˈsaɪd/|v|quyết định|I decided to study English every day.|Tôi đã quyết định học tiếng Anh mỗi ngày.
+choose|/tʃuːz/|v|chọn|Choose the best answer for each question.|Hãy chọn đáp án đúng nhất cho mỗi câu hỏi.
+prefer|/prɪˈfɜː(r)/|v|thích hơn|I prefer email to phone calls.|Tôi thích email hơn gọi điện.
+recommend|/ˌrekəˈmend/|v|giới thiệu, khuyên|Can you recommend a good English course?|Anh có thể giới thiệu một khóa tiếng Anh tốt không?
+suggest|/səˈdʒest/|v|gợi ý|I suggest we start the meeting now.|Tôi đề nghị chúng ta bắt đầu cuộc họp ngay.
+explain|/ɪkˈspleɪn/|v|giải thích|Could you explain this error message?|Anh có thể giải thích thông báo lỗi này không?
+describe|/dɪˈskraɪb/|v|mô tả|Please describe the problem in detail.|Vui lòng mô tả chi tiết vấn đề.
+mention|/ˈmenʃn/|v|đề cập|He mentioned the new policy in the meeting.|Anh ấy đã đề cập chính sách mới trong cuộc họp.
+discuss|/dɪˈskʌs/|v|thảo luận|We need to discuss the budget.|Chúng ta cần thảo luận về ngân sách.
+respond|/rɪˈspɒnd/|v|phản hồi, trả lời|Please respond to the customer within a day.|Vui lòng trả lời khách hàng trong vòng một ngày.
+reply|/rɪˈplaɪ/|v,n|trả lời|I will reply to your email this afternoon.|Chiều nay tôi sẽ trả lời email của anh.
+contact|/ˈkɒntækt/|v,n|liên hệ|Feel free to contact me at any time.|Cứ thoải mái liên hệ tôi bất cứ lúc nào.
+remind|/rɪˈmaɪnd/|v|nhắc nhở|Please remind me about the meeting.|Vui lòng nhắc tôi về cuộc họp.
+remain|/rɪˈmeɪn/|v|vẫn còn, duy trì|Please remain seated until the bus stops.|Vui lòng ngồi yên cho đến khi xe dừng.
+attach|/əˈtætʃ/|v|đính kèm|I attached the file to this email.|Tôi đã đính kèm tập tin vào email này.
+forward|/ˈfɔːwəd/|v|chuyển tiếp|Could you forward me his email?|Anh có thể chuyển tiếp email của anh ấy cho tôi không?
+update|/ˌʌpˈdeɪt/|v,n|cập nhật|Please update the customer list.|Vui lòng cập nhật danh sách khách hàng.
+arrange|/əˈreɪndʒ/|v|sắp xếp|I will arrange a car to the airport.|Tôi sẽ sắp xếp xe ra sân bay.
+prepare|/prɪˈpeə(r)/|v|chuẩn bị|I am preparing for the TOEIC test.|Tôi đang chuẩn bị cho kỳ thi TOEIC.
+manage|/ˈmænɪdʒ/|v|quản lý; xoay xở|She manages a team of eight people.|Cô ấy quản lý một nhóm tám người.
+lead|/liːd/|v|dẫn dắt|He leads the IT team.|Anh ấy dẫn dắt nhóm IT.
+support|/səˈpɔːt/|v,n|hỗ trợ|My family supports my study plan.|Gia đình ủng hộ kế hoạch học của tôi.
+solve|/sɒlv/|v|giải quyết|We solved the network problem quickly.|Chúng tôi đã giải quyết sự cố mạng nhanh chóng.
+check|/tʃek/|v|kiểm tra|Please check the numbers again.|Vui lòng kiểm tra lại các con số.
+ensure|/ɪnˈʃʊə(r)/|v|đảm bảo|Please ensure that all doors are locked.|Vui lòng đảm bảo tất cả cửa đã được khóa.
+reach|/riːtʃ/|v|đạt tới; liên lạc được|I couldn't reach him by phone.|Tôi không liên lạc được với anh ấy qua điện thoại.
+return|/rɪˈtɜːn/|v|trả lại; quay về|I will return the laptop on Monday.|Tôi sẽ trả lại máy tính xách tay vào thứ Hai.
+borrow|/ˈbɒrəʊ/|v|mượn|Can I borrow your charger?|Tôi mượn cục sạc của anh được không?
+lend|/lend/|v|cho mượn|Can you lend me your notes from the meeting?|Anh có thể cho tôi mượn ghi chú cuộc họp không?
+share|/ʃeə(r)/|v|chia sẻ|Please share the report with the team.|Vui lòng chia sẻ báo cáo với cả nhóm.
+join|/dʒɔɪn/|v|tham gia|She joined the company in 2020.|Cô ấy gia nhập công ty năm 2020.
+leave|/liːv/|v,n|rời đi; nghỉ phép|I am on leave until Wednesday.|Tôi nghỉ phép đến thứ Tư.
+access|/ˈækses/|n,v|quyền truy cập; truy cập|Only managers have access to this data.|Chỉ quản lý mới có quyền truy cập dữ liệu này.
+apply|/əˈplaɪ/|v|ứng tuyển; áp dụng|I want to apply for a job at a foreign company.|Tôi muốn ứng tuyển vào một công ty nước ngoài.
+accept|/əkˈsept/|v|chấp nhận|We accept payment by bank transfer.|Chúng tôi chấp nhận thanh toán bằng chuyển khoản.
+receive|/rɪˈsiːv/|v|nhận|Did you receive my message?|Anh có nhận được tin nhắn của tôi không?
+request|/rɪˈkwest/|n,v|yêu cầu|I sent a request to the IT helpdesk.|Tôi đã gửi một yêu cầu đến bộ phận hỗ trợ IT.
+expect|/ɪkˈspekt/|v|mong đợi, dự kiến|We expect the parts to arrive on Monday.|Chúng tôi dự kiến linh kiện sẽ đến vào thứ Hai.
+plan|/plæn/|n,v|kế hoạch; lên kế hoạch|What are your plans for the weekend?|Kế hoạch cuối tuần của anh là gì?
+continue|/kənˈtɪnjuː/|v|tiếp tục|Let's continue the discussion tomorrow.|Hãy tiếp tục thảo luận vào ngày mai.
+reliable|/rɪˈlaɪəbl/|adj|đáng tin cậy|We need a reliable internet connection.|Chúng tôi cần một kết nối internet ổn định.
+accurate|/ˈækjərət/|adj|chính xác|Make sure the data is accurate.|Hãy đảm bảo dữ liệu chính xác.
+convenient|/kənˈviːniənt/|adj|thuận tiện|Is Tuesday convenient for you?|Thứ Ba có tiện cho anh không?
+necessary|/ˈnesəsəri/|adj|cần thiết|Is it necessary to restart the computer?|Có cần khởi động lại máy tính không?
+possible|/ˈpɒsəbl/|adj|có thể|Please reply as soon as possible.|Vui lòng trả lời càng sớm càng tốt.
+appropriate|/əˈprəʊpriət/|adj|phù hợp|Please wear appropriate clothes for the event.|Vui lòng mặc trang phục phù hợp với sự kiện.
+additional|/əˈdɪʃənl/|adj|thêm, bổ sung|There is no additional charge for delivery.|Không mất thêm phí giao hàng.
+previous|/ˈpriːviəs/|adj|trước đó|In my previous job, I worked as a technician.|Ở công việc trước, tôi làm kỹ thuật viên.
+following|/ˈfɒləʊɪŋ/|adj|sau đây, tiếp theo|Please answer the following questions.|Vui lòng trả lời các câu hỏi sau đây.
+recent|/ˈriːsnt/|adj|gần đây|Here is the most recent sales report.|Đây là báo cáo doanh số gần nhất.
+current|/ˈkʌrənt/|adj|hiện tại|What is your current salary?|Mức lương hiện tại của anh là bao nhiêu?
+entire|/ɪnˈtaɪə(r)/|adj|toàn bộ|The entire team worked late yesterday.|Cả nhóm đã làm muộn hôm qua.
+several|/ˈsevrəl/|det|một vài|I called him several times.|Tôi đã gọi anh ấy vài lần.
+various|/ˈveəriəs/|adj|khác nhau, đa dạng|We sell various types of steel.|Chúng tôi bán nhiều loại thép khác nhau.
+popular|/ˈpɒpjələ(r)/|adj|phổ biến|This model is very popular in Asia.|Mẫu này rất phổ biến ở châu Á.
+successful|/səkˈsesfl/|adj|thành công|The product launch was successful.|Buổi ra mắt sản phẩm đã thành công.
+professional|/prəˈfeʃənl/|adj|chuyên nghiệp|He always looks professional at work.|Anh ấy luôn trông chuyên nghiệp ở nơi làm việc.
+flexible|/ˈfleksəbl/|adj|linh hoạt|Our company offers flexible working hours.|Công ty chúng tôi có giờ làm việc linh hoạt.
+detailed|/ˈdiːteɪld/|adj|chi tiết|He gave a detailed explanation.|Anh ấy đã giải thích chi tiết.
+specific|/spəˈsɪfɪk/|adj|cụ thể|Can you give me a specific example?|Anh có thể cho tôi một ví dụ cụ thể không?
+complicated|/ˈkɒmplɪkeɪtɪd/|adj|phức tạp|The new process is too complicated.|Quy trình mới quá phức tạp.
+simple|/ˈsɪmpl/|adj|đơn giản|The solution was very simple.|Giải pháp rất đơn giản.
+eligible|/ˈelɪdʒəbl/|adj|đủ điều kiện|Full-time staff are eligible for a bonus.|Nhân viên toàn thời gian đủ điều kiện nhận thưởng.
+bonus|/ˈbəʊnəs/|n|tiền thưởng|We get a bonus at the end of the year.|Chúng tôi nhận thưởng vào cuối năm.
+overtime|/ˈəʊvətaɪm/|n|làm thêm giờ|I worked two hours of overtime yesterday.|Hôm qua tôi làm thêm hai giờ.
+full-time|/ˌfʊl ˈtaɪm/|adj|toàn thời gian|She has a full-time job at a bank.|Cô ấy làm toàn thời gian ở một ngân hàng.
+part-time|/ˌpɑːt ˈtaɪm/|adj|bán thời gian|He works part-time on weekends.|Anh ấy làm bán thời gian vào cuối tuần.
+headquarters|/ˌhedˈkwɔːtəz/|n|trụ sở chính|Our headquarters is in Ho Chi Minh City.|Trụ sở chính của chúng tôi ở TP. Hồ Chí Minh.
+branch|/brɑːntʃ/|n|chi nhánh|The bank opened a new branch nearby.|Ngân hàng đã mở một chi nhánh mới gần đây.
