@@ -71,6 +71,14 @@ export default {
         const body = await req.json();
         return json(await grade(env, body));
       }
+      if (p === "/api/story" && req.method === "POST") {
+        const body = await req.json();
+        return json(await story(env, body));
+      }
+      if (p === "/api/speak-feedback" && req.method === "POST") {
+        const body = await req.json();
+        return json(await speakFeedback(env, body));
+      }
       return json({ error: "not found" }, 404);
     } catch (e) {
       return json({ error: String(e && e.message || e) }, 500);
@@ -291,8 +299,13 @@ Quy tắc: pass=true khi câu dùng đúng nghĩa và đúng ngữ pháp từ c�
 
 async function grade(env, { word, meaning, sentence, example }) {
   sentence = String(sentence || "").slice(0, 400);
-  if (!env.GEMINI_API_KEY) return { error: "Chưa cài GEMINI_API_KEY trên Worker" };
   const user = `Từ cần luyện: "${word}" (nghĩa: ${meaning}).\nCâu ví dụ gốc (người học không được chép y nguyên): "${example || ""}"\nCâu người học viết: "${sentence}"`;
+  return gemini(env, GRADE_SYSTEM, user);
+}
+
+/** Gọi Gemini, trả về JSON đã parse. Tự thử model khác nếu model không tồn tại. */
+async function gemini(env, system, user) {
+  if (!env.GEMINI_API_KEY) return { error: "Chưa cài GEMINI_API_KEY trên Worker" };
   const models = [env.GEMINI_MODEL, "gemini-3.5-flash-lite", "gemini-3.8-flash", "gemini-2.5-flash"].filter(Boolean);
   let lastErr = "";
   for (const model of [...new Set(models)]) {
@@ -300,7 +313,7 @@ async function grade(env, { word, meaning, sentence, example }) {
       method: "POST",
       headers: { "Content-Type": "application/json", "x-goog-api-key": env.GEMINI_API_KEY },
       body: JSON.stringify({
-        systemInstruction: { parts: [{ text: GRADE_SYSTEM }] },
+        systemInstruction: { parts: [{ text: system }] },
         contents: [{ role: "user", parts: [{ text: user }] }],
         generationConfig: { responseMimeType: "application/json" },
       }),
@@ -320,4 +333,46 @@ async function grade(env, { word, meaning, sentence, example }) {
     }
   }
   return { error: lastErr || "Gemini lỗi" };
+}
+
+/* ----------------------------- Câu chuyện mỗi ngày ----------------------------- */
+const TRENDS = [
+  "AI tools at work", "hybrid and remote work", "electric vehicles", "smart factories and sensors",
+  "cybersecurity and phishing", "green energy and recycling", "online shopping and fast delivery",
+  "work-life balance and health", "a business trip abroad", "a new ERP system rollout",
+  "a job interview at a foreign company", "a product launch", "customer complaints and service",
+  "team-building and company events", "learning new skills online", "supply chain delays",
+];
+const STORY_SYSTEM = `You write short, natural, modern English learning material for a Vietnamese office worker (IT at a manufacturing company, TOEIC ~400 aiming for 650).
+Use simple B1 English, short sentences, realistic workplace situations. Use ALL target words naturally (inflected forms are fine).
+Return ONLY JSON in this exact shape:
+{"title": "...", "kind": "dialogue|email|notice", "topic": "...",
+ "lines": [{"speaker": "A or B (for email/notice use N)", "name": "first name", "text": "English sentence", "vi": "Vietnamese translation"}],
+ "questions": [{"q": "question in English (TOEIC style)", "options": ["", "", "", ""], "answer": 0, "explain": "giải thích ngắn bằng tiếng Việt"}],
+ "speakPrompt": {"q": "an open personal question in English using one target word, about the learner's own life or work", "vi": "dịch câu hỏi", "hint": "gợi ý trả lời bằng tiếng Việt, 1 câu"}}
+Rules: dialogue = 6-10 lines between A and B; email/notice = 4-7 lines. Exactly 3 questions, answer is the index 0-3, options vary in position. Keep each line under 22 words.`;
+
+async function story(env, { date, kind, words }) {
+  const list = (words || []).slice(0, 8);
+  const k = `story:${date}:${kind}`;
+  const cached = await env.DB.get(k, "json");
+  if (cached) return cached;
+  let h = 0; for (const ch of String(date)) h = (h * 31 + ch.charCodeAt(0)) >>> 0;
+  const topic = TRENDS[h % TRENDS.length];
+  const user = `Kind: ${kind || "dialogue"}\nTopic (current trend): ${topic}\nTarget words: ${list.map((w) => `${w.w} (${w.vi})`).join("; ")}`;
+  const out = await gemini(env, STORY_SYSTEM, user);
+  if (!out.error && Array.isArray(out.lines)) {
+    await env.DB.put(k, JSON.stringify(out), { expirationTtl: 3 * 86400 });
+  }
+  return out;
+}
+
+const SPEAK_SYSTEM = `Bạn là giáo viên luyện nói tiếng Anh thân thiện cho người Việt đi làm (trình độ ~TOEIC 400).
+Người học đã TRẢ LỜI BẰNG GIỌNG NÓI; văn bản dưới đây do máy nhận giọng chép lại nên có thể thiếu dấu câu hoặc sai vài từ do phát âm.
+Chỉ trả về JSON: {"score": 0-10, "pass": true/false, "corrected": "câu trả lời đã sửa, giữ ý người học", "better": "một câu trả lời mẫu tự nhiên, ngắn (2-3 câu) để người học nói theo", "feedback": "nhận xét bằng tiếng Việt, tối đa 3 câu: khen 1 điểm tốt, chỉ 1-2 lỗi chính (ngữ pháp/từ có thể bị phát âm sai), giọng khích lệ"}
+pass=true nếu câu trả lời liên quan câu hỏi và có ít nhất 6 từ.`;
+
+async function speakFeedback(env, { question, transcript, words }) {
+  const user = `Câu hỏi: "${question}"\nTừ nên dùng: ${(words || []).join(", ")}\nNgười học nói: "${String(transcript || "").slice(0, 600)}"`;
+  return gemini(env, SPEAK_SYSTEM, user);
 }

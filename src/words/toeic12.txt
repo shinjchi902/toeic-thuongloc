@@ -1,0 +1,20 @@
+agenda item|/əˈdʒendə ˈaɪtəm/|n|mục trong chương trình họp|Let's move to the next agenda item.|Hãy chuyển sang mục tiếp theo trong chương trình họp.|📌
+attendee|/əˌtenˈdiː/|n|người tham dự|Each attendee will get a name badge.|Mỗi người tham dự sẽ nhận một thẻ tên.|🧑‍🤝‍🧑
+board meeting|/ˈbɔːd ˈmiːtɪŋ/|n|cuộc họp hội đồng quản trị|The board meeting is next Thursday.|Cuộc họp hội đồng quản trị diễn ra thứ Năm tới.|🏛️
+chairperson|/ˈtʃeəpɜːsn/|n|chủ tọa|The chairperson opened the meeting.|Chủ tọa đã khai mạc cuộc họp.|🪑
+keynote speech|/ˈkiːnəʊt spiːtʃ/|n|bài phát biểu chính|The CEO gave the keynote speech.|Tổng giám đốc trình bày bài phát biểu chính.|🎙️
+panel discussion|/ˈpænl dɪˈskʌʃn/|n|buổi thảo luận nhóm chuyên gia|I joined a panel discussion on AI.|Tôi tham gia một buổi thảo luận chuyên gia về AI.|🗣️
+handout|/ˈhændaʊt/|n|tài liệu phát tay|Please read the handout before the class.|Vui lòng đọc tài liệu phát tay trước buổi học.|📄
+name tag|/ˈneɪm tæɡ/|n|thẻ tên|Please wear your name tag at the event.|Vui lòng đeo thẻ tên tại sự kiện.|🏷️
+follow-up meeting|/ˈfɒləʊ ʌp ˈmiːtɪŋ/|n|cuộc họp tiếp theo|We scheduled a follow-up meeting for Friday.|Chúng tôi đã lên lịch họp tiếp theo vào thứ Sáu.|🔁
+quarterly report|/ˈkwɔːtəli rɪˈpɔːt/|n|báo cáo quý|The quarterly report shows strong sales.|Báo cáo quý cho thấy doanh số mạnh.|📊
+annual budget|/ˈænjuəl ˈbʌdʒɪt/|n|ngân sách năm|The annual budget was approved in December.|Ngân sách năm được duyệt vào tháng Mười Hai.|💼
+cost-effective|/ˌkɒst ɪˈfektɪv/|adj|tiết kiệm chi phí, hiệu quả|Cloud storage is more cost-effective for us.|Lưu trữ đám mây tiết kiệm chi phí hơn cho chúng tôi.|💡
+time-consuming|/ˈtaɪm kənsjuːmɪŋ/|adj|tốn thời gian|Manual data entry is time-consuming.|Nhập liệu thủ công rất tốn thời gian.|⌛
+user-generated|/ˌjuːzə ˈdʒenəreɪtɪd/|adj|do người dùng tạo|The site has many user-generated reviews.|Trang web có nhiều đánh giá do người dùng viết.|✍️
+customer service|/ˌkʌstəmə ˈsɜːvɪs/|n|dịch vụ khách hàng|Call customer service for help.|Gọi dịch vụ khách hàng để được hỗ trợ.|🎧
+after-sales service|/ˌɑːftə ˈseɪlz ˈsɜːvɪs/|n|dịch vụ hậu mãi|Their after-sales service is excellent.|Dịch vụ hậu mãi của họ rất tốt.|🛠️
+on-site|/ˌɒn ˈsaɪt/|adj,adv|tại chỗ|The technician provides on-site support.|Kỹ thuật viên hỗ trợ tại chỗ.|📍
+off-site|/ˌɒf ˈsaɪt/|adj,adv|bên ngoài cơ sở|Backups are stored off-site.|Bản sao lưu được lưu ở bên ngoài cơ sở.|🏝️
+workplace|/ˈwɜːkpleɪs/|n|nơi làm việc|Safety in the workplace is very important.|An toàn tại nơi làm việc rất quan trọng.|🏢
+colleague feedback|/ˈkɒliːɡ ˈfiːdbæk/|n|góp ý của đồng nghiệp|Colleague feedback helped me improve.|Góp ý của đồng nghiệp giúp tôi tiến bộ.|💬

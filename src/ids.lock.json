@@ -1,0 +1,6006 @@
+{
+"agenda": {
+"id": 1,
+"day": 1
+},
+"attend": {
+"id": 2,
+"day": 1
+},
+"schedule": {
+"id": 3,
+"day": 1
+},
+"postpone": {
+"id": 4,
+"day": 1
+},
+"deadline": {
+"id": 5,
+"day": 1
+},
+"colleague": {
+"id": 6,
+"day": 1
+},
+"department": {
+"id": 7,
+"day": 1
+},
+"manager": {
+"id": 8,
+"day": 1
+},
+"employee": {
+"id": 9,
+"day": 1
+},
+"server": {
+"id": 10,
+"day": 1
+},
+"database": {
+"id": 11,
+"day": 1
+},
+"network": {
+"id": 12,
+"day": 1
+},
+"introduce": {
+"id": 13,
+"day": 1
+},
+"background": {
+"id": 14,
+"day": 1
+},
+"strength": {
+"id": 15,
+"day": 1
+},
+"hire": {
+"id": 16,
+"day": 2
+},
+"applicant": {
+"id": 17,
+"day": 2
+},
+"position": {
+"id": 18,
+"day": 2
+},
+"salary": {
+"id": 19,
+"day": 2
+},
+"promote": {
+"id": 20,
+"day": 2
+},
+"retire": {
+"id": 21,
+"day": 2
+},
+"resign": {
+"id": 22,
+"day": 2
+},
+"benefit": {
+"id": 23,
+"day": 2
+},
+"experience": {
+"id": 24,
+"day": 2
+},
+"software": {
+"id": 25,
+"day": 2
+},
+"hardware": {
+"id": 26,
+"day": 2
+},
+"application": {
+"id": 27,
+"day": 2
+},
+"weakness": {
+"id": 28,
+"day": 2
+},
+"motivated": {
+"id": 29,
+"day": 2
+},
+"passionate": {
+"id": 30,
+"day": 2
+},
+"qualified": {
+"id": 31,
+"day": 3
+},
+"requirement": {
+"id": 32,
+"day": 3
+},
+"training": {
+"id": 33,
+"day": 3
+},
+"supervisor": {
+"id": 34,
+"day": 3
+},
+"staff": {
+"id": 35,
+"day": 3
+},
+"contract": {
+"id": 36,
+"day": 3
+},
+"sign": {
+"id": 37,
+"day": 3
+},
+"negotiate": {
+"id": 38,
+"day": 3
+},
+"terms": {
+"id": 39,
+"day": 3
+},
+"user": {
+"id": 40,
+"day": 3
+},
+"password": {
+"id": 41,
+"day": 3
+},
+"log in": {
+"id": 42,
+"day": 3
+},
+"hardworking": {
+"id": 43,
+"day": 3
+},
+"detail-oriented": {
+"id": 44,
+"day": 3
+},
+"team player": {
+"id": 45,
+"day": 3
+},
+"agreement": {
+"id": 46,
+"day": 4
+},
+"client": {
+"id": 47,
+"day": 4
+},
+"customer": {
+"id": 48,
+"day": 4
+},
+"supplier": {
+"id": 49,
+"day": 4
+},
+"order": {
+"id": 50,
+"day": 4
+},
+"deliver": {
+"id": 51,
+"day": 4
+},
+"shipment": {
+"id": 52,
+"day": 4
+},
+"invoice": {
+"id": 53,
+"day": 4
+},
+"payment": {
+"id": 54,
+"day": 4
+},
+"log out": {
+"id": 55,
+"day": 4
+},
+"account lock": {
+"id": 56,
+"day": 4
+},
+"permission level": {
+"id": 57,
+"day": 4
+},
+"independently": {
+"id": 58,
+"day": 4
+},
+"responsibility": {
+"id": 59,
+"day": 4
+},
+"accomplishment": {
+"id": 60,
+"day": 4
+},
+"receipt": {
+"id": 61,
+"day": 5
+},
+"refund": {
+"id": 62,
+"day": 5
+},
+"discount": {
+"id": 63,
+"day": 5
+},
+"purchase": {
+"id": 64,
+"day": 5
+},
+"budget": {
+"id": 65,
+"day": 5
+},
+"expense": {
+"id": 66,
+"day": 5
+},
+"cost": {
+"id": 67,
+"day": 5
+},
+"estimate": {
+"id": 68,
+"day": 5
+},
+"quotation": {
+"id": 69,
+"day": 5
+},
+"backup": {
+"id": 70,
+"day": 5
+},
+"restore": {
+"id": 71,
+"day": 5
+},
+"upgrade": {
+"id": 72,
+"day": 5
+},
+"handle pressure": {
+"id": 73,
+"day": 5
+},
+"prioritize": {
+"id": 74,
+"day": 5
+},
+"adapt": {
+"id": 75,
+"day": 5
+},
+"profit": {
+"id": 76,
+"day": 6
+},
+"revenue": {
+"id": 77,
+"day": 6
+},
+"increase": {
+"id": 78,
+"day": 6
+},
+"decrease": {
+"id": 79,
+"day": 6
+},
+"annual": {
+"id": 80,
+"day": 6
+},
+"quarter": {
+"id": 81,
+"day": 6
+},
+"report": {
+"id": 82,
+"day": 6
+},
+"summary": {
+"id": 83,
+"day": 6
+},
+"review": {
+"id": 84,
+"day": 6
+},
+"version": {
+"id": 85,
+"day": 6
+},
+"bug": {
+"id": 86,
+"day": 6
+},
+"error": {
+"id": 87,
+"day": 6
+},
+"learn quickly": {
+"id": 88,
+"day": 6
+},
+"salary expectation": {
+"id": 89,
+"day": 6
+},
+"notice period": {
+"id": 90,
+"day": 6
+},
+"proposal": {
+"id": 91,
+"day": 7
+},
+"approve": {
+"id": 92,
+"day": 7
+},
+"reject": {
+"id": 93,
+"day": 7
+},
+"confirm": {
+"id": 94,
+"day": 7
+},
+"cancel": {
+"id": 95,
+"day": 7
+},
+"reserve": {
+"id": 96,
+"day": 7
+},
+"available": {
+"id": 97,
+"day": 7
+},
+"appointment": {
+"id": 98,
+"day": 7
+},
+"conference": {
+"id": 99,
+"day": 7
+},
+"fix": {
+"id": 100,
+"day": 7
+},
+"troubleshoot": {
+"id": 101,
+"day": 7
+},
+"issue": {
+"id": 102,
+"day": 7
+},
+"long-term": {
+"id": 103,
+"day": 7
+},
+"short-term": {
+"id": 104,
+"day": 7
+},
+"grow": {
+"id": 105,
+"day": 7
+},
+"presentation": {
+"id": 106,
+"day": 8
+},
+"participant": {
+"id": 107,
+"day": 8
+},
+"announce": {
+"id": 108,
+"day": 8
+},
+"notice": {
+"id": 109,
+"day": 8
+},
+"inform": {
+"id": 110,
+"day": 8
+},
+"memo": {
+"id": 111,
+"day": 8
+},
+"document": {
+"id": 112,
+"day": 8
+},
+"file": {
+"id": 113,
+"day": 8
+},
+"form": {
+"id": 114,
+"day": 8
+},
+"crash": {
+"id": 115,
+"day": 8
+},
+"freeze": {
+"id": 116,
+"day": 8
+},
+"restart": {
+"id": 117,
+"day": 8
+},
+"contribute": {
+"id": 118,
+"day": 8
+},
+"value": {
+"id": 119,
+"day": 8
+},
+"reason": {
+"id": 120,
+"day": 8
+},
+"submit": {
+"id": 121,
+"day": 9
+},
+"complete": {
+"id": 122,
+"day": 9
+},
+"due": {
+"id": 123,
+"day": 9
+},
+"urgent": {
+"id": 124,
+"day": 9
+},
+"priority": {
+"id": 125,
+"day": 9
+},
+"task": {
+"id": 126,
+"day": 9
+},
+"responsible": {
+"id": 127,
+"day": 9
+},
+"assign": {
+"id": 128,
+"day": 9
+},
+"handle": {
+"id": 129,
+"day": 9
+},
+"shut down": {
+"id": 130,
+"day": 9
+},
+"connection": {
+"id": 131,
+"day": 9
+},
+"wireless": {
+"id": 132,
+"day": 9
+},
+"interested in": {
+"id": 133,
+"day": 9
+},
+"fit": {
+"id": 134,
+"day": 9
+},
+"role": {
+"id": 135,
+"day": 9
+},
+"travel": {
+"id": 136,
+"day": 10
+},
+"business trip": {
+"id": 137,
+"day": 10
+},
+"flight": {
+"id": 138,
+"day": 10
+},
+"depart": {
+"id": 139,
+"day": 10
+},
+"arrive": {
+"id": 140,
+"day": 10
+},
+"delay": {
+"id": 141,
+"day": 10
+},
+"boarding pass": {
+"id": 142,
+"day": 10
+},
+"luggage": {
+"id": 143,
+"day": 10
+},
+"destination": {
+"id": 144,
+"day": 10
+},
+"cable": {
+"id": 145,
+"day": 10
+},
+"router": {
+"id": 146,
+"day": 10
+},
+"firewall": {
+"id": 147,
+"day": 10
+},
+"involve": {
+"id": 148,
+"day": 10
+},
+"work under pressure": {
+"id": 149,
+"day": 10
+},
+"deal with conflict": {
+"id": 150,
+"day": 10
+},
+"itinerary": {
+"id": 151,
+"day": 11
+},
+"accommodation": {
+"id": 152,
+"day": 11
+},
+"check in": {
+"id": 153,
+"day": 11
+},
+"fare": {
+"id": 154,
+"day": 11
+},
+"passenger": {
+"id": 155,
+"day": 11
+},
+"round trip": {
+"id": 156,
+"day": 11
+},
+"tour": {
+"id": 157,
+"day": 11
+},
+"direction": {
+"id": 158,
+"day": 11
+},
+"located": {
+"id": 159,
+"day": 11
+},
+"security": {
+"id": 160,
+"day": 11
+},
+"virus": {
+"id": 161,
+"day": 11
+},
+"malware": {
+"id": 162,
+"day": 11
+},
+"give an example": {
+"id": 163,
+"day": 11
+},
+"thank you for your time": {
+"id": 164,
+"day": 11
+},
+"follow up": {
+"id": 165,
+"day": 11
+},
+"nearby": {
+"id": 166,
+"day": 12
+},
+"restaurant": {
+"id": 167,
+"day": 12
+},
+"menu": {
+"id": 168,
+"day": 12
+},
+"dish": {
+"id": 169,
+"day": 12
+},
+"serve": {
+"id": 170,
+"day": 12
+},
+"catering": {
+"id": 171,
+"day": 12
+},
+"banquet": {
+"id": 172,
+"day": 12
+},
+"beverage": {
+"id": 173,
+"day": 12
+},
+"recipe": {
+"id": 174,
+"day": 12
+},
+"phishing": {
+"id": 175,
+"day": 12
+},
+"encrypt": {
+"id": 176,
+"day": 12
+},
+"authentication": {
+"id": 177,
+"day": 12
+},
+"greet": {
+"id": 178,
+"day": 12
+},
+"nice to meet you": {
+"id": 179,
+"day": 12
+},
+"how's it going": {
+"id": 180,
+"day": 12
+},
+"ingredient": {
+"id": 181,
+"day": 13
+},
+"factory": {
+"id": 182,
+"day": 13
+},
+"manufacture": {
+"id": 183,
+"day": 13
+},
+"production": {
+"id": 184,
+"day": 13
+},
+"equipment": {
+"id": 185,
+"day": 13
+},
+"machine": {
+"id": 186,
+"day": 13
+},
+"assemble": {
+"id": 187,
+"day": 13
+},
+"inspect": {
+"id": 188,
+"day": 13
+},
+"quality": {
+"id": 189,
+"day": 13
+},
+"access rights": {
+"id": 190,
+"day": 13
+},
+"folder": {
+"id": 191,
+"day": 13
+},
+"storage": {
+"id": 192,
+"day": 13
+},
+"small talk": {
+"id": 193,
+"day": 13
+},
+"by the way": {
+"id": 194,
+"day": 13
+},
+"could you": {
+"id": 195,
+"day": 13
+},
+"defect": {
+"id": 196,
+"day": 14
+},
+"inventory": {
+"id": 197,
+"day": 14
+},
+"warehouse": {
+"id": 198,
+"day": 14
+},
+"stock": {
+"id": 199,
+"day": 14
+},
+"material": {
+"id": 200,
+"day": 14
+},
+"operate": {
+"id": 201,
+"day": 14
+},
+"maintenance": {
+"id": 202,
+"day": 14
+},
+"repair": {
+"id": 203,
+"day": 14
+},
+"replace": {
+"id": 204,
+"day": 14
+},
+"cloud": {
+"id": 205,
+"day": 14
+},
+"data": {
+"id": 206,
+"day": 14
+},
+"migrate": {
+"id": 207,
+"day": 14
+},
+"would you mind": {
+"id": 208,
+"day": 14
+},
+"i'm afraid": {
+"id": 209,
+"day": 14
+},
+"let me know": {
+"id": 210,
+"day": 14
+},
+"install": {
+"id": 211,
+"day": 15
+},
+"safety": {
+"id": 212,
+"day": 15
+},
+"regulation": {
+"id": 213,
+"day": 15
+},
+"procedure": {
+"id": 214,
+"day": 15
+},
+"efficient": {
+"id": 215,
+"day": 15
+},
+"capacity": {
+"id": 216,
+"day": 15
+},
+"output": {
+"id": 217,
+"day": 15
+},
+"shift": {
+"id": 218,
+"day": 15
+},
+"marketing": {
+"id": 219,
+"day": 15
+},
+"deploy": {
+"id": 220,
+"day": 15
+},
+"configure": {
+"id": 221,
+"day": 15
+},
+"setting": {
+"id": 222,
+"day": 15
+},
+"sounds good": {
+"id": 223,
+"day": 15
+},
+"i see": {
+"id": 224,
+"day": 15
+},
+"pardon": {
+"id": 225,
+"day": 15
+},
+"advertise": {
+"id": 226,
+"day": 16
+},
+"campaign": {
+"id": 227,
+"day": 16
+},
+"launch": {
+"id": 228,
+"day": 16
+},
+"brand": {
+"id": 229,
+"day": 16
+},
+"competitor": {
+"id": 230,
+"day": 16
+},
+"market": {
+"id": 231,
+"day": 16
+},
+"survey": {
+"id": 232,
+"day": 16
+},
+"feedback": {
+"id": 233,
+"day": 16
+},
+"demand": {
+"id": 234,
+"day": 16
+},
+"download": {
+"id": 235,
+"day": 16
+},
+"upload": {
+"id": 236,
+"day": 16
+},
+"device": {
+"id": 237,
+"day": 16
+},
+"repeat": {
+"id": 238,
+"day": 16
+},
+"slowly": {
+"id": 239,
+"day": 16
+},
+"clarify": {
+"id": 240,
+"day": 16
+},
+"product": {
+"id": 241,
+"day": 17
+},
+"warranty": {
+"id": 242,
+"day": 17
+},
+"feature": {
+"id": 243,
+"day": 17
+},
+"sample": {
+"id": 244,
+"day": 17
+},
+"promotion": {
+"id": 245,
+"day": 17
+},
+"retail": {
+"id": 246,
+"day": 17
+},
+"store": {
+"id": 247,
+"day": 17
+},
+"item": {
+"id": 248,
+"day": 17
+},
+"price": {
+"id": 249,
+"day": 17
+},
+"laptop": {
+"id": 250,
+"day": 17
+},
+"monitor": {
+"id": 251,
+"day": 17
+},
+"printer": {
+"id": 252,
+"day": 17
+},
+"understand": {
+"id": 253,
+"day": 17
+},
+"agree": {
+"id": 254,
+"day": 17
+},
+"disagree": {
+"id": 255,
+"day": 17
+},
+"affordable": {
+"id": 256,
+"day": 18
+},
+"expensive": {
+"id": 257,
+"day": 18
+},
+"bank": {
+"id": 258,
+"day": 18
+},
+"account": {
+"id": 259,
+"day": 18
+},
+"deposit": {
+"id": 260,
+"day": 18
+},
+"withdraw": {
+"id": 261,
+"day": 18
+},
+"loan": {
+"id": 262,
+"day": 18
+},
+"balance": {
+"id": 263,
+"day": 18
+},
+"transaction": {
+"id": 264,
+"day": 18
+},
+"keyboard": {
+"id": 265,
+"day": 18
+},
+"screen": {
+"id": 266,
+"day": 18
+},
+"screenshot": {
+"id": 267,
+"day": 18
+},
+"point": {
+"id": 268,
+"day": 18
+},
+"idea": {
+"id": 269,
+"day": 18
+},
+"meeting minutes": {
+"id": 270,
+"day": 18
+},
+"financial": {
+"id": 271,
+"day": 19
+},
+"invest": {
+"id": 272,
+"day": 19
+},
+"tax": {
+"id": 273,
+"day": 19
+},
+"rent": {
+"id": 274,
+"day": 19
+},
+"lease": {
+"id": 275,
+"day": 19
+},
+"tenant": {
+"id": 276,
+"day": 19
+},
+"landlord": {
+"id": 277,
+"day": 19
+},
+"property": {
+"id": 278,
+"day": 19
+},
+"renovate": {
+"id": 279,
+"day": 19
+},
+"helpdesk": {
+"id": 280,
+"day": 19
+},
+"request access": {
+"id": 281,
+"day": 19
+},
+"remote": {
+"id": 282,
+"day": 19
+},
+"action item": {
+"id": 283,
+"day": 19
+},
+"on track": {
+"id": 284,
+"day": 19
+},
+"behind schedule": {
+"id": 285,
+"day": 19
+},
+"utility": {
+"id": 286,
+"day": 20
+},
+"facility": {
+"id": 287,
+"day": 20
+},
+"construction": {
+"id": 288,
+"day": 20
+},
+"building": {
+"id": 289,
+"day": 20
+},
+"entrance": {
+"id": 290,
+"day": 20
+},
+"parking": {
+"id": 291,
+"day": 20
+},
+"neighborhood": {
+"id": 292,
+"day": 20
+},
+"appliance": {
+"id": 293,
+"day": 20
+},
+"furniture": {
+"id": 294,
+"day": 20
+},
+"downtime": {
+"id": 295,
+"day": 20
+},
+"outage": {
+"id": 296,
+"day": 20
+},
+"query": {
+"id": 297,
+"day": 20
+},
+"ahead of schedule": {
+"id": 298,
+"day": 20
+},
+"update someone": {
+"id": 299,
+"day": 20
+},
+"keep someone posted": {
+"id": 300,
+"day": 20
+},
+"health": {
+"id": 301,
+"day": 21
+},
+"clinic": {
+"id": 302,
+"day": 21
+},
+"prescription": {
+"id": 303,
+"day": 21
+},
+"pharmacy": {
+"id": 304,
+"day": 21
+},
+"insurance": {
+"id": 305,
+"day": 21
+},
+"symptom": {
+"id": 306,
+"day": 21
+},
+"exercise": {
+"id": 307,
+"day": 21
+},
+"weather": {
+"id": 308,
+"day": 21
+},
+"forecast": {
+"id": 309,
+"day": 21
+},
+"table": {
+"id": 310,
+"day": 21
+},
+"column": {
+"id": 311,
+"day": 21
+},
+"record": {
+"id": 312,
+"day": 21
+},
+"dear": {
+"id": 313,
+"day": 21
+},
+"regards": {
+"id": 314,
+"day": 21
+},
+"sincerely": {
+"id": 315,
+"day": 21
+},
+"event": {
+"id": 316,
+"day": 22
+},
+"organize": {
+"id": 317,
+"day": 22
+},
+"venue": {
+"id": 318,
+"day": 22
+},
+"register": {
+"id": 319,
+"day": 22
+},
+"registration": {
+"id": 320,
+"day": 22
+},
+"ticket": {
+"id": 321,
+"day": 22
+},
+"exhibition": {
+"id": 322,
+"day": 22
+},
+"workshop": {
+"id": 323,
+"day": 22
+},
+"seminar": {
+"id": 324,
+"day": 22
+},
+"field": {
+"id": 325,
+"day": 22
+},
+"duplicate": {
+"id": 326,
+"day": 22
+},
+"export data": {
+"id": 327,
+"day": 22
+},
+"please find attached": {
+"id": 328,
+"day": 22
+},
+"as discussed": {
+"id": 329,
+"day": 22
+},
+"for your reference": {
+"id": 330,
+"day": 22
+},
+"speaker": {
+"id": 331,
+"day": 23
+},
+"award": {
+"id": 332,
+"day": 23
+},
+"celebrate": {
+"id": 333,
+"day": 23
+},
+"anniversary": {
+"id": 334,
+"day": 23
+},
+"donate": {
+"id": 335,
+"day": 23
+},
+"volunteer": {
+"id": 336,
+"day": 23
+},
+"community": {
+"id": 337,
+"day": 23
+},
+"policy": {
+"id": 338,
+"day": 23
+},
+"permission": {
+"id": 339,
+"day": 23
+},
+"script": {
+"id": 340,
+"day": 23
+},
+"automate": {
+"id": 341,
+"day": 23
+},
+"automatically": {
+"id": 342,
+"day": 23
+},
+"at your earliest convenience": {
+"id": 343,
+"day": 23
+},
+"feel free": {
+"id": 344,
+"day": 23
+},
+"appreciate": {
+"id": 345,
+"day": 23
+},
+"allow": {
+"id": 346,
+"day": 24
+},
+"require": {
+"id": 347,
+"day": 24
+},
+"comply": {
+"id": 348,
+"day": 24
+},
+"standard": {
+"id": 349,
+"day": 24
+},
+"effective": {
+"id": 350,
+"day": 24
+},
+"temporary": {
+"id": 351,
+"day": 24
+},
+"permanent": {
+"id": 352,
+"day": 24
+},
+"recently": {
+"id": 353,
+"day": 24
+},
+"currently": {
+"id": 354,
+"day": 24
+},
+"code": {
+"id": 355,
+"day": 24
+},
+"developer": {
+"id": 356,
+"day": 24
+},
+"programming": {
+"id": 357,
+"day": 24
+},
+"grateful": {
+"id": 358,
+"day": 24
+},
+"sorry for the delay": {
+"id": 359,
+"day": 24
+},
+"unfortunately": {
+"id": 360,
+"day": 24
+},
+"immediately": {
+"id": 361,
+"day": 25
+},
+"approximately": {
+"id": 362,
+"day": 25
+},
+"regularly": {
+"id": 363,
+"day": 25
+},
+"frequently": {
+"id": 364,
+"day": 25
+},
+"carefully": {
+"id": 365,
+"day": 25
+},
+"quickly": {
+"id": 366,
+"day": 25
+},
+"finally": {
+"id": 367,
+"day": 25
+},
+"already": {
+"id": 368,
+"day": 25
+},
+"still": {
+"id": 369,
+"day": 25
+},
+"feature request": {
+"id": 370,
+"day": 25
+},
+"requirement analysis": {
+"id": 371,
+"day": 25
+},
+"test": {
+"id": 372,
+"day": 25
+},
+"fortunately": {
+"id": 373,
+"day": 25
+},
+"kindly": {
+"id": 374,
+"day": 25
+},
+"receipt of": {
+"id": 375,
+"day": 25
+},
+"yet": {
+"id": 376,
+"day": 26
+},
+"however": {
+"id": 377,
+"day": 26
+},
+"therefore": {
+"id": 378,
+"day": 26
+},
+"although": {
+"id": 379,
+"day": 26
+},
+"unless": {
+"id": 380,
+"day": 26
+},
+"instead": {
+"id": 381,
+"day": 26
+},
+"despite": {
+"id": 382,
+"day": 26
+},
+"according to": {
+"id": 383,
+"day": 26
+},
+"due to": {
+"id": 384,
+"day": 26
+},
+"release": {
+"id": 385,
+"day": 26
+},
+"patch": {
+"id": 386,
+"day": 26
+},
+"compatible": {
+"id": 387,
+"day": 26
+},
+"let me check": {
+"id": 388,
+"day": 26
+},
+"get back to": {
+"id": 389,
+"day": 26
+},
+"on the phone": {
+"id": 390,
+"day": 26
+},
+"in charge of": {
+"id": 391,
+"day": 27
+},
+"look forward to": {
+"id": 392,
+"day": 27
+},
+"take place": {
+"id": 393,
+"day": 27
+},
+"set up": {
+"id": 394,
+"day": 27
+},
+"fill out": {
+"id": 395,
+"day": 27
+},
+"turn in": {
+"id": 396,
+"day": 27
+},
+"run out of": {
+"id": 397,
+"day": 27
+},
+"deal with": {
+"id": 398,
+"day": 27
+},
+"carry out": {
+"id": 399,
+"day": 27
+},
+"interface": {
+"id": 400,
+"day": 27
+},
+"user-friendly": {
+"id": 401,
+"day": 27
+},
+"function": {
+"id": 402,
+"day": 27
+},
+"hold on": {
+"id": 403,
+"day": 27
+},
+"put through": {
+"id": 404,
+"day": 27
+},
+"leave a message": {
+"id": 405,
+"day": 27
+},
+"find out": {
+"id": 406,
+"day": 28
+},
+"pick up": {
+"id": 407,
+"day": 28
+},
+"drop off": {
+"id": 408,
+"day": 28
+},
+"achieve": {
+"id": 409,
+"day": 28
+},
+"goal": {
+"id": 410,
+"day": 28
+},
+"target": {
+"id": 411,
+"day": 28
+},
+"improve": {
+"id": 412,
+"day": 28
+},
+"develop": {
+"id": 413,
+"day": 28
+},
+"expand": {
+"id": 414,
+"day": 28
+},
+"module": {
+"id": 415,
+"day": 28
+},
+"integrate": {
+"id": 416,
+"day": 28
+},
+"synchronize": {
+"id": 417,
+"day": 28
+},
+"call back": {
+"id": 418,
+"day": 28
+},
+"speak up": {
+"id": 419,
+"day": 28
+},
+"video call": {
+"id": 420,
+"day": 28
+},
+"reduce": {
+"id": 421,
+"day": 29
+},
+"maintain": {
+"id": 422,
+"day": 29
+},
+"provide": {
+"id": 423,
+"day": 29
+},
+"offer": {
+"id": 424,
+"day": 29
+},
+"include": {
+"id": 425,
+"day": 29
+},
+"contain": {
+"id": 426,
+"day": 29
+},
+"consider": {
+"id": 427,
+"day": 29
+},
+"decide": {
+"id": 428,
+"day": 29
+},
+"choose": {
+"id": 429,
+"day": 29
+},
+"license": {
+"id": 430,
+"day": 29
+},
+"vendor": {
+"id": 431,
+"day": 29
+},
+"specification": {
+"id": 432,
+"day": 29
+},
+"mute": {
+"id": 433,
+"day": 29
+},
+"share my screen": {
+"id": 434,
+"day": 29
+},
+"can you hear me": {
+"id": 435,
+"day": 29
+},
+"prefer": {
+"id": 436,
+"day": 30
+},
+"recommend": {
+"id": 437,
+"day": 30
+},
+"suggest": {
+"id": 438,
+"day": 30
+},
+"explain": {
+"id": 439,
+"day": 30
+},
+"describe": {
+"id": 440,
+"day": 30
+},
+"mention": {
+"id": 441,
+"day": 30
+},
+"discuss": {
+"id": 442,
+"day": 30
+},
+"respond": {
+"id": 443,
+"day": 30
+},
+"reply": {
+"id": 444,
+"day": 30
+},
+"performance issue": {
+"id": 445,
+"day": 30
+},
+"slow": {
+"id": 446,
+"day": 30
+},
+"speed": {
+"id": 447,
+"day": 30
+},
+"you're breaking up": {
+"id": 448,
+"day": 30
+},
+"deadline is tight": {
+"id": 449,
+"day": 30
+},
+"work from home": {
+"id": 450,
+"day": 30
+},
+"contact": {
+"id": 451,
+"day": 31
+},
+"remind": {
+"id": 452,
+"day": 31
+},
+"remain": {
+"id": 453,
+"day": 31
+},
+"attach": {
+"id": 454,
+"day": 31
+},
+"forward": {
+"id": 455,
+"day": 31
+},
+"update": {
+"id": 456,
+"day": 31
+},
+"arrange": {
+"id": 457,
+"day": 31
+},
+"prepare": {
+"id": 458,
+"day": 31
+},
+"manage": {
+"id": 459,
+"day": 31
+},
+"memory": {
+"id": 460,
+"day": 31
+},
+"disk": {
+"id": 461,
+"day": 31
+},
+"log": {
+"id": 462,
+"day": 31
+},
+"day off": {
+"id": 463,
+"day": 31
+},
+"sick leave": {
+"id": 464,
+"day": 31
+},
+"annual leave": {
+"id": 465,
+"day": 31
+},
+"lead": {
+"id": 466,
+"day": 32
+},
+"support": {
+"id": 467,
+"day": 32
+},
+"solve": {
+"id": 468,
+"day": 32
+},
+"check": {
+"id": 469,
+"day": 32
+},
+"ensure": {
+"id": 470,
+"day": 32
+},
+"reach": {
+"id": 471,
+"day": 32
+},
+"return": {
+"id": 472,
+"day": 32
+},
+"borrow": {
+"id": 473,
+"day": 32
+},
+"lend": {
+"id": 474,
+"day": 32
+},
+"schedule a task": {
+"id": 475,
+"day": 32
+},
+"alert": {
+"id": 476,
+"day": 32
+},
+"notification": {
+"id": 477,
+"day": 32
+},
+"balance work and family": {
+"id": 478,
+"day": 32
+},
+"routine": {
+"id": 479,
+"day": 32
+},
+"habit": {
+"id": 480,
+"day": 32
+},
+"share": {
+"id": 481,
+"day": 33
+},
+"join": {
+"id": 482,
+"day": 33
+},
+"leave": {
+"id": 483,
+"day": 33
+},
+"access": {
+"id": 484,
+"day": 33
+},
+"apply": {
+"id": 485,
+"day": 33
+},
+"accept": {
+"id": 486,
+"day": 33
+},
+"receive": {
+"id": 487,
+"day": 33
+},
+"request": {
+"id": 488,
+"day": 33
+},
+"expect": {
+"id": 489,
+"day": 33
+},
+"email address": {
+"id": 490,
+"day": 33
+},
+"attachment": {
+"id": 491,
+"day": 33
+},
+"spam": {
+"id": 492,
+"day": 33
+},
+"practice": {
+"id": 493,
+"day": 33
+},
+"pronounce": {
+"id": 494,
+"day": 33
+},
+"fluent": {
+"id": 495,
+"day": 33
+},
+"plan": {
+"id": 496,
+"day": 34
+},
+"continue": {
+"id": 497,
+"day": 34
+},
+"reliable": {
+"id": 498,
+"day": 34
+},
+"accurate": {
+"id": 499,
+"day": 34
+},
+"convenient": {
+"id": 500,
+"day": 34
+},
+"necessary": {
+"id": 501,
+"day": 34
+},
+"possible": {
+"id": 502,
+"day": 34
+},
+"appropriate": {
+"id": 503,
+"day": 34
+},
+"additional": {
+"id": 504,
+"day": 34
+},
+"contact list": {
+"id": 505,
+"day": 34
+},
+"calendar": {
+"id": 506,
+"day": 34
+},
+"spreadsheet": {
+"id": 507,
+"day": 34
+},
+"vocabulary": {
+"id": 508,
+"day": 34
+},
+"improve my english": {
+"id": 509,
+"day": 34
+},
+"native speaker": {
+"id": 510,
+"day": 34
+},
+"previous": {
+"id": 511,
+"day": 35
+},
+"following": {
+"id": 512,
+"day": 35
+},
+"recent": {
+"id": 513,
+"day": 35
+},
+"current": {
+"id": 514,
+"day": 35
+},
+"entire": {
+"id": 515,
+"day": 35
+},
+"several": {
+"id": 516,
+"day": 35
+},
+"various": {
+"id": 517,
+"day": 35
+},
+"popular": {
+"id": 518,
+"day": 35
+},
+"successful": {
+"id": 519,
+"day": 35
+},
+"formula": {
+"id": 520,
+"day": 35
+},
+"chart": {
+"id": 521,
+"day": 35
+},
+"dashboard": {
+"id": 522,
+"day": 35
+},
+"accent": {
+"id": 523,
+"day": 35
+},
+"mistake": {
+"id": 524,
+"day": 35
+},
+"nervous": {
+"id": 525,
+"day": 35
+},
+"professional": {
+"id": 526,
+"day": 36
+},
+"flexible": {
+"id": 527,
+"day": 36
+},
+"detailed": {
+"id": 528,
+"day": 36
+},
+"specific": {
+"id": 529,
+"day": 36
+},
+"complicated": {
+"id": 530,
+"day": 36
+},
+"simple": {
+"id": 531,
+"day": 36
+},
+"eligible": {
+"id": 532,
+"day": 36
+},
+"bonus": {
+"id": 533,
+"day": 36
+},
+"overtime": {
+"id": 534,
+"day": 36
+},
+"report generation": {
+"id": 535,
+"day": 36
+},
+"workflow": {
+"id": 536,
+"day": 36
+},
+"approval process": {
+"id": 537,
+"day": 36
+},
+"relaxed": {
+"id": 538,
+"day": 36
+},
+"tired": {
+"id": 539,
+"day": 36
+},
+"look after": {
+"id": 540,
+"day": 36
+},
+"full-time": {
+"id": 541,
+"day": 37
+},
+"part-time": {
+"id": 542,
+"day": 37
+},
+"headquarters": {
+"id": 543,
+"day": 37
+},
+"branch": {
+"id": 544,
+"day": 37
+},
+"corporation": {
+"id": 545,
+"day": 37
+},
+"firm": {
+"id": 546,
+"day": 37
+},
+"merger": {
+"id": 547,
+"day": 37
+},
+"partner": {
+"id": 548,
+"day": 37
+},
+"investor": {
+"id": 549,
+"day": 37
+},
+"digital": {
+"id": 550,
+"day": 37
+},
+"digital transformation": {
+"id": 551,
+"day": 37
+},
+"paperless": {
+"id": 552,
+"day": 37
+},
+"spend time with": {
+"id": 553,
+"day": 37
+},
+"get used to": {
+"id": 554,
+"day": 37
+},
+"used to": {
+"id": 555,
+"day": 37
+},
+"shareholder": {
+"id": 556,
+"day": 38
+},
+"board of directors": {
+"id": 557,
+"day": 38
+},
+"executive": {
+"id": 558,
+"day": 38
+},
+"strategy": {
+"id": 559,
+"day": 38
+},
+"growth": {
+"id": 560,
+"day": 38
+},
+"decline": {
+"id": 561,
+"day": 38
+},
+"industry": {
+"id": 562,
+"day": 38
+},
+"economy": {
+"id": 563,
+"day": 38
+},
+"export": {
+"id": 564,
+"day": 38
+},
+"scan": {
+"id": 565,
+"day": 38
+},
+"barcode": {
+"id": 566,
+"day": 38
+},
+"online": {
+"id": 567,
+"day": 38
+},
+"look for": {
+"id": 568,
+"day": 38
+},
+"be good at": {
+"id": 569,
+"day": 38
+},
+"be responsible for": {
+"id": 570,
+"day": 38
+},
+"import": {
+"id": 571,
+"day": 39
+},
+"customs": {
+"id": 572,
+"day": 39
+},
+"logistics": {
+"id": 573,
+"day": 39
+},
+"transport": {
+"id": 574,
+"day": 39
+},
+"vehicle": {
+"id": 575,
+"day": 39
+},
+"traffic": {
+"id": 576,
+"day": 39
+},
+"commute": {
+"id": 577,
+"day": 39
+},
+"public transportation": {
+"id": 578,
+"day": 39
+},
+"route": {
+"id": 579,
+"day": 39
+},
+"offline": {
+"id": 580,
+"day": 39
+},
+"website": {
+"id": 581,
+"day": 39
+},
+"browser": {
+"id": 582,
+"day": 39
+},
+"have experience in": {
+"id": 583,
+"day": 39
+},
+"take responsibility": {
+"id": 584,
+"day": 39
+},
+"make progress": {
+"id": 585,
+"day": 39
+},
+"office supplies": {
+"id": 586,
+"day": 40
+},
+"photocopier": {
+"id": 587,
+"day": 40
+},
+"cabinet": {
+"id": 588,
+"day": 40
+},
+"drawer": {
+"id": 589,
+"day": 40
+},
+"desk": {
+"id": 590,
+"day": 40
+},
+"lobby": {
+"id": 591,
+"day": 40
+},
+"reception": {
+"id": 592,
+"day": 40
+},
+"receptionist": {
+"id": 593,
+"day": 40
+},
+"visitor": {
+"id": 594,
+"day": 40
+},
+"link": {
+"id": 595,
+"day": 40
+},
+"click": {
+"id": 596,
+"day": 40
+},
+"select": {
+"id": 597,
+"day": 40
+},
+"on the other hand": {
+"id": 598,
+"day": 40
+},
+"in my experience": {
+"id": 599,
+"day": 40
+},
+"explain the problem": {
+"id": 600,
+"day": 40
+},
+"cafeteria": {
+"id": 601,
+"day": 41
+},
+"break": {
+"id": 602,
+"day": 41
+},
+"lunch break": {
+"id": 603,
+"day": 41
+},
+"weekday": {
+"id": 604,
+"day": 41
+},
+"weekend": {
+"id": 605,
+"day": 41
+},
+"holiday": {
+"id": 606,
+"day": 41
+},
+"vacation": {
+"id": 607,
+"day": 41
+},
+"absent": {
+"id": 608,
+"day": 41
+},
+"punctual": {
+"id": 609,
+"day": 41
+},
+"enter": {
+"id": 610,
+"day": 41
+},
+"delete": {
+"id": 611,
+"day": 41
+},
+"recover": {
+"id": 612,
+"day": 41
+},
+"walk through": {
+"id": 613,
+"day": 41
+},
+"in short": {
+"id": 614,
+"day": 41
+},
+"to be honest": {
+"id": 615,
+"day": 41
+},
+"on time": {
+"id": 616,
+"day": 42
+},
+"in advance": {
+"id": 617,
+"day": 42
+},
+"as soon as": {
+"id": 618,
+"day": 42
+},
+"on behalf of": {
+"id": 619,
+"day": 42
+},
+"regarding": {
+"id": 620,
+"day": 42
+},
+"throughout": {
+"id": 621,
+"day": 42
+},
+"within": {
+"id": 622,
+"day": 42
+},
+"prior to": {
+"id": 623,
+"day": 42
+},
+"upon": {
+"id": 624,
+"day": 42
+},
+"default": {
+"id": 625,
+"day": 42
+},
+"manually": {
+"id": 626,
+"day": 42
+},
+"tool": {
+"id": 627,
+"day": 42
+},
+"as far as i know": {
+"id": 628,
+"day": 42
+},
+"what do you think": {
+"id": 629,
+"day": 42
+},
+"i suggest that": {
+"id": 630,
+"day": 42
+},
+"whether": {
+"id": 631,
+"day": 43
+},
+"both": {
+"id": 632,
+"day": 43
+},
+"either": {
+"id": 633,
+"day": 43
+},
+"neither": {
+"id": 634,
+"day": 43
+},
+"each": {
+"id": 635,
+"day": 43
+},
+"every": {
+"id": 636,
+"day": 43
+},
+"among": {
+"id": 637,
+"day": 43
+},
+"between": {
+"id": 638,
+"day": 43
+},
+"during": {
+"id": 639,
+"day": 43
+},
+"system administrator": {
+"id": 640,
+"day": 43
+},
+"infrastructure": {
+"id": 641,
+"day": 43
+},
+"documentation": {
+"id": 642,
+"day": 43
+},
+"how about": {
+"id": 643,
+"day": 43
+},
+"it depends": {
+"id": 644,
+"day": 43
+},
+"make a decision": {
+"id": 645,
+"day": 43
+},
+"until": {
+"id": 646,
+"day": 44
+},
+"by": {
+"id": 647,
+"day": 44
+},
+"beyond": {
+"id": 648,
+"day": 44
+},
+"nearly": {
+"id": 649,
+"day": 44
+},
+"directly": {
+"id": 650,
+"day": 44
+},
+"promptly": {
+"id": 651,
+"day": 44
+},
+"previously": {
+"id": 652,
+"day": 44
+},
+"temporarily": {
+"id": 653,
+"day": 44
+},
+"especially": {
+"id": 654,
+"day": 44
+},
+"project": {
+"id": 655,
+"day": 44
+},
+"scope": {
+"id": 656,
+"day": 44
+},
+"phase": {
+"id": 657,
+"day": 44
+},
+"on the same page": {
+"id": 658,
+"day": 44
+},
+"brainstorm": {
+"id": 659,
+"day": 44
+},
+"present": {
+"id": 660,
+"day": 44
+},
+"probably": {
+"id": 661,
+"day": 45
+},
+"actually": {
+"id": 662,
+"day": 45
+},
+"easily": {
+"id": 663,
+"day": 45
+},
+"highly": {
+"id": 664,
+"day": 45
+},
+"significantly": {
+"id": 665,
+"day": 45
+},
+"gradually": {
+"id": 666,
+"day": 45
+},
+"candidate": {
+"id": 667,
+"day": 45
+},
+"recruit": {
+"id": 668,
+"day": 45
+},
+"personnel": {
+"id": 669,
+"day": 45
+},
+"timeline": {
+"id": 670,
+"day": 45
+},
+"stakeholder": {
+"id": 671,
+"day": 45
+},
+"risk": {
+"id": 672,
+"day": 45
+},
+"slide": {
+"id": 673,
+"day": 45
+},
+"figure": {
+"id": 674,
+"day": 45
+},
+"graph": {
+"id": 675,
+"day": 45
+},
+"evaluate": {
+"id": 676,
+"day": 46
+},
+"performance": {
+"id": 677,
+"day": 46
+},
+"skill": {
+"id": 678,
+"day": 46
+},
+"ability": {
+"id": 679,
+"day": 46
+},
+"knowledge": {
+"id": 680,
+"day": 46
+},
+"career": {
+"id": 681,
+"day": 46
+},
+"opportunity": {
+"id": 682,
+"day": 46
+},
+"reference": {
+"id": 683,
+"day": 46
+},
+"résumé": {
+"id": 684,
+"day": 46
+},
+"impact": {
+"id": 685,
+"day": 46
+},
+"root cause": {
+"id": 686,
+"day": 46
+},
+"workaround": {
+"id": 687,
+"day": 46
+},
+"compared to": {
+"id": 688,
+"day": 46
+},
+"rise": {
+"id": 689,
+"day": 46
+},
+"drop": {
+"id": 690,
+"day": 46
+},
+"interview": {
+"id": 691,
+"day": 47
+},
+"probation": {
+"id": 692,
+"day": 47
+},
+"workload": {
+"id": 693,
+"day": 47
+},
+"deadline extension": {
+"id": 694,
+"day": 47
+},
+"extend": {
+"id": 695,
+"day": 47
+},
+"expire": {
+"id": 696,
+"day": 47
+},
+"renew": {
+"id": 697,
+"day": 47
+},
+"valid": {
+"id": 698,
+"day": 47
+},
+"signature": {
+"id": 699,
+"day": 47
+},
+"step": {
+"id": 700,
+"day": 47
+},
+"resolve": {
+"id": 701,
+"day": 47
+},
+"escalate": {
+"id": 702,
+"day": 47
+},
+"steady": {
+"id": 703,
+"day": 47
+},
+"question and answer": {
+"id": 704,
+"day": 47
+},
+"conclusion": {
+"id": 705,
+"day": 47
+},
+"copy": {
+"id": 706,
+"day": 48
+},
+"draft": {
+"id": 707,
+"day": 48
+},
+"revise": {
+"id": 708,
+"day": 48
+},
+"edit": {
+"id": 709,
+"day": 48
+},
+"publish": {
+"id": 710,
+"day": 48
+},
+"article": {
+"id": 711,
+"day": 48
+},
+"newsletter": {
+"id": 712,
+"day": 48
+},
+"headline": {
+"id": 713,
+"day": 48
+},
+"subscribe": {
+"id": 714,
+"day": 48
+},
+"investigate": {
+"id": 715,
+"day": 48
+},
+"identify": {
+"id": 716,
+"day": 48
+},
+"analyze": {
+"id": 717,
+"day": 48
+},
+"colleague from abroad": {
+"id": 718,
+"day": 48
+},
+"culture": {
+"id": 719,
+"day": 48
+},
+"respect": {
+"id": 720,
+"day": 48
+},
+"subscription": {
+"id": 721,
+"day": 49
+},
+"charge": {
+"id": 722,
+"day": 49
+},
+"fee": {
+"id": 723,
+"day": 49
+},
+"bill": {
+"id": 724,
+"day": 49
+},
+"afford": {
+"id": 725,
+"day": 49
+},
+"save": {
+"id": 726,
+"day": 49
+},
+"spend": {
+"id": 727,
+"day": 49
+},
+"waste": {
+"id": 728,
+"day": 49
+},
+"damage": {
+"id": 729,
+"day": 49
+},
+"analysis": {
+"id": 730,
+"day": 49
+},
+"process": {
+"id": 731,
+"day": 49
+},
+"improvement": {
+"id": 732,
+"day": 49
+},
+"polite": {
+"id": 733,
+"day": 49
+},
+"honest": {
+"id": 734,
+"day": 49
+},
+"patient": {
+"id": 735,
+"day": 49
+},
+"broken": {
+"id": 736,
+"day": 50
+},
+"replacement": {
+"id": 737,
+"day": 50
+},
+"complaint": {
+"id": 738,
+"day": 50
+},
+"apologize": {
+"id": 739,
+"day": 50
+},
+"inconvenience": {
+"id": 740,
+"day": 50
+},
+"satisfied": {
+"id": 741,
+"day": 50
+},
+"satisfaction": {
+"id": 742,
+"day": 50
+},
+"assistance": {
+"id": 743,
+"day": 50
+},
+"assistant": {
+"id": 744,
+"day": 50
+},
+"efficiency": {
+"id": 745,
+"day": 50
+},
+"productivity": {
+"id": 746,
+"day": 50
+},
+"accuracy": {
+"id": 747,
+"day": 50
+},
+"friendly": {
+"id": 748,
+"day": 50
+},
+"helpful": {
+"id": 749,
+"day": 50
+},
+"congratulations": {
+"id": 750,
+"day": 50
+},
+"representative": {
+"id": 751,
+"day": 51
+},
+"inquiry": {
+"id": 752,
+"day": 51
+},
+"detail": {
+"id": 753,
+"day": 51
+},
+"information": {
+"id": 754,
+"day": 51
+},
+"instructions": {
+"id": 755,
+"day": 51
+},
+"manual": {
+"id": 756,
+"day": 51
+},
+"directory": {
+"id": 757,
+"day": 51
+},
+"label": {
+"id": 758,
+"day": 51
+},
+"package": {
+"id": 759,
+"day": 51
+},
+"real-time": {
+"id": 760,
+"day": 51
+},
+"platform": {
+"id": 761,
+"day": 51
+},
+"solution provider": {
+"id": 762,
+"day": 51
+},
+"welcome aboard": {
+"id": 763,
+"day": 51
+},
+"farewell": {
+"id": 764,
+"day": 51
+},
+"take care": {
+"id": 765,
+"day": 51
+},
+"envelope": {
+"id": 766,
+"day": 52
+},
+"courier": {
+"id": 767,
+"day": 52
+},
+"express": {
+"id": 768,
+"day": 52
+},
+"track": {
+"id": 769,
+"day": 52
+},
+"status": {
+"id": 770,
+"day": 52
+},
+"progress": {
+"id": 771,
+"day": 52
+},
+"milestone": {
+"id": 772,
+"day": 52
+},
+"result": {
+"id": 773,
+"day": 52
+},
+"effort": {
+"id": 774,
+"day": 52
+},
+"artificial intelligence": {
+"id": 775,
+"day": 52
+},
+"machine learning": {
+"id": 776,
+"day": 52
+},
+"chatbot": {
+"id": 777,
+"day": 52
+},
+"have a nice weekend": {
+"id": 778,
+"day": 52
+},
+"it's my pleasure": {
+"id": 779,
+"day": 52
+},
+"no problem": {
+"id": 780,
+"day": 52
+},
+"challenge": {
+"id": 781,
+"day": 53
+},
+"opinion": {
+"id": 782,
+"day": 53
+},
+"decision": {
+"id": 783,
+"day": 53
+},
+"solution": {
+"id": 784,
+"day": 53
+},
+"option": {
+"id": 785,
+"day": 53
+},
+"alternative": {
+"id": 786,
+"day": 53
+},
+"rarely": {
+"id": 787,
+"day": 53
+},
+"usually": {
+"id": 788,
+"day": 53
+},
+"occasionally": {
+"id": 789,
+"day": 53
+},
+"privacy": {
+"id": 790,
+"day": 53
+},
+"policy compliance": {
+"id": 791,
+"day": 53
+},
+"audit": {
+"id": 792,
+"day": 53
+},
+"of course": {
+"id": 793,
+"day": 53
+},
+"i'm not sure": {
+"id": 794,
+"day": 53
+},
+"right away": {
+"id": 795,
+"day": 53
+},
+"shortly": {
+"id": 796,
+"day": 54
+},
+"originally": {
+"id": 797,
+"day": 54
+},
+"fully": {
+"id": 798,
+"day": 54
+},
+"widely": {
+"id": 799,
+"day": 54
+},
+"newly": {
+"id": 800,
+"day": 54
+},
+"relatively": {
+"id": 801,
+"day": 54
+},
+"separately": {
+"id": 802,
+"day": 54
+},
+"proud": {
+"id": 803,
+"day": 54
+},
+"confident": {
+"id": 804,
+"day": 54
+},
+"incident": {
+"id": 805,
+"day": 54
+},
+"recovery": {
+"id": 806,
+"day": 54
+},
+"redundant": {
+"id": 807,
+"day": 54
+},
+"in a minute": {
+"id": 808,
+"day": 54
+},
+"on my way": {
+"id": 809,
+"day": 54
+},
+"running late": {
+"id": 810,
+"day": 54
+},
+"familiar": {
+"id": 811,
+"day": 55
+},
+"aware": {
+"id": 812,
+"day": 55
+},
+"capable": {
+"id": 813,
+"day": 55
+},
+"busy": {
+"id": 814,
+"day": 55
+},
+"crowded": {
+"id": 815,
+"day": 55
+},
+"spacious": {
+"id": 816,
+"day": 55
+},
+"comfortable": {
+"id": 817,
+"day": 55
+},
+"modern": {
+"id": 818,
+"day": 55
+},
+"outdated": {
+"id": 819,
+"day": 55
+},
+"uptime": {
+"id": 820,
+"day": 55
+},
+"capacity planning": {
+"id": 821,
+"day": 55
+},
+"estimate time": {
+"id": 822,
+"day": 55
+},
+"reschedule": {
+"id": 823,
+"day": 55
+},
+"check with": {
+"id": 824,
+"day": 55
+},
+"in the meantime": {
+"id": 825,
+"day": 55
+},
+"durable": {
+"id": 826,
+"day": 56
+},
+"fragile": {
+"id": 827,
+"day": 56
+},
+"heavy": {
+"id": 828,
+"day": 56
+},
+"huge": {
+"id": 829,
+"day": 56
+},
+"minor": {
+"id": 830,
+"day": 56
+},
+"major": {
+"id": 831,
+"day": 56
+},
+"main": {
+"id": 832,
+"day": 56
+},
+"local": {
+"id": 833,
+"day": 56
+},
+"international": {
+"id": 834,
+"day": 56
+},
+"priority level": {
+"id": 835,
+"day": 56
+},
+"user training": {
+"id": 836,
+"day": 56
+},
+"go live": {
+"id": 837,
+"day": 56
+},
+"heads-up": {
+"id": 838,
+"day": 56
+},
+"touch base": {
+"id": 839,
+"day": 56
+},
+"team-building": {
+"id": 840,
+"day": 56
+},
+"overseas": {
+"id": 841,
+"day": 57
+},
+"domestic": {
+"id": 842,
+"day": 57
+},
+"foreign": {
+"id": 843,
+"day": 57
+},
+"global": {
+"id": 844,
+"day": 57
+},
+"private": {
+"id": 845,
+"day": 57
+},
+"public": {
+"id": 846,
+"day": 57
+},
+"free of charge": {
+"id": 847,
+"day": 57
+},
+"in stock": {
+"id": 848,
+"day": 57
+},
+"out of order": {
+"id": 849,
+"day": 57
+},
+"rollback": {
+"id": 850,
+"day": 57
+},
+"test environment": {
+"id": 851,
+"day": 57
+},
+"production environment": {
+"id": 852,
+"day": 57
+},
+"work-life balance": {
+"id": 853,
+"day": 57
+},
+"career goal": {
+"id": 854,
+"day": 57
+},
+"job description": {
+"id": 855,
+"day": 57
+},
+"under construction": {
+"id": 856,
+"day": 58
+},
+"in person": {
+"id": 857,
+"day": 58
+},
+"at least": {
+"id": 858,
+"day": 58
+},
+"at the latest": {
+"id": 859,
+"day": 58
+},
+"so far": {
+"id": 860,
+"day": 58
+},
+"for instance": {
+"id": 861,
+"day": 58
+},
+"in addition": {
+"id": 862,
+"day": 58
+},
+"as well as": {
+"id": 863,
+"day": 58
+},
+"in order to": {
+"id": 864,
+"day": 58
+},
+"source code": {
+"id": 865,
+"day": 58
+},
+"repository": {
+"id": 866,
+"day": 58
+},
+"commit": {
+"id": 867,
+"day": 58
+},
+"cover letter": {
+"id": 868,
+"day": 58
+},
+"job offer": {
+"id": 869,
+"day": 58
+},
+"negotiate salary": {
+"id": 870,
+"day": 58
+},
+"make sure": {
+"id": 871,
+"day": 59
+},
+"keep in mind": {
+"id": 872,
+"day": 59
+},
+"get in touch": {
+"id": 873,
+"day": 59
+},
+"call off": {
+"id": 874,
+"day": 59
+},
+"put off": {
+"id": 875,
+"day": 59
+},
+"look into": {
+"id": 876,
+"day": 59
+},
+"go over": {
+"id": 877,
+"day": 59
+},
+"hand out": {
+"id": 878,
+"day": 59
+},
+"figure out": {
+"id": 879,
+"day": 59
+},
+"review code": {
+"id": 880,
+"day": 59
+},
+"debug": {
+"id": 881,
+"day": 59
+},
+"optimize": {
+"id": 882,
+"day": 59
+},
+"gross salary": {
+"id": 883,
+"day": 59
+},
+"net salary": {
+"id": 884,
+"day": 59
+},
+"health check": {
+"id": 885,
+"day": 59
+},
+"sign up": {
+"id": 886,
+"day": 60
+},
+"show up": {
+"id": 887,
+"day": 60
+},
+"take over": {
+"id": 888,
+"day": 60
+},
+"catch up": {
+"id": 889,
+"day": 60
+},
+"back up": {
+"id": 890,
+"day": 60
+},
+"work on": {
+"id": 891,
+"day": 60
+},
+"come up with": {
+"id": 892,
+"day": 60
+},
+"get along with": {
+"id": 893,
+"day": 60
+},
+"deputy": {
+"id": 894,
+"day": 60
+},
+"index": {
+"id": 895,
+"day": 60
+},
+"stored procedure": {
+"id": 896,
+"day": 60
+},
+"timeout": {
+"id": 897,
+"day": 60
+},
+"onboarding": {
+"id": 898,
+"day": 60
+},
+"parameter": {
+"id": 899,
+"day": 60
+},
+"input": {
+"id": 900,
+"day": 60
+},
+"validate": {
+"id": 901,
+"day": 61
+},
+"template": {
+"id": 902,
+"day": 61
+},
+"convert": {
+"id": 903,
+"day": 61
+},
+"compress": {
+"id": 904,
+"day": 61
+},
+"sensitive data": {
+"id": 905,
+"day": 61
+},
+"access card": {
+"id": 906,
+"day": 61
+},
+"surveillance camera": {
+"id": 907,
+"day": 61
+},
+"accounting": {
+"id": 908,
+"day": 62
+},
+"audit report": {
+"id": 909,
+"day": 62
+},
+"asset": {
+"id": 910,
+"day": 62
+},
+"liability": {
+"id": 911,
+"day": 62
+},
+"debt": {
+"id": 912,
+"day": 62
+},
+"fund": {
+"id": 913,
+"day": 62
+},
+"grant": {
+"id": 914,
+"day": 62
+},
+"reimburse": {
+"id": 915,
+"day": 62
+},
+"allowance": {
+"id": 916,
+"day": 62
+},
+"operating system": {
+"id": 917,
+"day": 62
+},
+"driver": {
+"id": 918,
+"day": 62
+},
+"firmware": {
+"id": 919,
+"day": 62
+},
+"tell me about yourself": {
+"id": 920,
+"day": 62
+},
+"what makes you unique": {
+"id": 921,
+"day": 62
+},
+"why should we hire you": {
+"id": 922,
+"day": 62
+},
+"payroll": {
+"id": 923,
+"day": 63
+},
+"wage": {
+"id": 924,
+"day": 63
+},
+"earnings": {
+"id": 925,
+"day": 63
+},
+"forecast sales": {
+"id": 926,
+"day": 63
+},
+"figure out costs": {
+"id": 927,
+"day": 63
+},
+"spending": {
+"id": 928,
+"day": 63
+},
+"savings": {
+"id": 929,
+"day": 63
+},
+"interest rate": {
+"id": 930,
+"day": 63
+},
+"currency": {
+"id": 931,
+"day": 63
+},
+"peripheral": {
+"id": 932,
+"day": 63
+},
+"port number": {
+"id": 933,
+"day": 63
+},
+"ip address": {
+"id": 934,
+"day": 63
+},
+"where do you see yourself": {
+"id": 935,
+"day": 63
+},
+"i'm proud of": {
+"id": 936,
+"day": 63
+},
+"i'm currently working as": {
+"id": 937,
+"day": 63
+},
+"exchange rate": {
+"id": 938,
+"day": 64
+},
+"cash": {
+"id": 939,
+"day": 64
+},
+"credit card": {
+"id": 940,
+"day": 64
+},
+"installment": {
+"id": 941,
+"day": 64
+},
+"overdue": {
+"id": 942,
+"day": 64
+},
+"outstanding": {
+"id": 943,
+"day": 64
+},
+"shortage": {
+"id": 944,
+"day": 64
+},
+"surplus": {
+"id": 945,
+"day": 64
+},
+"bulk": {
+"id": 946,
+"day": 64
+},
+"domain": {
+"id": 947,
+"day": 64
+},
+"bandwidth": {
+"id": 948,
+"day": 64
+},
+"latency": {
+"id": 949,
+"day": 64
+},
+"i graduated from": {
+"id": 950,
+"day": 64
+},
+"my main tasks include": {
+"id": 951,
+"day": 64
+},
+"i'm looking for a new challenge": {
+"id": 952,
+"day": 64
+},
+"wholesale": {
+"id": 953,
+"day": 65
+},
+"retailer": {
+"id": 954,
+"day": 65
+},
+"distributor": {
+"id": 955,
+"day": 65
+},
+"manufacturer": {
+"id": 956,
+"day": 65
+},
+"consumer": {
+"id": 957,
+"day": 65
+},
+"goods": {
+"id": 958,
+"day": 65
+},
+"merchandise": {
+"id": 959,
+"day": 65
+},
+"catalog": {
+"id": 960,
+"day": 65
+},
+"brochure": {
+"id": 961,
+"day": 65
+},
+"switch": {
+"id": 962,
+"day": 65
+},
+"access point": {
+"id": 963,
+"day": 65
+},
+"vpn": {
+"id": 964,
+"day": 65
+},
+"quick learner": {
+"id": 965,
+"day": 65
+},
+"problem solver": {
+"id": 966,
+"day": 65
+},
+"under pressure": {
+"id": 967,
+"day": 65
+},
+"coupon": {
+"id": 968,
+"day": 66
+},
+"voucher": {
+"id": 969,
+"day": 66
+},
+"loyalty": {
+"id": 970,
+"day": 66
+},
+"advertisement": {
+"id": 971,
+"day": 66
+},
+"commercial": {
+"id": 972,
+"day": 66
+},
+"target audience": {
+"id": 973,
+"day": 66
+},
+"trend": {
+"id": 974,
+"day": 66
+},
+"sustainable": {
+"id": 975,
+"day": 66
+},
+"environmentally friendly": {
+"id": 976,
+"day": 66
+},
+"proxy": {
+"id": 977,
+"day": 66
+},
+"certificate expiry": {
+"id": 978,
+"day": 66
+},
+"credentials": {
+"id": 979,
+"day": 66
+},
+"meet the deadline": {
+"id": 980,
+"day": 66
+},
+"miss a deadline": {
+"id": 981,
+"day": 66
+},
+"team leader": {
+"id": 982,
+"day": 66
+},
+"recycle": {
+"id": 983,
+"day": 67
+},
+"waste disposal": {
+"id": 984,
+"day": 67
+},
+"energy": {
+"id": 985,
+"day": 67
+},
+"electricity": {
+"id": 986,
+"day": 67
+},
+"solar panel": {
+"id": 987,
+"day": 67
+},
+"electric vehicle": {
+"id": 988,
+"day": 67
+},
+"emission": {
+"id": 989,
+"day": 67
+},
+"pollution": {
+"id": 990,
+"day": 67
+},
+"conserve": {
+"id": 991,
+"day": 67
+},
+"two-factor": {
+"id": 992,
+"day": 67
+},
+"vulnerability": {
+"id": 993,
+"day": 67
+},
+"ransomware": {
+"id": 994,
+"day": 67
+},
+"report to": {
+"id": 995,
+"day": 67
+},
+"work closely with": {
+"id": 996,
+"day": 67
+},
+"cross-functional": {
+"id": 997,
+"day": 67
+},
+"supply chain": {
+"id": 998,
+"day": 68
+},
+"disrupt": {
+"id": 999,
+"day": 68
+},
+"lead time": {
+"id": 1000,
+"day": 68
+},
+"freight": {
+"id": 1001,
+"day": 68
+},
+"container": {
+"id": 1002,
+"day": 68
+},
+"port": {
+"id": 1003,
+"day": 68
+},
+"cargo": {
+"id": 1004,
+"day": 68
+},
+"load": {
+"id": 1005,
+"day": 68
+},
+"unload": {
+"id": 1006,
+"day": 68
+},
+"antivirus": {
+"id": 1007,
+"day": 68
+},
+"suspicious": {
+"id": 1008,
+"day": 68
+},
+"block": {
+"id": 1009,
+"day": 68
+},
+"remote work": {
+"id": 1010,
+"day": 68
+},
+"hybrid": {
+"id": 1011,
+"day": 68
+},
+"benefits package": {
+"id": 1012,
+"day": 68
+},
+"forklift": {
+"id": 1013,
+"day": 69
+},
+"pallet": {
+"id": 1014,
+"day": 69
+},
+"conveyor belt": {
+"id": 1015,
+"day": 69
+},
+"assembly line": {
+"id": 1016,
+"day": 69
+},
+"spare part": {
+"id": 1017,
+"day": 69
+},
+"tool box": {
+"id": 1018,
+"day": 69
+},
+"measure": {
+"id": 1019,
+"day": 69
+},
+"weigh": {
+"id": 1020,
+"day": 69
+},
+"dimension": {
+"id": 1021,
+"day": 69
+},
+"whitelist": {
+"id": 1022,
+"day": 69
+},
+"admin rights": {
+"id": 1023,
+"day": 69
+},
+"reset": {
+"id": 1024,
+"day": 69
+},
+"career path": {
+"id": 1025,
+"day": 69
+},
+"do you have any questions": {
+"id": 1026,
+"day": 69
+},
+"next steps": {
+"id": 1027,
+"day": 69
+},
+"drawing": {
+"id": 1028,
+"day": 70
+},
+"precise": {
+"id": 1029,
+"day": 70
+},
+"tolerance": {
+"id": 1030,
+"day": 70
+},
+"prototype": {
+"id": 1031,
+"day": 70
+},
+"mass production": {
+"id": 1032,
+"day": 70
+},
+"batch": {
+"id": 1033,
+"day": 70
+},
+"quality control": {
+"id": 1034,
+"day": 70
+},
+"inspection": {
+"id": 1035,
+"day": 70
+},
+"certificate": {
+"id": 1036,
+"day": 70
+},
+"reboot": {
+"id": 1037,
+"day": 70
+},
+"hang": {
+"id": 1038,
+"day": 70
+},
+"unresponsive": {
+"id": 1039,
+"day": 70
+},
+"hear back": {
+"id": 1040,
+"day": 70
+},
+"thank-you email": {
+"id": 1041,
+"day": 70
+},
+"first impression": {
+"id": 1042,
+"day": 70
+},
+"certified": {
+"id": 1043,
+"day": 71
+},
+"protective equipment": {
+"id": 1044,
+"day": 71
+},
+"helmet": {
+"id": 1045,
+"day": 71
+},
+"gloves": {
+"id": 1046,
+"day": 71
+},
+"hazard": {
+"id": 1047,
+"day": 71
+},
+"emergency exit": {
+"id": 1048,
+"day": 71
+},
+"fire drill": {
+"id": 1049,
+"day": 71
+},
+"evacuate": {
+"id": 1050,
+"day": 71
+},
+"injury": {
+"id": 1051,
+"day": 71
+},
+"compatible version": {
+"id": 1052,
+"day": 71
+},
+"legacy system": {
+"id": 1053,
+"day": 71
+},
+"scalable": {
+"id": 1054,
+"day": 71
+},
+"eye contact": {
+"id": 1055,
+"day": 71
+},
+"body language": {
+"id": 1056,
+"day": 71
+},
+"handshake": {
+"id": 1057,
+"day": 71
+},
+"accident": {
+"id": 1058,
+"day": 72
+},
+"first aid": {
+"id": 1059,
+"day": 72
+},
+"precaution": {
+"id": 1060,
+"day": 72
+},
+"reservation": {
+"id": 1061,
+"day": 72
+},
+"book": {
+"id": 1062,
+"day": 72
+},
+"fully booked": {
+"id": 1063,
+"day": 72
+},
+"vacancy": {
+"id": 1064,
+"day": 72
+},
+"suite": {
+"id": 1065,
+"day": 72
+},
+"amenities": {
+"id": 1066,
+"day": 72
+},
+"open-source": {
+"id": 1067,
+"day": 72
+},
+"framework": {
+"id": 1068,
+"day": 72
+},
+"library": {
+"id": 1069,
+"day": 72
+},
+"could you tell me more about": {
+"id": 1070,
+"day": 72
+},
+"that's a good question": {
+"id": 1071,
+"day": 72
+},
+"let me think": {
+"id": 1072,
+"day": 72
+},
+"complimentary": {
+"id": 1073,
+"day": 73
+},
+"check out": {
+"id": 1074,
+"day": 73
+},
+"front desk": {
+"id": 1075,
+"day": 73
+},
+"shuttle bus": {
+"id": 1076,
+"day": 73
+},
+"terminal": {
+"id": 1077,
+"day": 73
+},
+"gate": {
+"id": 1078,
+"day": 73
+},
+"aisle seat": {
+"id": 1079,
+"day": 73
+},
+"window seat": {
+"id": 1080,
+"day": 73
+},
+"carry-on": {
+"id": 1081,
+"day": 73
+},
+"api": {
+"id": 1082,
+"day": 73
+},
+"endpoint": {
+"id": 1083,
+"day": 73
+},
+"request and response": {
+"id": 1084,
+"day": 73
+},
+"in other words": {
+"id": 1085,
+"day": 73
+},
+"for example": {
+"id": 1086,
+"day": 73
+},
+"as a result": {
+"id": 1087,
+"day": 73
+},
+"baggage claim": {
+"id": 1088,
+"day": 74
+},
+"connecting flight": {
+"id": 1089,
+"day": 74
+},
+"layover": {
+"id": 1090,
+"day": 74
+},
+"passport": {
+"id": 1091,
+"day": 74
+},
+"visa": {
+"id": 1092,
+"day": 74
+},
+"souvenir": {
+"id": 1093,
+"day": 74
+},
+"sightseeing": {
+"id": 1094,
+"day": 74
+},
+"landmark": {
+"id": 1095,
+"day": 74
+},
+"guided tour": {
+"id": 1096,
+"day": 74
+},
+"json": {
+"id": 1097,
+"day": 74
+},
+"syntax": {
+"id": 1098,
+"day": 74
+},
+"variable": {
+"id": 1099,
+"day": 74
+},
+"first of all": {
+"id": 1100,
+"day": 74
+},
+"after that": {
+"id": 1101,
+"day": 74
+},
+"finally then": {
+"id": 1102,
+"day": 74
+},
+"admission": {
+"id": 1103,
+"day": 75
+},
+"museum": {
+"id": 1104,
+"day": 75
+},
+"gallery": {
+"id": 1105,
+"day": 75
+},
+"performance hall": {
+"id": 1106,
+"day": 75
+},
+"audience": {
+"id": 1107,
+"day": 75
+},
+"appetizer": {
+"id": 1108,
+"day": 75
+},
+"dessert": {
+"id": 1109,
+"day": 75
+},
+"vegetarian": {
+"id": 1110,
+"day": 75
+},
+"bill please": {
+"id": 1111,
+"day": 75
+},
+"loop": {
+"id": 1112,
+"day": 75
+},
+"condition": {
+"id": 1113,
+"day": 75
+},
+"exception": {
+"id": 1114,
+"day": 75
+},
+"what i mean is": {
+"id": 1115,
+"day": 75
+},
+"i totally agree": {
+"id": 1116,
+"day": 75
+},
+"i see your point, but": {
+"id": 1117,
+"day": 75
+},
+"tip": {
+"id": 1118,
+"day": 76
+},
+"takeout": {
+"id": 1119,
+"day": 76
+},
+"grocery": {
+"id": 1120,
+"day": 76
+},
+"cashier": {
+"id": 1121,
+"day": 76
+},
+"aisle": {
+"id": 1122,
+"day": 76
+},
+"shelf": {
+"id": 1123,
+"day": 76
+},
+"on sale": {
+"id": 1124,
+"day": 76
+},
+"exchange": {
+"id": 1125,
+"day": 76
+},
+"out of stock": {
+"id": 1126,
+"day": 76
+},
+"null": {
+"id": 1127,
+"day": 76
+},
+"inner join": {
+"id": 1128,
+"day": 76
+},
+"filter": {
+"id": 1129,
+"day": 76
+},
+"could we": {
+"id": 1130,
+"day": 76
+},
+"shall we": {
+"id": 1131,
+"day": 76
+},
+"i'd like to": {
+"id": 1132,
+"day": 76
+},
+"in stock soon": {
+"id": 1133,
+"day": 77
+},
+"online order": {
+"id": 1134,
+"day": 77
+},
+"delivery fee": {
+"id": 1135,
+"day": 77
+},
+"doctor's appointment": {
+"id": 1136,
+"day": 77
+},
+"dentist": {
+"id": 1137,
+"day": 77
+},
+"medicine": {
+"id": 1138,
+"day": 77
+},
+"recover from": {
+"id": 1139,
+"day": 77
+},
+"fitness center": {
+"id": 1140,
+"day": 77
+},
+"membership": {
+"id": 1141,
+"day": 77
+},
+"sort": {
+"id": 1142,
+"day": 77
+},
+"aggregate": {
+"id": 1143,
+"day": 77
+},
+"transaction log": {
+"id": 1144,
+"day": 77
+},
+"i was wondering if": {
+"id": 1145,
+"day": 77
+},
+"just to confirm": {
+"id": 1146,
+"day": 77
+},
+"any updates on": {
+"id": 1147,
+"day": 77
+},
+"apartment": {
+"id": 1148,
+"day": 78
+},
+"real estate": {
+"id": 1149,
+"day": 78
+},
+"mortgage": {
+"id": 1150,
+"day": 78
+},
+"move in": {
+"id": 1151,
+"day": 78
+},
+"relocate": {
+"id": 1152,
+"day": 78
+},
+"office space": {
+"id": 1153,
+"day": 78
+},
+"plumber": {
+"id": 1154,
+"day": 78
+},
+"electrician": {
+"id": 1155,
+"day": 78
+},
+"leak": {
+"id": 1156,
+"day": 78
+},
+"deadlock": {
+"id": 1157,
+"day": 78
+},
+"permission denied": {
+"id": 1158,
+"day": 78
+},
+"connection string": {
+"id": 1159,
+"day": 78
+},
+"i'll look into it": {
+"id": 1160,
+"day": 78
+},
+"it's on my list": {
+"id": 1161,
+"day": 78
+},
+"sorry to bother you": {
+"id": 1162,
+"day": 78
+},
+"janitor": {
+"id": 1163,
+"day": 79
+},
+"security guard": {
+"id": 1164,
+"day": 79
+},
+"badge": {
+"id": 1165,
+"day": 79
+},
+"elevator": {
+"id": 1166,
+"day": 79
+},
+"stairs": {
+"id": 1167,
+"day": 79
+},
+"hallway": {
+"id": 1168,
+"day": 79
+},
+"meeting room": {
+"id": 1169,
+"day": 79
+},
+"projector": {
+"id": 1170,
+"day": 79
+},
+"whiteboard": {
+"id": 1171,
+"day": 79
+},
+"config file": {
+"id": 1172,
+"day": 79
+},
+"environment variable": {
+"id": 1173,
+"day": 79
+},
+"build": {
+"id": 1174,
+"day": 79
+},
+"my apologies": {
+"id": 1175,
+"day": 79
+},
+"no worries": {
+"id": 1176,
+"day": 79
+},
+"good job": {
+"id": 1177,
+"day": 79
+},
+"stapler": {
+"id": 1178,
+"day": 80
+},
+"binder": {
+"id": 1179,
+"day": 80
+},
+"ink cartridge": {
+"id": 1180,
+"day": 80
+},
+"paperwork": {
+"id": 1181,
+"day": 80
+},
+"filing": {
+"id": 1182,
+"day": 80
+},
+"memo board": {
+"id": 1183,
+"day": 80
+},
+"bulletin": {
+"id": 1184,
+"day": 80
+},
+"press release": {
+"id": 1185,
+"day": 80
+},
+"spokesperson": {
+"id": 1186,
+"day": 80
+},
+"compiler": {
+"id": 1187,
+"day": 80
+},
+"install package": {
+"id": 1188,
+"day": 80
+},
+"dependency": {
+"id": 1189,
+"day": 80
+},
+"well done": {
+"id": 1190,
+"day": 80
+},
+"keep up the good work": {
+"id": 1191,
+"day": 80
+},
+"how was your weekend": {
+"id": 1192,
+"day": 80
+},
+"reporter": {
+"id": 1193,
+"day": 81
+},
+"interview a candidate": {
+"id": 1194,
+"day": 81
+},
+"accomplish": {
+"id": 1195,
+"day": 81
+},
+"acquire": {
+"id": 1196,
+"day": 81
+},
+"adjust": {
+"id": 1197,
+"day": 81
+},
+"adopt": {
+"id": 1198,
+"day": 81
+},
+"advise": {
+"id": 1199,
+"day": 81
+},
+"anticipate": {
+"id": 1200,
+"day": 81
+},
+"appeal": {
+"id": 1201,
+"day": 81
+},
+"code branch": {
+"id": 1202,
+"day": 81
+},
+"merge": {
+"id": 1203,
+"day": 81
+},
+"pull request": {
+"id": 1204,
+"day": 81
+},
+"what do you do for fun": {
+"id": 1205,
+"day": 81
+},
+"i spend time with my kids": {
+"id": 1206,
+"day": 81
+},
+"it's been a long day": {
+"id": 1207,
+"day": 81
+},
+"assess": {
+"id": 1208,
+"day": 82
+},
+"assist": {
+"id": 1209,
+"day": 82
+},
+"assure": {
+"id": 1210,
+"day": 82
+},
+"attract": {
+"id": 1211,
+"day": 82
+},
+"benefit from": {
+"id": 1212,
+"day": 82
+},
+"boost": {
+"id": 1213,
+"day": 82
+},
+"calculate": {
+"id": 1214,
+"day": 82
+},
+"claim": {
+"id": 1215,
+"day": 82
+},
+"collaborate": {
+"id": 1216,
+"day": 82
+},
+"user story": {
+"id": 1217,
+"day": 82
+},
+"sprint": {
+"id": 1218,
+"day": 82
+},
+"backlog": {
+"id": 1219,
+"day": 82
+},
+"grab lunch": {
+"id": 1220,
+"day": 82
+},
+"catch up later": {
+"id": 1221,
+"day": 82
+},
+"wake up": {
+"id": 1222,
+"day": 82
+},
+"compete": {
+"id": 1223,
+"day": 83
+},
+"compile": {
+"id": 1224,
+"day": 83
+},
+"conduct": {
+"id": 1225,
+"day": 83
+},
+"consult": {
+"id": 1226,
+"day": 83
+},
+"coordinate": {
+"id": 1227,
+"day": 83
+},
+"cover": {
+"id": 1228,
+"day": 83
+},
+"dedicate": {
+"id": 1229,
+"day": 83
+},
+"demonstrate": {
+"id": 1230,
+"day": 83
+},
+"determine": {
+"id": 1231,
+"day": 83
+},
+"stand-up meeting": {
+"id": 1232,
+"day": 83
+},
+"requirement change": {
+"id": 1233,
+"day": 83
+},
+"mockup": {
+"id": 1234,
+"day": 83
+},
+"get ready for work": {
+"id": 1235,
+"day": 83
+},
+"take the kids to school": {
+"id": 1236,
+"day": 83
+},
+"stuck in traffic": {
+"id": 1237,
+"day": 83
+},
+"distribute": {
+"id": 1238,
+"day": 84
+},
+"eliminate": {
+"id": 1239,
+"day": 84
+},
+"emphasize": {
+"id": 1240,
+"day": 84
+},
+"enable": {
+"id": 1241,
+"day": 84
+},
+"encourage": {
+"id": 1242,
+"day": 84
+},
+"enhance": {
+"id": 1243,
+"day": 84
+},
+"establish": {
+"id": 1244,
+"day": 84
+},
+"exceed": {
+"id": 1245,
+"day": 84
+},
+"exhibit": {
+"id": 1246,
+"day": 84
+},
+"wireframe": {
+"id": 1247,
+"day": 84
+},
+"usability": {
+"id": 1248,
+"day": 84
+},
+"responsive design": {
+"id": 1249,
+"day": 84
+},
+"start my day": {
+"id": 1250,
+"day": 84
+},
+"a busy morning": {
+"id": 1251,
+"day": 84
+},
+"take a break": {
+"id": 1252,
+"day": 84
+},
+"facilitate": {
+"id": 1253,
+"day": 85
+},
+"generate": {
+"id": 1254,
+"day": 85
+},
+"guarantee": {
+"id": 1255,
+"day": 85
+},
+"implement": {
+"id": 1256,
+"day": 85
+},
+"indicate": {
+"id": 1257,
+"day": 85
+},
+"issue a refund": {
+"id": 1258,
+"day": 85
+},
+"justify": {
+"id": 1259,
+"day": 85
+},
+"modify": {
+"id": 1260,
+"day": 85
+},
+"notify": {
+"id": 1261,
+"day": 85
+},
+"accessibility": {
+"id": 1262,
+"day": 85
+},
+"data entry": {
+"id": 1263,
+"day": 85
+},
+"data cleaning": {
+"id": 1264,
+"day": 85
+},
+"work late": {
+"id": 1265,
+"day": 85
+},
+"get home": {
+"id": 1266,
+"day": 85
+},
+"cook dinner": {
+"id": 1267,
+"day": 85
+},
+"obtain": {
+"id": 1268,
+"day": 86
+},
+"occupy": {
+"id": 1269,
+"day": 86
+},
+"outline": {
+"id": 1270,
+"day": 86
+},
+"oversee": {
+"id": 1271,
+"day": 86
+},
+"participate": {
+"id": 1272,
+"day": 86
+},
+"pursue": {
+"id": 1273,
+"day": 86
+},
+"qualify": {
+"id": 1274,
+"day": 86
+},
+"recognize": {
+"id": 1275,
+"day": 86
+},
+"reflect": {
+"id": 1276,
+"day": 86
+},
+"pivot table": {
+"id": 1277,
+"day": 86
+},
+"macro": {
+"id": 1278,
+"day": 86
+},
+"shortcut": {
+"id": 1279,
+"day": 86
+},
+"help with homework": {
+"id": 1280,
+"day": 86
+},
+"put the kids to bed": {
+"id": 1281,
+"day": 86
+},
+"go to bed early": {
+"id": 1282,
+"day": 86
+},
+"relieve": {
+"id": 1283,
+"day": 87
+},
+"rely on": {
+"id": 1284,
+"day": 87
+},
+"retain": {
+"id": 1285,
+"day": 87
+},
+"secure": {
+"id": 1286,
+"day": 87
+},
+"specialize in": {
+"id": 1287,
+"day": 87
+},
+"streamline": {
+"id": 1288,
+"day": 87
+},
+"transfer": {
+"id": 1289,
+"day": 87
+},
+"undergo": {
+"id": 1290,
+"day": 87
+},
+"utilize": {
+"id": 1291,
+"day": 87
+},
+"drag and drop": {
+"id": 1292,
+"day": 87
+},
+"copy and paste": {
+"id": 1293,
+"day": 87
+},
+"tab": {
+"id": 1294,
+"day": 87
+},
+"day off work": {
+"id": 1295,
+"day": 87
+},
+"family trip": {
+"id": 1296,
+"day": 87
+},
+"go for a walk": {
+"id": 1297,
+"day": 87
+},
+"verify": {
+"id": 1298,
+"day": 88
+},
+"waive": {
+"id": 1299,
+"day": 88
+},
+"withstand": {
+"id": 1300,
+"day": 88
+},
+"accessible": {
+"id": 1301,
+"day": 88
+},
+"adequate": {
+"id": 1302,
+"day": 88
+},
+"competitive": {
+"id": 1303,
+"day": 88
+},
+"comprehensive": {
+"id": 1304,
+"day": 88
+},
+"consecutive": {
+"id": 1305,
+"day": 88
+},
+"considerable": {
+"id": 1306,
+"day": 88
+},
+"pop-up": {
+"id": 1307,
+"day": 88
+},
+"cache": {
+"id": 1308,
+"day": 88
+},
+"cookie": {
+"id": 1309,
+"day": 88
+},
+"play with the kids": {
+"id": 1310,
+"day": 88
+},
+"weather today": {
+"id": 1311,
+"day": 88
+},
+"it looks like rain": {
+"id": 1312,
+"day": 88
+},
+"critical": {
+"id": 1313,
+"day": 89
+},
+"eager": {
+"id": 1314,
+"day": 89
+},
+"essential": {
+"id": 1315,
+"day": 89
+},
+"exceptional": {
+"id": 1316,
+"day": 89
+},
+"extensive": {
+"id": 1317,
+"day": 89
+},
+"feasible": {
+"id": 1318,
+"day": 89
+},
+"generous": {
+"id": 1319,
+"day": 89
+},
+"mandatory": {
+"id": 1320,
+"day": 89
+},
+"numerous": {
+"id": 1321,
+"day": 89
+},
+"hosting": {
+"id": 1322,
+"day": 89
+},
+"domain name": {
+"id": 1323,
+"day": 89
+},
+"ssl certificate": {
+"id": 1324,
+"day": 89
+},
+"how's the family": {
+"id": 1325,
+"day": 89
+},
+"congrats on": {
+"id": 1326,
+"day": 89
+},
+"happy birthday": {
+"id": 1327,
+"day": 89
+},
+"optional": {
+"id": 1328,
+"day": 90
+},
+"potential": {
+"id": 1329,
+"day": 90
+},
+"preliminary": {
+"id": 1330,
+"day": 90
+},
+"reasonable": {
+"id": 1331,
+"day": 90
+},
+"relevant": {
+"id": 1332,
+"day": 90
+},
+"sufficient": {
+"id": 1333,
+"day": 90
+},
+"thorough": {
+"id": 1334,
+"day": 90
+},
+"upcoming": {
+"id": 1335,
+"day": 90
+},
+"abroad": {
+"id": 1336,
+"day": 90
+},
+"traffic spike": {
+"id": 1337,
+"day": 90
+},
+"load balancer": {
+"id": 1338,
+"day": 90
+},
+"virtual machine": {
+"id": 1339,
+"day": 90
+},
+"happy new year": {
+"id": 1340,
+"day": 90
+},
+"see you around": {
+"id": 1341,
+"day": 90
+},
+"have a safe trip": {
+"id": 1342,
+"day": 90
+},
+"accompany": {
+"id": 1343,
+"day": 91
+},
+"accordingly": {
+"id": 1344,
+"day": 91
+},
+"adjacent": {
+"id": 1345,
+"day": 91
+},
+"alternatively": {
+"id": 1346,
+"day": 91
+},
+"apparently": {
+"id": 1347,
+"day": 91
+},
+"attendance": {
+"id": 1348,
+"day": 91
+},
+"attire": {
+"id": 1349,
+"day": 91
+},
+"authority": {
+"id": 1350,
+"day": 91
+},
+"authorize": {
+"id": 1351,
+"day": 91
+},
+"container image": {
+"id": 1352,
+"day": 91
+},
+"subscription plan": {
+"id": 1353,
+"day": 91
+},
+"free trial": {
+"id": 1354,
+"day": 91
+},
+"i'm on it": {
+"id": 1355,
+"day": 91
+},
+"give me a minute": {
+"id": 1356,
+"day": 91
+},
+"does that make sense": {
+"id": 1357,
+"day": 91
+},
+"capability": {
+"id": 1358,
+"day": 92
+},
+"commitment": {
+"id": 1359,
+"day": 92
+},
+"compensation": {
+"id": 1360,
+"day": 92
+},
+"consensus": {
+"id": 1361,
+"day": 92
+},
+"convention": {
+"id": 1362,
+"day": 92
+},
+"correspondence": {
+"id": 1363,
+"day": 92
+},
+"courtesy": {
+"id": 1364,
+"day": 92
+},
+"coverage": {
+"id": 1365,
+"day": 92
+},
+"criteria": {
+"id": 1366,
+"day": 92
+},
+"smart factory": {
+"id": 1367,
+"day": 92
+},
+"sensor": {
+"id": 1368,
+"day": 92
+},
+"iot": {
+"id": 1369,
+"day": 92
+},
+"makes sense": {
+"id": 1370,
+"day": 92
+},
+"what's the plan": {
+"id": 1371,
+"day": 92
+},
+"let's get started": {
+"id": 1372,
+"day": 92
+},
+"deduct": {
+"id": 1373,
+"day": 93
+},
+"defective": {
+"id": 1374,
+"day": 93
+},
+"delegate": {
+"id": 1375,
+"day": 93
+},
+"deliberately": {
+"id": 1376,
+"day": 93
+},
+"diverse": {
+"id": 1377,
+"day": 93
+},
+"duration": {
+"id": 1378,
+"day": 93
+},
+"enclosed": {
+"id": 1379,
+"day": 93
+},
+"endorse": {
+"id": 1380,
+"day": 93
+},
+"enroll": {
+"id": 1381,
+"day": 93
+},
+"predictive maintenance": {
+"id": 1382,
+"day": 93
+},
+"generative ai": {
+"id": 1383,
+"day": 93
+},
+"prompt engineering": {
+"id": 1384,
+"day": 93
+},
+"to sum up": {
+"id": 1385,
+"day": 93
+},
+"any questions so far": {
+"id": 1386,
+"day": 93
+},
+"i'll send it over": {
+"id": 1387,
+"day": 93
+},
+"entitle": {
+"id": 1388,
+"day": 94
+},
+"expertise": {
+"id": 1389,
+"day": 94
+},
+"fluctuate": {
+"id": 1390,
+"day": 94
+},
+"formal": {
+"id": 1391,
+"day": 94
+},
+"gather": {
+"id": 1392,
+"day": 94
+},
+"hesitate": {
+"id": 1393,
+"day": 94
+},
+"incentive": {
+"id": 1394,
+"day": 94
+},
+"incorporate": {
+"id": 1395,
+"day": 94
+},
+"initiative": {
+"id": 1396,
+"day": 94
+},
+"cybersecurity": {
+"id": 1397,
+"day": 94
+},
+"data breach": {
+"id": 1398,
+"day": 94
+},
+"compliance check": {
+"id": 1399,
+"day": 94
+},
+"loop someone in": {
+"id": 1400,
+"day": 94
+},
+"reply all": {
+"id": 1401,
+"day": 94
+},
+"cc": {
+"id": 1402,
+"day": 94
+},
+"intend": {
+"id": 1403,
+"day": 95
+},
+"intermission": {
+"id": 1404,
+"day": 95
+},
+"itemize": {
+"id": 1405,
+"day": 95
+},
+"leading": {
+"id": 1406,
+"day": 95
+},
+"merchant": {
+"id": 1407,
+"day": 95
+},
+"nominate": {
+"id": 1408,
+"day": 95
+},
+"objective": {
+"id": 1409,
+"day": 95
+},
+"obligation": {
+"id": 1410,
+"day": 95
+},
+"patron": {
+"id": 1411,
+"day": 95
+},
+"tech support": {
+"id": 1412,
+"day": 95
+},
+"user guide": {
+"id": 1413,
+"day": 95
+},
+"faq": {
+"id": 1414,
+"day": 95
+},
+"subject line": {
+"id": 1415,
+"day": 95
+},
+"out of office": {
+"id": 1416,
+"day": 95
+},
+"calendar invite": {
+"id": 1417,
+"day": 95
+},
+"persuade": {
+"id": 1418,
+"day": 96
+},
+"premises": {
+"id": 1419,
+"day": 96
+},
+"punctually": {
+"id": 1420,
+"day": 96
+},
+"refreshments": {
+"id": 1421,
+"day": 96
+},
+"reimbursement": {
+"id": 1422,
+"day": 96
+},
+"remainder": {
+"id": 1423,
+"day": 96
+},
+"renowned": {
+"id": 1424,
+"day": 96
+},
+"respectively": {
+"id": 1425,
+"day": 96
+},
+"draw up a plan": {
+"id": 1426,
+"day": 96
+},
+"known issue": {
+"id": 1427,
+"day": 96
+},
+"hotfix": {
+"id": 1428,
+"day": 96
+},
+"maintenance window": {
+"id": 1429,
+"day": 96
+},
+"time zone": {
+"id": 1430,
+"day": 96
+},
+"are you free": {
+"id": 1431,
+"day": 96
+},
+"works for me": {
+"id": 1432,
+"day": 96
+},
+"seasonal": {
+"id": 1433,
+"day": 97
+},
+"statement": {
+"id": 1434,
+"day": 97
+},
+"subsidiary": {
+"id": 1435,
+"day": 97
+},
+"substantial": {
+"id": 1436,
+"day": 97
+},
+"tentative": {
+"id": 1437,
+"day": 97
+},
+"transition": {
+"id": 1438,
+"day": 97
+},
+"unanimous": {
+"id": 1439,
+"day": 97
+},
+"venture": {
+"id": 1440,
+"day": 97
+},
+"vicinity": {
+"id": 1441,
+"day": 97
+},
+"i'm afraid i can't": {
+"id": 1442,
+"day": 97
+},
+"can i ask a favor": {
+"id": 1443,
+"day": 97
+},
+"thanks in advance": {
+"id": 1444,
+"day": 97
+},
+"warrant": {
+"id": 1445,
+"day": 97
+},
+"workforce": {
+"id": 1446,
+"day": 97
+},
+"yield": {
+"id": 1447,
+"day": 97
+},
+"commence": {
+"id": 1448,
+"day": 98
+},
+"conclude": {
+"id": 1449,
+"day": 98
+},
+"conform": {
+"id": 1450,
+"day": 98
+},
+"dispose of": {
+"id": 1451,
+"day": 98
+},
+"excess": {
+"id": 1452,
+"day": 98
+},
+"frequent": {
+"id": 1453,
+"day": 98
+},
+"inquire": {
+"id": 1454,
+"day": 98
+},
+"lucrative": {
+"id": 1455,
+"day": 98
+},
+"mutual": {
+"id": 1456,
+"day": 98
+},
+"i appreciate it": {
+"id": 1457,
+"day": 98
+},
+"not a problem at all": {
+"id": 1458,
+"day": 98
+},
+"let's keep in touch": {
+"id": 1459,
+"day": 98
+},
+"neglect": {
+"id": 1460,
+"day": 98
+},
+"proceed": {
+"id": 1461,
+"day": 98
+},
+"proficient": {
+"id": 1462,
+"day": 98
+},
+"prohibit": {
+"id": 1463,
+"day": 99
+},
+"prompt": {
+"id": 1464,
+"day": 99
+},
+"quota": {
+"id": 1465,
+"day": 99
+},
+"rapid": {
+"id": 1466,
+"day": 99
+},
+"reluctant": {
+"id": 1467,
+"day": 99
+},
+"replenish": {
+"id": 1468,
+"day": 99
+},
+"scrutinize": {
+"id": 1469,
+"day": 99
+},
+"solicit": {
+"id": 1470,
+"day": 99
+},
+"surpass": {
+"id": 1471,
+"day": 99
+},
+"what's your opinion": {
+"id": 1472,
+"day": 99
+},
+"pros and cons": {
+"id": 1473,
+"day": 99
+},
+"on the bright side": {
+"id": 1474,
+"day": 99
+},
+"agenda item": {
+"id": 1475,
+"day": 99
+},
+"attendee": {
+"id": 1476,
+"day": 99
+},
+"board meeting": {
+"id": 1477,
+"day": 99
+},
+"chairperson": {
+"id": 1478,
+"day": 100
+},
+"keynote speech": {
+"id": 1479,
+"day": 100
+},
+"panel discussion": {
+"id": 1480,
+"day": 100
+},
+"handout": {
+"id": 1481,
+"day": 100
+},
+"name tag": {
+"id": 1482,
+"day": 100
+},
+"follow-up meeting": {
+"id": 1483,
+"day": 100
+},
+"quarterly report": {
+"id": 1484,
+"day": 100
+},
+"annual budget": {
+"id": 1485,
+"day": 100
+},
+"cost-effective": {
+"id": 1486,
+"day": 100
+},
+"it's up to you": {
+"id": 1487,
+"day": 100
+},
+"i'm not sure yet": {
+"id": 1488,
+"day": 100
+},
+"fingers crossed": {
+"id": 1489,
+"day": 100
+},
+"time-consuming": {
+"id": 1490,
+"day": 100
+},
+"user-generated": {
+"id": 1491,
+"day": 100
+},
+"customer service": {
+"id": 1492,
+"day": 100
+},
+"after-sales service": {
+"id": 1493,
+"day": 101
+},
+"on-site": {
+"id": 1494,
+"day": 101
+},
+"off-site": {
+"id": 1495,
+"day": 101
+},
+"workplace": {
+"id": 1496,
+"day": 101
+},
+"colleague feedback": {
+"id": 1497,
+"day": 101
+},
+"practice makes perfect": {
+"id": 1498,
+"day": 101
+},
+"step by step": {
+"id": 1499,
+"day": 101
+},
+"little by little": {
+"id": 1500,
+"day": 101
+},
+"never give up": {
+"id": 1501,
+"day": 101
+}
+}

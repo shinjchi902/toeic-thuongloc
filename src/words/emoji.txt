@@ -1,0 +1,908 @@
+# Emoji gợi hình cho kho từ gói 1 (word|emoji)
+agenda|📋
+attend|🙋
+schedule|🗓️
+postpone|⏸️
+deadline|⏰
+colleague|🧑‍🤝‍🧑
+department|🏢
+manager|👔
+employee|🧑‍💼
+hire|🤝
+applicant|📝
+position|🪑
+salary|💵
+promote|⬆️
+retire|👴
+resign|🚪
+benefit|🎁
+experience|🧗
+qualified|🎓
+requirement|📌
+training|🧑‍🏫
+supervisor|👀
+staff|👥
+contract|📜
+sign|✍️
+negotiate|🤝
+terms|📃
+agreement|🤝
+client|🧑‍💼
+customer|🛒
+supplier|🚚
+order|📦
+deliver|🚚
+shipment|🚢
+invoice|🧾
+payment|💳
+receipt|🧾
+refund|💸
+discount|🏷️
+purchase|🛍️
+budget|💼
+expense|💸
+cost|💲
+estimate|🤔
+quotation|💬
+profit|📈
+revenue|💰
+increase|📈
+decrease|📉
+annual|📆
+quarter|🗓️
+report|📑
+summary|📝
+review|🔍
+proposal|💡
+approve|✅
+reject|❌
+confirm|✔️
+cancel|🚫
+reserve|📅
+available|🟢
+appointment|📅
+conference|🎤
+presentation|📊
+participant|🙋
+announce|📢
+notice|📌
+inform|ℹ️
+memo|🗒️
+document|📄
+file|📁
+form|📝
+submit|📤
+complete|🏁
+due|⏳
+urgent|🚨
+priority|⭐
+task|✅
+responsible|🧑‍🔧
+assign|👉
+handle|🛠️
+travel|🧳
+business trip|💼
+flight|✈️
+depart|🛫
+arrive|🛬
+delay|⏳
+boarding pass|🎫
+luggage|🧳
+destination|📍
+itinerary|🗺️
+accommodation|🏨
+check in|🛎️
+fare|🎟️
+passenger|🧍
+round trip|🔁
+tour|🚌
+direction|🧭
+located|📍
+nearby|📍
+restaurant|🍽️
+menu|📜
+dish|🍲
+serve|🛎️
+catering|🍱
+banquet|🥂
+beverage|🥤
+recipe|📖
+ingredient|🥕
+factory|🏭
+manufacture|⚙️
+production|🏭
+equipment|🧰
+machine|⚙️
+assemble|🔧
+inspect|🔍
+quality|🏅
+defect|⚠️
+inventory|📦
+warehouse|🏬
+stock|📦
+material|🪵
+operate|🕹️
+maintenance|🔧
+repair|🛠️
+replace|🔄
+install|🪛
+safety|🦺
+regulation|📏
+procedure|🪜
+efficient|⚡
+capacity|🔋
+output|📤
+shift|🕒
+marketing|📣
+advertise|📢
+campaign|🎯
+launch|🚀
+brand|™️
+competitor|🥊
+market|🏪
+survey|📋
+feedback|💬
+demand|📈
+product|📦
+warranty|🛡️
+feature|✨
+sample|🧪
+promotion|🎉
+retail|🏪
+store|🏬
+item|🏷️
+price|💲
+affordable|👛
+expensive|💎
+bank|🏦
+account|👤
+deposit|🏦
+withdraw|🏧
+loan|💳
+balance|⚖️
+transaction|🔁
+financial|💹
+invest|🌱
+tax|🧾
+rent|🔑
+lease|📜
+tenant|🧑
+landlord|🏠
+property|🏘️
+renovate|🧱
+utility|💡
+facility|🏢
+construction|🏗️
+building|🏢
+entrance|🚪
+parking|🅿️
+neighborhood|🏘️
+appliance|🔌
+furniture|🛋️
+health|❤️
+clinic|🏥
+prescription|📝
+pharmacy|💊
+insurance|☂️
+symptom|🤒
+exercise|🏃
+weather|⛅
+forecast|🌦️
+event|🎪
+organize|🗂️
+venue|📍
+register|📝
+registration|🖊️
+ticket|🎟️
+exhibition|🖼️
+workshop|🛠️
+seminar|🎓
+speaker|🎤
+award|🏆
+celebrate|🎉
+anniversary|💍
+donate|🎁
+volunteer|🙌
+community|🏘️
+policy|📘
+permission|🔓
+allow|✅
+require|❗
+comply|☑️
+standard|📏
+effective|🎯
+temporary|⏱️
+permanent|🗿
+recently|🆕
+currently|⏺️
+immediately|⚡
+approximately|≈
+regularly|🔁
+frequently|🔂
+carefully|🧐
+quickly|🏃
+finally|🏁
+already|✔️
+still|⏳
+yet|❓
+however|↔️
+therefore|➡️
+although|🌧️
+unless|🚦
+instead|🔀
+despite|☔
+according to|📰
+due to|🔗
+in charge of|🧑‍✈️
+look forward to|🤩
+take place|📍
+set up|🔧
+fill out|📝
+turn in|📤
+run out of|🪫
+deal with|🤹
+carry out|🚀
+find out|🔎
+pick up|🚗
+drop off|🏫
+achieve|🏆
+goal|🥅
+target|🎯
+improve|📈
+develop|🌱
+expand|↔️
+reduce|📉
+maintain|🧰
+provide|🤲
+offer|🎁
+include|➕
+contain|🫙
+consider|🤔
+decide|⚖️
+choose|👆
+prefer|❤️
+recommend|👍
+suggest|💡
+explain|🧑‍🏫
+describe|🗣️
+mention|💬
+discuss|🗨️
+respond|↩️
+reply|📧
+contact|📞
+remind|🔔
+remain|🪑
+attach|📎
+forward|⏩
+update|🔄
+arrange|🗂️
+prepare|🧑‍🍳
+manage|🧑‍💼
+lead|🧭
+support|🤝
+solve|🧩
+check|☑️
+ensure|🔒
+reach|📞
+return|↩️
+borrow|🤲
+lend|🫴
+share|🔗
+join|➕
+leave|🌴
+access|🔑
+apply|📨
+accept|👌
+receive|📥
+request|🙏
+expect|🔮
+plan|🗺️
+continue|▶️
+reliable|🛡️
+accurate|🎯
+convenient|👌
+necessary|❗
+possible|🌈
+appropriate|👔
+additional|➕
+previous|⏮️
+following|⏭️
+recent|🆕
+current|⏺️
+entire|💯
+several|🔢
+various|🎨
+popular|🔥
+successful|🏆
+professional|👔
+flexible|🤸
+detailed|🔬
+specific|🎯
+complicated|🧶
+simple|✨
+eligible|✅
+bonus|🎁
+overtime|🌙
+full-time|🕘
+part-time|🕐
+headquarters|🏢
+branch|🏬
+corporation|🏙️
+firm|🏢
+merger|🔗
+partner|🤝
+investor|💼
+shareholder|📈
+board of directors|🏛️
+executive|👔
+strategy|♟️
+growth|🌱
+decline|📉
+industry|🏭
+economy|💹
+export|🚢
+import|📥
+customs|🛃
+logistics|🚚
+transport|🚛
+vehicle|🚗
+traffic|🚦
+commute|🛵
+public transportation|🚌
+route|🛣️
+office supplies|✏️
+photocopier|🖨️
+cabinet|🗄️
+drawer|🗃️
+desk|🪑
+lobby|🛋️
+reception|🛎️
+receptionist|💁
+visitor|🧳
+cafeteria|🍛
+break|☕
+lunch break|🍱
+weekday|📅
+weekend|🏖️
+holiday|🎊
+vacation|🏝️
+absent|🚫
+punctual|⏰
+on time|✅
+in advance|⏪
+as soon as|⚡
+on behalf of|🗣️
+regarding|📎
+throughout|🔁
+within|⏲️
+prior to|⏮️
+upon|📦
+whether|❓
+both|✌️
+either|☝️
+neither|🙅
+each|1️⃣
+every|🔁
+among|👥
+between|↔️
+during|⏳
+until|🔚
+by|📅
+beyond|🌌
+nearly|🔜
+directly|➡️
+promptly|⚡
+previously|⏮️
+temporarily|⏱️
+especially|⭐
+probably|🤷
+actually|💡
+easily|😌
+highly|⬆️
+significantly|📈
+gradually|🐢
+candidate|🧑‍💼
+recruit|📢
+personnel|👥
+evaluate|📏
+performance|🏃
+skill|🛠️
+ability|💪
+knowledge|🧠
+career|🛤️
+opportunity|🚪
+reference|📇
+résumé|📄
+interview|🗣️
+probation|🧪
+workload|🏋️
+deadline extension|⏳
+extend|↔️
+expire|⌛
+renew|🔄
+valid|✅
+signature|✍️
+copy|📄
+draft|📝
+revise|✏️
+edit|✂️
+publish|📰
+article|📰
+newsletter|📨
+headline|🗞️
+subscribe|🔔
+subscription|📃
+charge|🔌
+fee|💲
+bill|🧾
+afford|👛
+save|🐷
+spend|💸
+waste|🗑️
+damage|💥
+broken|💔
+replacement|🔁
+complaint|😠
+apologize|🙇
+inconvenience|😓
+satisfied|😊
+satisfaction|😄
+assistance|🤝
+assistant|🧑‍💻
+representative|🧑‍💼
+inquiry|❓
+detail|🔍
+information|ℹ️
+instructions|📘
+manual|📗
+directory|📒
+label|🏷️
+package|📦
+envelope|✉️
+courier|🛵
+express|⚡
+track|📍
+status|🚥
+progress|📶
+milestone|🏁
+result|📊
+effort|💪
+challenge|🧗
+opinion|💭
+decision|⚖️
+solution|💡
+option|🔢
+alternative|🔀
+rarely|🦄
+usually|🔁
+occasionally|🌤️
+shortly|⏳
+originally|🌱
+fully|💯
+widely|🌐
+newly|🆕
+relatively|⚖️
+separately|📦
+proud|🦚
+confident|😎
+familiar|🤝
+aware|👁️
+capable|💪
+busy|🐝
+crowded|👥
+spacious|🏞️
+comfortable|🛋️
+modern|🏙️
+outdated|🦖
+durable|🪨
+fragile|🥚
+heavy|🏋️
+huge|🐘
+minor|🐜
+major|🐋
+main|⭐
+local|📍
+international|🌍
+overseas|✈️
+domestic|🏠
+foreign|🗺️
+global|🌐
+private|🔒
+public|🏛️
+free of charge|🆓
+in stock|📦
+out of order|🚧
+under construction|🏗️
+in person|🧍
+at least|➕
+at the latest|⏰
+so far|📏
+for instance|👉
+in addition|➕
+as well as|➕
+in order to|🎯
+make sure|✅
+keep in mind|🧠
+get in touch|📞
+call off|🚫
+put off|⏸️
+look into|🔍
+go over|🔁
+hand out|📤
+figure out|🧩
+sign up|📝
+show up|🙋
+take over|🔄
+catch up|🏃
+back up|💾
+work on|🧑‍💻
+come up with|💡
+get along with|🤝
+deputy|🧑‍💼
+server|🖥️
+database|🗄️
+network|🌐
+software|💿
+hardware|🖥️
+application|📱
+user|👤
+password|🔑
+log in|🔓
+log out|🔒
+account lock|🔐
+permission level|🪜
+backup|💾
+restore|♻️
+upgrade|⬆️
+version|🔢
+bug|🐞
+error|❌
+fix|🔧
+troubleshoot|🩺
+issue|⚠️
+crash|💥
+freeze|🧊
+restart|🔁
+shut down|⏻
+connection|🔗
+wireless|📶
+cable|🔌
+router|📡
+firewall|🧱
+security|🛡️
+virus|🦠
+malware|👾
+phishing|🎣
+encrypt|🔐
+authentication|🪪
+access rights|🗝️
+folder|📁
+storage|💽
+cloud|☁️
+data|📊
+migrate|🦢
+deploy|🚀
+configure|⚙️
+setting|🎛️
+download|⬇️
+upload|⬆️
+device|📱
+laptop|💻
+monitor|🖥️
+printer|🖨️
+keyboard|⌨️
+screen|🖥️
+screenshot|📸
+helpdesk|🎧
+request access|🙏
+remote|🛰️
+downtime|⏹️
+outage|🔌
+query|🔎
+table|🧮
+column|🏛️
+record|🗃️
+field|🔲
+duplicate|👯
+export data|📤
+script|📜
+automate|🤖
+automatically|🤖
+code|👨‍💻
+developer|🧑‍💻
+programming|⌨️
+feature request|🙋
+requirement analysis|🔬
+test|🧪
+release|🚀
+patch|🩹
+compatible|🧩
+interface|🖼️
+user-friendly|😊
+function|⚙️
+module|🧱
+integrate|🔗
+synchronize|🔄
+license|📜
+vendor|🏪
+specification|📐
+performance issue|🐢
+slow|🐌
+speed|🏎️
+memory|🧠
+disk|💽
+log|📒
+schedule a task|⏲️
+alert|🚨
+notification|🔔
+email address|📧
+attachment|📎
+spam|🗑️
+contact list|📇
+calendar|📅
+spreadsheet|📊
+formula|🧮
+chart|📈
+dashboard|📟
+report generation|🖨️
+workflow|🔀
+approval process|✅
+digital|💾
+digital transformation|🔄
+paperless|🌿
+scan|📠
+barcode|🏷️
+online|🌐
+offline|📴
+website|🌐
+browser|🧭
+link|🔗
+click|🖱️
+select|☑️
+enter|⏎
+delete|🗑️
+recover|♻️
+default|🔘
+manually|✋
+tool|🔨
+system administrator|🧑‍🔧
+infrastructure|🏗️
+documentation|📚
+project|📁
+scope|🔭
+phase|🌓
+timeline|📅
+stakeholder|👥
+risk|🎲
+impact|💥
+root cause|🌳
+workaround|🔀
+step|👣
+resolve|✅
+escalate|⬆️
+investigate|🕵️
+identify|🔍
+analyze|🔬
+analysis|📊
+process|🔄
+improvement|📈
+efficiency|⚡
+productivity|🚀
+accuracy|🎯
+real-time|⏱️
+platform|🧱
+solution provider|🏢
+artificial intelligence|🤖
+machine learning|🧠
+chatbot|💬
+privacy|🕶️
+policy compliance|☑️
+audit|🔍
+incident|🚨
+recovery|🩹
+redundant|🔁
+uptime|🟢
+capacity planning|📐
+estimate time|⏱️
+priority level|🔺
+user training|🧑‍🏫
+go live|🎬
+rollback|⏪
+test environment|🧪
+production environment|🏭
+source code|📜
+repository|🗃️
+commit|💾
+review code|👀
+debug|🐛
+optimize|⚡
+index|📇
+stored procedure|📦
+timeout|⌛
+parameter|🔧
+input|⌨️
+validate|✔️
+template|📄
+convert|🔄
+compress|🗜️
+sensitive data|🔏
+access card|💳
+surveillance camera|📹
+introduce|👋
+background|🎒
+strength|💪
+weakness|🩹
+motivated|🔥
+passionate|❤️‍🔥
+hardworking|🐜
+detail-oriented|🔍
+team player|🤾
+independently|🧍
+responsibility|🎒
+accomplishment|🏅
+handle pressure|🧘
+prioritize|🔝
+adapt|🦎
+learn quickly|⚡
+salary expectation|💰
+notice period|📆
+long-term|🌳
+short-term|🌱
+grow|📈
+contribute|🤲
+value|💎
+reason|❔
+interested in|👀
+fit|🧩
+role|🎭
+involve|🔗
+work under pressure|⏱️
+deal with conflict|🕊️
+give an example|👉
+thank you for your time|🙏
+follow up|📬
+greet|👋
+nice to meet you|🤝
+how's it going|🙂
+small talk|☕
+by the way|💭
+could you|🙏
+would you mind|🤲
+I'm afraid|😬
+let me know|📲
+sounds good|👍
+I see|💡
+pardon|❓
+repeat|🔁
+slowly|🐢
+clarify|🔦
+understand|🧠
+agree|👍
+disagree|👎
+point|☝️
+idea|💡
+meeting minutes|🗒️
+action item|✅
+on track|🛤️
+behind schedule|🐌
+ahead of schedule|🐇
+update someone|📲
+keep someone posted|📮
+dear|✉️
+regards|🙂
+sincerely|✍️
+please find attached|📎
+as discussed|🗨️
+for your reference|📚
+at your earliest convenience|⏰
+feel free|😊
+appreciate|🙏
+grateful|💐
+sorry for the delay|🙇
+unfortunately|😞
+fortunately|🍀
+kindly|🙏
+receipt of|📥
+let me check|🔍
+get back to|↩️
+on the phone|📞
+hold on|✋
+put through|☎️
+leave a message|📝
+call back|📲
+speak up|📢
+video call|📹
+mute|🔇
+share my screen|🖥️
+can you hear me|👂
+you're breaking up|📶
+deadline is tight|⏰
+work from home|🏡
+day off|🏖️
+sick leave|🤒
+annual leave|🌴
+balance work and family|⚖️
+routine|🔁
+habit|🪴
+practice|🎯
+pronounce|🗣️
+fluent|🌊
+vocabulary|📖
+improve my English|📈
+native speaker|🗽
+accent|🎶
+mistake|❌
+nervous|😰
+relaxed|😌
+tired|🥱
+look after|👨‍👧
+spend time with|👨‍👩‍👧‍👦
+get used to|🙂
+used to|🕰️
+look for|🔎
+be good at|⭐
+be responsible for|🎒
+have experience in|🧰
+take responsibility|🫡
+make progress|📶
+on the other hand|🤚
+in my experience|🧓
+explain the problem|🗣️
+walk through|🚶
+in short|✂️
+to be honest|🙂
+as far as I know|🤔
+what do you think|💭
+I suggest that|💡
+how about|❓
+it depends|🤷
+make a decision|⚖️
+on the same page|📖
+brainstorm|🌩️
+present|📊
+slide|🖼️
+figure|🔢
+graph|📈
+compared to|⚖️
+rise|📈
+drop|📉
+steady|➖
+question and answer|🙋
+conclusion|🏁
+colleague from abroad|🌏
+culture|🎎
+respect|🙇
+polite|🎩
+honest|🤞
+patient|⏳
+friendly|😊
+helpful|🤗
+congratulations|🎉
+welcome aboard|🚢
+farewell|👋
+take care|💙
+have a nice weekend|🌞
+it's my pleasure|😊
+no problem|👌
+of course|✅
+I'm not sure|🤷
+right away|⚡
+in a minute|⏱️
+on my way|🚶
+running late|🏃
+reschedule|📆
+check with|🗣️
+in the meantime|⏳
+heads-up|📣
+touch base|📞
+team-building|🧗
+work-life balance|⚖️
+career goal|🎯
+job description|📄
+cover letter|✉️
+job offer|📨
+negotiate salary|💬
+gross salary|💰
+net salary|💵
+health check|🩺
+onboarding|🧭

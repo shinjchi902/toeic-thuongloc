@@ -3,10 +3,52 @@
 export const STEPS = [
   { id: "review", name: "Ôn trộn từ cũ", icon: "🔁", mins: 10, color: "blue" },
   { id: "new", name: "Học từ mới", icon: "🧁", mins: 15, color: "purple" },
-  { id: "write", name: "Viết câu – AI chấm", icon: "✍️", mins: 8, color: "orange" },
-  { id: "speak", name: "Đọc to câu mẫu", icon: "🎤", mins: 5, color: "green" },
-  { id: "quiz", name: "Kiểm tra nhanh", icon: "✅", mins: 5, color: "pink" },
+  { id: "write", name: "Ngữ cảnh", icon: "📰", mins: 8, color: "orange" },
+  { id: "speak", name: "Bật tiếng nói", icon: "🎤", mins: 6, color: "green" },
+  { id: "quiz", name: "Thử thách", icon: "🏆", mins: 5, color: "pink" },
 ];
+
+/* Các dạng bài xoay vòng theo ngày — mỗi ngày một tổ hợp khác nhau */
+export const MIX = {
+  write: {
+    dialogue: { name: "Hội thoại hôm nay", icon: "💬", sub: "Đọc – nghe hội thoại AI viết, trả lời 3 câu hỏi" },
+    write: { name: "Viết câu – AI chấm", icon: "✍️", sub: "Tự đặt câu đời thường, AI sửa lỗi" },
+    scramble: { name: "Xếp câu", icon: "🧩", sub: "Chạm các mảnh để ghép lại câu đúng" },
+    email: { name: "Email công sở", icon: "📧", sub: "Đọc email/thông báo kiểu TOEIC, trả lời câu hỏi" },
+    dictation: { name: "Nghe – chép chính tả", icon: "🎧", sub: "Nghe câu và gõ lại" },
+  },
+  speak: {
+    free: { name: "Nói tự do", icon: "🗣️", sub: "Trả lời câu hỏi bằng giọng nói, AI nhận xét" },
+    read: { name: "Đọc to câu mẫu", icon: "🎤", sub: "Đọc to, app chấm độ khớp" },
+    roleplay: { name: "Nhập vai hội thoại", icon: "🎭", sub: "Anh nói vai B, app đọc vai A" },
+  },
+  quiz: {
+    quiz: { name: "Kiểm tra nhanh", icon: "✅", sub: "10 câu nhiều dạng" },
+    match: { name: "Ghép cặp tốc độ", icon: "⚡", sub: "Ghép từ với nghĩa — đua với đồng hồ" },
+  },
+};
+const CYCLE = { write: ["dialogue", "write", "scramble", "email", "dictation"], speak: ["free", "read", "roleplay"], quiz: ["quiz", "match"] };
+export function dayMix(n) {
+  return { write: CYCLE.write[n % 5], speak: CYCLE.speak[n % 3], quiz: CYCLE.quiz[n % 2] };
+}
+export function stepInfo(step, day) {
+  const kind = day && day.plan && day.plan.mix && day.plan.mix[step.id];
+  const m = kind && MIX[step.id] && MIX[step.id][kind];
+  return m ? { ...step, name: m.name, icon: m.icon, sub: m.sub, kind } : { ...step, kind: null };
+}
+
+/* Bản đồ lộ trình: 7 chặng bánh, mỗi ô = 1 ngày học hoàn thành */
+export const STAGES = [
+  { n: 1, from: 1, to: 30, name: "Bánh quy giòn", icon: "🍪", level: "A2", desc: "Khởi động: làm quen nhịp học mỗi ngày" },
+  { n: 2, from: 31, to: 60, name: "Bánh bò", icon: "🍥", level: "A2", desc: "Vững nền: từ vựng công sở cơ bản" },
+  { n: 3, from: 61, to: 90, name: "Bánh su kem", icon: "🧁", level: "A2+", desc: "Tăng tốc: hội thoại & email" },
+  { n: 4, from: 91, to: 120, name: "Bánh flan", icon: "🍮", level: "B1 (~550)", desc: "Luyện Part 3–4, Part 5–6" },
+  { n: 5, from: 121, to: 150, name: "Tiramisu", icon: "☕", level: "B1", desc: "Luyện đề theo từng Part" },
+  { n: 6, from: 151, to: 180, name: "Bánh kem dâu", icon: "🍓", level: "B1+ (~600)", desc: "Đề full mỗi tuần" },
+  { n: 7, from: 181, to: 200, name: "Bánh cưới 3 tầng", icon: "🎂", level: "Đích 650+", desc: "Về đích & thi thật" },
+];
+export const TOTAL_DAYS = 200;
+export function stageOf(n) { return STAGES.find((s) => n >= s.from && n <= s.to) || STAGES[STAGES.length - 1]; }
 
 // khoảng cách ôn (ngày) theo cấp độ; cấp 1 = vừa học
 export const INTERVALS = [0, 1, 3, 7, 14, 30, 60, 120];
@@ -65,26 +107,31 @@ export function buildPlan(state, words, today, rnd = Math.random) {
   const due = dueIds(state, today);
   const review = shuffle(due.slice(0, REVIEW_CAP), rnd);
   const paused = due.length > BACKLOG_PAUSE;
-  const n = paused ? 0 : Number(state.settings.newPerDay) || 15;
+  const want = paused ? 0 : Number(state.settings.newPerDay) || 15;
   const newIds = [];
   for (const w of words) {
-    if (newIds.length >= n) break;
+    if (newIds.length >= want) break;
     if (!state.cards[w.id]) newIds.push(w.id);
   }
   const base = newIds.length ? newIds : review;
   const pick = shuffle(base, rnd);
+  const n = Object.keys(state.days).length; // chỉ số ngày để xoay vòng dạng bài
   return {
+    v: 2,
+    n,
+    mix: dayMix(n),
     review,
     newIds,
     paused,
     backlog: due.length,
-    writeIds: pick.slice(0, 5),
+    writeIds: pick.slice(0, 3),
     speakIds: shuffle(base, rnd).slice(0, 5),
   };
 }
 
 export function ensureDay(state, words, today, rnd) {
   let day = state.days[today];
+  if (day && day.plan && !day.plan.mix) day.plan.mix = dayMix(day.plan.n || 0); // kế hoạch cũ (bản 1)
   if (!day || !day.plan) {
     day = state.days[today] = { plan: buildPlan(state, words, today, rnd), steps: {}, progress: {}, done: false };
     if (!day.plan.review.length) day.steps.review = true; // không có gì để ôn
@@ -235,4 +282,40 @@ export function buildQuiz(words, byId, plan, state, rnd = Math.random) {
     const opts = shuffle([w, ...distract], rnd);
     return { id, type, options: opts.map((o) => o.id) };
   });
+}
+
+/* ---------------- tiện ích bài tập ---------------- */
+/** Chia câu thành mảnh để xếp (2 từ/mảnh nếu câu dài) */
+export function scrambleChunks(sentence, rnd = Math.random) {
+  const ws = sentence.replace(/\s+/g, " ").trim().split(" ");
+  const size = ws.length > 9 ? 2 : 1;
+  const chunks = [];
+  for (let i = 0; i < ws.length; i += size) chunks.push(ws.slice(i, i + size).join(" "));
+  let sh = shuffle(chunks, rnd), guard = 0;
+  while (sh.join(" ") === chunks.join(" ") && chunks.length > 1 && guard++ < 10) sh = shuffle(chunks, rnd);
+  return { chunks, shuffled: sh };
+}
+/** Chép chính tả: so sánh từng từ, trả về tỉ lệ đúng và đánh dấu */
+export function dictationScore(input, sentence) {
+  const r = sentenceMatch([input], sentence);
+  return r;
+}
+/** Xáo chữ cái của một từ (cho dạng "sắp xếp chữ") */
+export function scrambleLetters(word, rnd = Math.random) {
+  const letters = word.replace(/\s+/g, " ").split("");
+  let sh = shuffle(letters, rnd), g = 0;
+  while (sh.join("") === letters.join("") && letters.length > 2 && g++ < 10) sh = shuffle(letters, rnd);
+  return sh;
+}
+/** Bài "thông báo" dự phòng khi không có AI: ghép từ câu ví dụ */
+export function fallbackStory(words, byId, rnd = Math.random) {
+  const ws = words.map((id) => byId[id]).filter(Boolean).slice(0, 6);
+  const lines = ws.map((w, i) => ({ speaker: i % 2 ? "B" : "A", name: i % 2 ? "Lan" : "Tom", text: w.ex, vi: w.exvi }));
+  const qs = shuffle(ws, rnd).slice(0, 3).map((w) => {
+    const others = shuffle(words.map((id) => byId[id]).filter((x) => x && x.id !== w.id), rnd).slice(0, 3);
+    const opts = shuffle([w, ...others], rnd);
+    return { q: `In the conversation, what does “${w.w}” mean?`, options: opts.map((o) => o.vi), answer: opts.indexOf(w), explain: `“${w.w}” nghĩa là ${w.vi}.` };
+  });
+  return { title: "Những câu nói hôm nay", kind: "dialogue", topic: "offline", lines, questions: qs, offline: true,
+    speakPrompt: { q: `Talk about your work today. Try to use the word "${ws[0] ? ws[0].w : "work"}".`, vi: "Kể về công việc hôm nay của anh, cố dùng từ vừa học.", hint: "Bắt đầu bằng: Today I ..." } };
 }

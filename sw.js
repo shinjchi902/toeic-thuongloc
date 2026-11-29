@@ -1,5 +1,5 @@
 // Service worker: chạy offline + nhận thông báo đẩy
-const CACHE = "tl-v1";
+const CACHE = "tl-v2";
 const SHELL = ["./", "index.html", "css/styles.css", "js/app.js", "js/core.js", "data/words.json", "manifest.webmanifest", "icons/icon-192.png", "icons/icon-512.png", "icons/apple-touch-icon.png"];
 
 self.addEventListener("install", (e) => {

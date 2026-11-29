@@ -1,0 +1,105 @@
+operating system|/ˈɒpəreɪtɪŋ ˈsɪstəm/|n|hệ điều hành|We upgraded the operating system to Windows 11.|Chúng tôi đã nâng cấp hệ điều hành lên Windows 11.|💻
+driver|/ˈdraɪvə(r)/|n|trình điều khiển (driver); tài xế|Install the printer driver first.|Cài driver máy in trước.|🔩
+firmware|/ˈfɜːmweə(r)/|n|phần mềm điều khiển thiết bị|Update the router firmware regularly.|Cập nhật firmware của router thường xuyên.|📟
+peripheral|/pəˈrɪfərəl/|n|thiết bị ngoại vi|Mice and keyboards are peripherals.|Chuột và bàn phím là thiết bị ngoại vi.|🖱️
+port number|/pɔːt ˈnʌmbə(r)/|n|số cổng (mạng)|SQL Server uses port number 1433.|SQL Server dùng cổng số 1433.|🔢
+IP address|/ˌaɪ ˈpiː əˈdres/|n|địa chỉ IP|Each printer has a fixed IP address.|Mỗi máy in có một địa chỉ IP cố định.|🌐
+domain|/dəˈmeɪn/|n|tên miền; miền mạng|All PCs are joined to the company domain.|Tất cả máy tính đều tham gia miền của công ty.|🏷️
+bandwidth|/ˈbændwɪdθ/|n|băng thông|Video calls use a lot of bandwidth.|Gọi video tốn nhiều băng thông.|📶
+latency|/ˈleɪtənsi/|n|độ trễ|High latency makes the system feel slow.|Độ trễ cao khiến hệ thống có cảm giác chậm.|🐢
+switch|/swɪtʃ/|n,v|bộ chuyển mạch; chuyển đổi|We added a new network switch.|Chúng tôi đã thêm một bộ chuyển mạch mạng mới.|🔀
+access point|/ˈækses pɔɪnt/|n|điểm phát Wi-Fi|Install another access point in the warehouse.|Lắp thêm một điểm phát Wi-Fi trong kho.|📡
+VPN|/ˌviː piː ˈen/|n|mạng riêng ảo|Use the VPN when you work from home.|Dùng VPN khi làm việc tại nhà.|🔐
+proxy|/ˈprɒksi/|n|máy chủ trung gian|All traffic goes through a proxy server.|Mọi lưu lượng đi qua một máy chủ trung gian.|🚦
+certificate expiry|/səˈtɪfɪkət ɪkˈspaɪəri/|n|chứng chỉ hết hạn|The site is down because of certificate expiry.|Trang web bị lỗi do chứng chỉ hết hạn.|📛
+credentials|/krəˈdenʃlz/|n|thông tin đăng nhập|Never share your credentials with anyone.|Đừng bao giờ chia sẻ thông tin đăng nhập với ai.|🔑
+two-factor|/ˌtuː ˈfæktə(r)/|adj|hai lớp (xác thực)|Turn on two-factor login for email.|Bật đăng nhập hai lớp cho email.|📲
+vulnerability|/ˌvʌlnərəˈbɪləti/|n|lỗ hổng bảo mật|The patch fixes a serious vulnerability.|Bản vá sửa một lỗ hổng nghiêm trọng.|🕳️
+ransomware|/ˈrænsəmweə(r)/|n|mã độc tống tiền|Ransomware can lock all your files.|Mã độc tống tiền có thể khóa mọi tập tin của bạn.|💀
+antivirus|/ˈæntivaɪrəs/|n|phần mềm diệt vi-rút|Keep your antivirus up to date.|Luôn cập nhật phần mềm diệt vi-rút.|🛡️
+suspicious|/səˈspɪʃəs/|adj|đáng ngờ|Report any suspicious emails to IT.|Báo cho IT mọi email đáng ngờ.|🕵️
+block|/blɒk/|v|chặn|The firewall blocked the website.|Tường lửa đã chặn trang web.|⛔
+whitelist|/ˈwaɪtlɪst/|n,v|danh sách cho phép|Add the supplier's domain to the whitelist.|Thêm tên miền nhà cung cấp vào danh sách cho phép.|✅
+admin rights|/ˈædmɪn raɪts/|n|quyền quản trị|Users don't have admin rights on their PCs.|Người dùng không có quyền quản trị trên máy tính.|👑
+reset|/ˌriːˈset/|v,n|đặt lại|I reset his password this morning.|Sáng nay tôi đã đặt lại mật khẩu cho anh ấy.|🔄
+reboot|/ˌriːˈbuːt/|v|khởi động lại|The server will reboot at midnight.|Máy chủ sẽ khởi động lại lúc nửa đêm.|🔁
+hang|/hæŋ/|v|bị treo|The app hangs when I click Save.|Ứng dụng bị treo khi tôi bấm Lưu.|🧊
+unresponsive|/ˌʌnrɪˈspɒnsɪv/|adj|không phản hồi|The screen is unresponsive.|Màn hình không phản hồi.|😶
+compatible version|/kəmˈpætəbl ˈvɜːʃn/|n|phiên bản tương thích|Download a compatible version for Mac.|Tải phiên bản tương thích cho Mac.|🍏
+legacy system|/ˈleɡəsi ˈsɪstəm/|n|hệ thống cũ|We still use a legacy system for payroll.|Chúng tôi vẫn dùng hệ thống cũ để tính lương.|🦖
+scalable|/ˈskeɪləbl/|adj|có thể mở rộng|We need a scalable solution.|Chúng tôi cần một giải pháp có thể mở rộng.|📈
+open-source|/ˌəʊpən ˈsɔːs/|adj|mã nguồn mở|Many open-source tools are free.|Nhiều công cụ mã nguồn mở là miễn phí.|🔓
+framework|/ˈfreɪmwɜːk/|n|khung, nền tảng (phần mềm)|We built the app with a .NET framework.|Chúng tôi xây dựng ứng dụng bằng .NET.|🧱
+library|/ˈlaɪbrəri/|n|thư viện (mã)|This library reads Excel files.|Thư viện này đọc tập tin Excel.|📚
+API|/ˌeɪ piː ˈaɪ/|n|giao diện lập trình ứng dụng|The app sends data through an API.|Ứng dụng gửi dữ liệu qua API.|🔌
+endpoint|/ˈendpɔɪnt/|n|điểm cuối (API)|Call this endpoint to get the orders.|Gọi điểm cuối này để lấy danh sách đơn hàng.|📍
+request and response|/rɪˈkwest ənd rɪˈspɒns/|phr|yêu cầu và phản hồi|Log every request and response for debugging.|Ghi lại mọi yêu cầu và phản hồi để gỡ lỗi.|↩️
+JSON|/ˈdʒeɪsn/|n|định dạng dữ liệu JSON|The API returns data in JSON.|API trả dữ liệu dạng JSON.|🧾
+syntax|/ˈsɪntæks/|n|cú pháp|There is a syntax error on line 20.|Có lỗi cú pháp ở dòng 20.|❗
+variable|/ˈveəriəbl/|n|biến|Give each variable a clear name.|Đặt tên rõ ràng cho mỗi biến.|🔤
+loop|/luːp/|n|vòng lặp|The loop runs through every row.|Vòng lặp chạy qua từng dòng.|🔁
+condition|/kənˈdɪʃn/|n|điều kiện|Add a condition to skip empty rows.|Thêm điều kiện để bỏ qua dòng trống.|❓
+exception|/ɪkˈsepʃn/|n|ngoại lệ (lỗi)|The program threw an exception.|Chương trình phát sinh một ngoại lệ.|⚠️
+null|/nʌl/|adj,n|rỗng (giá trị null)|This field is null for old records.|Trường này rỗng với các bản ghi cũ.|∅
+inner join|/ˈɪnə dʒɔɪn/|n|phép nối trong (SQL)|An inner join returns only matching rows.|Phép nối trong chỉ trả về các dòng khớp nhau.|🔗
+filter|/ˈfɪltə(r)/|v,n|lọc; bộ lọc|Filter the report by department.|Lọc báo cáo theo phòng ban.|🔽
+sort|/sɔːt/|v|sắp xếp|Sort the list by date.|Sắp xếp danh sách theo ngày.|↕️
+aggregate|/ˈæɡrɪɡət/|v,adj|tổng hợp|The query aggregates sales by month.|Câu truy vấn tổng hợp doanh số theo tháng.|➕
+transaction log|/trænˈzækʃn lɒɡ/|n|nhật ký giao dịch|The transaction log is growing too fast.|Nhật ký giao dịch tăng quá nhanh.|📒
+deadlock|/ˈdedlɒk/|n|bế tắc (khóa chết)|Two processes caused a deadlock.|Hai tiến trình gây ra khóa chết.|🔒
+permission denied|/pəˈmɪʃn dɪˈnaɪd/|phr|từ chối quyền truy cập|I got a permission denied error.|Tôi bị lỗi từ chối quyền truy cập.|🚫
+connection string|/kəˈnekʃn strɪŋ/|n|chuỗi kết nối|Check the connection string in the config file.|Kiểm tra chuỗi kết nối trong tập tin cấu hình.|🧵
+config file|/ˈkɒnfɪɡ faɪl/|n|tập tin cấu hình|Change the server name in the config file.|Đổi tên máy chủ trong tập tin cấu hình.|⚙️
+environment variable|/ɪnˈvaɪrənmənt ˈveəriəbl/|n|biến môi trường|Store the API key in an environment variable.|Lưu API key trong biến môi trường.|🌿
+build|/bɪld/|v,n|biên dịch; bản dựng|The build failed because of a missing file.|Bản dựng bị lỗi vì thiếu tập tin.|🏗️
+compiler|/kəmˈpaɪlə(r)/|n|trình biên dịch|The compiler shows a warning on line 12.|Trình biên dịch báo cảnh báo ở dòng 12.|🛠️
+install package|/ɪnˈstɔːl ˈpækɪdʒ/|v|cài gói thư viện|Install the package with NuGet.|Cài gói thư viện bằng NuGet.|📦
+dependency|/dɪˈpendənsi/|n|phụ thuộc (thư viện)|Update the dependencies before release.|Cập nhật các thư viện phụ thuộc trước khi phát hành.|🕸️
+code branch|/kəʊd brɑːntʃ/|n|nhánh mã nguồn|Create a new code branch for this feature.|Tạo một nhánh mã nguồn mới cho tính năng này.|🌿
+merge|/mɜːdʒ/|v|hợp nhất|Merge your branch after the review.|Hợp nhất nhánh của anh sau khi xem xét.|🔀
+pull request|/ˈpʊl rɪkwest/|n|yêu cầu hợp nhất mã|Please review my pull request.|Vui lòng xem yêu cầu hợp nhất mã của tôi.|📥
+user story|/ˈjuːzə ˈstɔːri/|n|câu chuyện người dùng (yêu cầu)|Each user story describes one need.|Mỗi câu chuyện người dùng mô tả một nhu cầu.|📖
+sprint|/sprɪnt/|n|chu kỳ phát triển ngắn|We plan our work in two-week sprints.|Chúng tôi lập kế hoạch theo các chu kỳ hai tuần.|🏃
+backlog|/ˈbæklɒɡ/|n|danh sách việc tồn|The backlog has 40 open tickets.|Danh sách việc tồn có 40 phiếu chưa xử lý.|🗂️
+stand-up meeting|/ˈstænd ʌp ˈmiːtɪŋ/|n|họp đứng nhanh hằng ngày|Our stand-up meeting is at 8:30.|Họp nhanh hằng ngày của chúng tôi lúc 8 giờ 30.|🧍
+requirement change|/rɪˈkwaɪəmənt tʃeɪndʒ/|n|thay đổi yêu cầu|A requirement change delayed the project.|Một thay đổi yêu cầu đã làm chậm dự án.|🔄
+mockup|/ˈmɒkʌp/|n|bản phác giao diện|I showed the users a mockup of the new screen.|Tôi cho người dùng xem bản phác màn hình mới.|🖼️
+wireframe|/ˈwaɪəfreɪm/|n|khung giao diện|Start with a simple wireframe.|Bắt đầu với một khung giao diện đơn giản.|📐
+usability|/ˌjuːzəˈbɪləti/|n|tính dễ sử dụng|We tested the usability with ten workers.|Chúng tôi thử tính dễ dùng với mười công nhân.|👆
+responsive design|/rɪˈspɒnsɪv dɪˈzaɪn/|n|thiết kế đáp ứng (mọi màn hình)|Responsive design works on phones and PCs.|Thiết kế đáp ứng chạy được trên điện thoại và máy tính.|📱
+accessibility|/əkˌsesəˈbɪləti/|n|khả năng tiếp cận|Large buttons improve accessibility.|Nút lớn giúp dễ tiếp cận hơn.|♿
+data entry|/ˈdeɪtə ˈentri/|n|nhập liệu|Data entry takes two hours every day.|Việc nhập liệu mất hai giờ mỗi ngày.|⌨️
+data cleaning|/ˈdeɪtə ˈkliːnɪŋ/|n|làm sạch dữ liệu|Data cleaning removed 300 duplicate rows.|Làm sạch dữ liệu đã xóa 300 dòng trùng.|🧹
+pivot table|/ˈpɪvət ˈteɪbl/|n|bảng tổng hợp (pivot)|Use a pivot table to sum sales by region.|Dùng bảng pivot để cộng doanh số theo vùng.|📊
+macro|/ˈmækrəʊ/|n|macro (lệnh tự động)|I wrote a macro to format the report.|Tôi viết một macro để định dạng báo cáo.|🤖
+shortcut|/ˈʃɔːtkʌt/|n|phím tắt; lối tắt|Press Ctrl+S, the shortcut for Save.|Nhấn Ctrl+S, phím tắt để Lưu.|⌨️
+drag and drop|/ˌdræɡ ənd ˈdrɒp/|phr|kéo và thả|Drag and drop the files into the folder.|Kéo và thả các tập tin vào thư mục.|🖱️
+copy and paste|/ˌkɒpi ənd ˈpeɪst/|phr|sao chép và dán|Copy and paste the link into the browser.|Sao chép và dán liên kết vào trình duyệt.|📋
+tab|/tæb/|n|thẻ (trình duyệt, bảng tính)|Open the report in a new tab.|Mở báo cáo trong một thẻ mới.|🗂️
+pop-up|/ˈpɒp ʌp/|n|cửa sổ bật lên|A pop-up asks you to update.|Một cửa sổ bật lên yêu cầu anh cập nhật.|💬
+cache|/kæʃ/|n|bộ nhớ đệm|Clear the cache if the page looks old.|Xóa bộ nhớ đệm nếu trang trông cũ.|🗃️
+cookie|/ˈkʊki/|n|cookie (dữ liệu trình duyệt)|The website stores a cookie on your device.|Trang web lưu một cookie trên thiết bị của bạn.|🍪
+hosting|/ˈhəʊstɪŋ/|n|dịch vụ lưu trữ web|We use free hosting from GitHub Pages.|Chúng tôi dùng dịch vụ lưu trữ miễn phí của GitHub Pages.|🏠
+domain name|/dəˈmeɪn neɪm/|n|tên miền|We bought a domain name for the shop.|Chúng tôi đã mua một tên miền cho cửa hàng.|🌐
+SSL certificate|/ˌes es ˈel səˈtɪfɪkət/|n|chứng chỉ SSL|An SSL certificate makes the site secure.|Chứng chỉ SSL giúp trang web an toàn.|🔒
+traffic spike|/ˈtræfɪk spaɪk/|n|lượng truy cập tăng đột biến|The sale caused a traffic spike.|Đợt giảm giá gây ra lượng truy cập tăng đột biến.|📈
+load balancer|/ləʊd ˈbælənsə(r)/|n|bộ cân bằng tải|The load balancer spreads users across servers.|Bộ cân bằng tải phân chia người dùng cho các máy chủ.|⚖️
+virtual machine|/ˈvɜːtʃuəl məˈʃiːn/|n|máy ảo|We run the test server on a virtual machine.|Chúng tôi chạy máy chủ thử trên một máy ảo.|🖥️
+container image|/kənˈteɪnə ˈɪmɪdʒ/|n|ảnh container|Build a container image for the app.|Tạo ảnh container cho ứng dụng.|🐳
+subscription plan|/səbˈskrɪpʃn plæn/|n|gói thuê bao|Which subscription plan do we need?|Chúng ta cần gói thuê bao nào?|📃
+free trial|/ˌfriː ˈtraɪəl/|n|dùng thử miễn phí|The software has a 30-day free trial.|Phần mềm có 30 ngày dùng thử miễn phí.|🆓
+smart factory|/smɑːt ˈfæktri/|n|nhà máy thông minh|Sensors are the heart of a smart factory.|Cảm biến là trái tim của nhà máy thông minh.|🏭
+sensor|/ˈsensə(r)/|n|cảm biến|The sensor measures temperature every minute.|Cảm biến đo nhiệt độ mỗi phút.|🌡️
+IoT|/ˌaɪ əʊ ˈtiː/|n|Internet vạn vật|IoT devices send data from the machines.|Các thiết bị IoT gửi dữ liệu từ máy móc.|📡
+predictive maintenance|/prɪˈdɪktɪv ˈmeɪntənəns/|n|bảo trì dự đoán|Predictive maintenance reduces downtime.|Bảo trì dự đoán giảm thời gian ngừng máy.|🔮
+generative AI|/ˈdʒenərətɪv ˌeɪ ˈaɪ/|n|AI tạo sinh|Generative AI can write first drafts of emails.|AI tạo sinh có thể viết bản nháp email.|✨
+prompt engineering|/prɒmpt ˌendʒɪˈnɪərɪŋ/|n|kỹ thuật viết câu lệnh cho AI|Prompt engineering helps AI give better answers.|Kỹ thuật viết câu lệnh giúp AI trả lời tốt hơn.|🧑‍💻
+cybersecurity|/ˌsaɪbəsɪˈkjʊərəti/|n|an ninh mạng|Cybersecurity training is required every year.|Đào tạo an ninh mạng là bắt buộc hằng năm.|🛡️
+data breach|/ˈdeɪtə briːtʃ/|n|rò rỉ dữ liệu|A data breach can damage a company's name.|Rò rỉ dữ liệu có thể làm hỏng uy tín công ty.|💧
+compliance check|/kəmˈplaɪəns tʃek/|n|kiểm tra tuân thủ|The compliance check found two problems.|Đợt kiểm tra tuân thủ phát hiện hai vấn đề.|☑️
+tech support|/tek səˈpɔːt/|n|hỗ trợ kỹ thuật|Call tech support if the printer breaks.|Gọi hỗ trợ kỹ thuật nếu máy in hỏng.|🧑‍🔧
+user guide|/ˈjuːzə ɡaɪd/|n|hướng dẫn sử dụng|I wrote a user guide for the new app.|Tôi đã viết hướng dẫn sử dụng cho ứng dụng mới.|📘
+FAQ|/ˌef eɪ ˈkjuː/|n|câu hỏi thường gặp|Check the FAQ before you call us.|Xem mục câu hỏi thường gặp trước khi gọi chúng tôi.|❔
+known issue|/nəʊn ˈɪʃuː/|n|lỗi đã biết|This is a known issue; a fix is coming.|Đây là lỗi đã biết; bản sửa sắp có.|📌
+hotfix|/ˈhɒtfɪks/|n|bản sửa lỗi khẩn|We released a hotfix last night.|Chúng tôi đã phát hành bản sửa lỗi khẩn tối qua.|🩹
+maintenance window|/ˈmeɪntənəns ˈwɪndəʊ/|n|khung giờ bảo trì|The maintenance window is Sunday 10 p.m. to midnight.|Khung giờ bảo trì là 10 giờ tối Chủ nhật đến nửa đêm.|🕙

@@ -1,0 +1,94 @@
+# Gói 2 (ngày 62+). Cột 7 = emoji gợi hình
+accounting|/əˈkaʊntɪŋ/|n|kế toán|The accounting team closes the books every month.|Phòng kế toán khóa sổ mỗi tháng.|🧮
+audit report|/ˈɔːdɪt rɪˈpɔːt/|n|báo cáo kiểm toán|The audit report found no serious problems.|Báo cáo kiểm toán không phát hiện vấn đề nghiêm trọng.|📑
+asset|/ˈæset/|n|tài sản|Our machines are the company's biggest asset.|Máy móc là tài sản lớn nhất của công ty.|🏭
+liability|/ˌlaɪəˈbɪləti/|n|trách nhiệm pháp lý; nợ phải trả|The company has no liability for lost items.|Công ty không chịu trách nhiệm về đồ bị thất lạc.|⚖️
+debt|/det/|n|khoản nợ|They paid off their debt last year.|Họ đã trả hết nợ năm ngoái.|💳
+fund|/fʌnd/|n,v|quỹ; tài trợ|The project is funded by the government.|Dự án được chính phủ tài trợ.|💰
+grant|/ɡrɑːnt/|n,v|khoản trợ cấp; cấp cho|The school received a grant for new computers.|Trường nhận được khoản trợ cấp để mua máy tính mới.|🎁
+reimburse|/ˌriːɪmˈbɜːs/|v|hoàn trả (chi phí)|The company will reimburse your taxi fare.|Công ty sẽ hoàn lại tiền taxi cho anh.|🧾
+allowance|/əˈlaʊəns/|n|phụ cấp|We get a lunch allowance every month.|Chúng tôi nhận phụ cấp ăn trưa hằng tháng.|🍱
+payroll|/ˈpeɪrəʊl/|n|bảng lương|HR is preparing the payroll for this month.|Phòng nhân sự đang chuẩn bị bảng lương tháng này.|📋
+wage|/weɪdʒ/|n|tiền công|The minimum wage went up this year.|Lương tối thiểu đã tăng năm nay.|💵
+earnings|/ˈɜːnɪŋz/|n|thu nhập, lợi nhuận|The company reported higher earnings.|Công ty báo cáo lợi nhuận cao hơn.|📈
+forecast sales|/ˈfɔːkɑːst seɪlz/|v|dự báo doanh số|We forecast sales for the next quarter.|Chúng tôi dự báo doanh số cho quý tới.|🔮
+figure out costs|/ˈfɪɡər aʊt kɒsts/|v|tính toán chi phí|Let me figure out costs before we decide.|Để tôi tính chi phí trước khi chúng ta quyết định.|🧮
+spending|/ˈspendɪŋ/|n|chi tiêu|We need to cut spending on travel.|Chúng ta cần cắt giảm chi tiêu cho đi lại.|🛍️
+savings|/ˈseɪvɪŋz/|n|tiền tiết kiệm|We use our savings for the kids' school.|Chúng tôi dùng tiền tiết kiệm cho việc học của các con.|🐷
+interest rate|/ˈɪntrəst reɪt/|n|lãi suất|The bank lowered its interest rate.|Ngân hàng đã hạ lãi suất.|🏦
+currency|/ˈkʌrənsi/|n|tiền tệ|Which currency do you use in Japan?|Ở Nhật bạn dùng loại tiền nào?|💱
+exchange rate|/ɪksˈtʃeɪndʒ reɪt/|n|tỷ giá|The exchange rate changes every day.|Tỷ giá thay đổi mỗi ngày.|💱
+cash|/kæʃ/|n|tiền mặt|Do you accept cash?|Anh có nhận tiền mặt không?|💵
+credit card|/ˈkredɪt kɑːd/|n|thẻ tín dụng|You can pay by credit card.|Anh có thể trả bằng thẻ tín dụng.|💳
+installment|/ɪnˈstɔːlmənt/|n|khoản trả góp|We paid for the car in monthly installments.|Chúng tôi trả góp chiếc xe hằng tháng.|🗓️
+overdue|/ˌəʊvəˈdjuː/|adj|quá hạn|This invoice is two weeks overdue.|Hóa đơn này đã quá hạn hai tuần.|⏰
+outstanding|/aʊtˈstændɪŋ/|adj|xuất sắc; chưa thanh toán|Thank you for your outstanding work.|Cảm ơn công việc xuất sắc của anh.|🌟
+shortage|/ˈʃɔːtɪdʒ/|n|sự thiếu hụt|There is a shortage of skilled workers.|Đang thiếu hụt công nhân lành nghề.|📉
+surplus|/ˈsɜːpləs/|n|thặng dư, dư thừa|We have a surplus of steel this month.|Tháng này chúng tôi dư thép.|📦
+bulk|/bʌlk/|n|số lượng lớn|We buy paper in bulk to save money.|Chúng tôi mua giấy số lượng lớn để tiết kiệm.|📦
+wholesale|/ˈhəʊlseɪl/|adj,n|bán buôn|They sell at wholesale prices.|Họ bán theo giá sỉ.|🏬
+retailer|/ˈriːteɪlə(r)/|n|nhà bán lẻ|The retailer has 50 stores in Vietnam.|Nhà bán lẻ này có 50 cửa hàng ở Việt Nam.|🏪
+distributor|/dɪˈstrɪbjətə(r)/|n|nhà phân phối|We are looking for a distributor in the north.|Chúng tôi đang tìm nhà phân phối ở miền Bắc.|🚚
+manufacturer|/ˌmænjuˈfæktʃərə(r)/|n|nhà sản xuất|The manufacturer offers a three-year warranty.|Nhà sản xuất bảo hành ba năm.|🏭
+consumer|/kənˈsjuːmə(r)/|n|người tiêu dùng|Consumers want cheaper and greener products.|Người tiêu dùng muốn sản phẩm rẻ và xanh hơn.|🛒
+goods|/ɡʊdz/|n|hàng hóa|The goods will be shipped by sea.|Hàng hóa sẽ được vận chuyển bằng đường biển.|📦
+merchandise|/ˈmɜːtʃəndaɪs/|n|hàng hóa (để bán)|All merchandise is 20 percent off today.|Tất cả hàng hóa giảm 20 phần trăm hôm nay.|🏷️
+catalog|/ˈkætəlɒɡ/|n|ca-ta-lô, danh mục sản phẩm|Please send me your latest catalog.|Vui lòng gửi tôi danh mục sản phẩm mới nhất.|📖
+brochure|/ˈbrəʊʃə(r)/|n|tờ quảng cáo|Take a brochure at the front desk.|Hãy lấy một tờ quảng cáo ở quầy lễ tân.|📰
+coupon|/ˈkuːpɒn/|n|phiếu giảm giá|Use this coupon to get 10 percent off.|Dùng phiếu này để được giảm 10 phần trăm.|🎟️
+voucher|/ˈvaʊtʃə(r)/|n|phiếu quà tặng|Employees received a shopping voucher.|Nhân viên nhận được phiếu mua sắm.|🎫
+loyalty|/ˈlɔɪəlti/|n|lòng trung thành|We thank our customers for their loyalty.|Chúng tôi cảm ơn sự trung thành của khách hàng.|🤝
+advertisement|/ədˈvɜːtɪsmənt/|n|quảng cáo|I saw the job advertisement online.|Tôi thấy quảng cáo tuyển dụng trên mạng.|📢
+commercial|/kəˈmɜːʃl/|adj,n|thương mại; quảng cáo trên TV|This building is for commercial use.|Tòa nhà này dùng cho mục đích thương mại.|🏢
+target audience|/ˈtɑːɡɪt ˈɔːdiəns/|n|đối tượng khách hàng mục tiêu|Young parents are our target audience.|Các bậc cha mẹ trẻ là khách hàng mục tiêu của chúng tôi.|🎯
+trend|/trend/|n|xu hướng|Working from home is a growing trend.|Làm việc tại nhà là một xu hướng đang tăng.|📊
+sustainable|/səˈsteɪnəbl/|adj|bền vững|We use sustainable materials in our products.|Chúng tôi dùng vật liệu bền vững trong sản phẩm.|🌱
+environmentally friendly|/ɪnˌvaɪrənˌmentəli ˈfrendli/|adj|thân thiện với môi trường|The new factory is environmentally friendly.|Nhà máy mới thân thiện với môi trường.|♻️
+recycle|/ˌriːˈsaɪkl/|v|tái chế|Please recycle paper and plastic bottles.|Vui lòng tái chế giấy và chai nhựa.|♻️
+waste disposal|/weɪst dɪˈspəʊzl/|n|xử lý rác thải|The factory has strict rules on waste disposal.|Nhà máy có quy định nghiêm về xử lý rác thải.|🗑️
+energy|/ˈenədʒi/|n|năng lượng|LED lights use less energy.|Đèn LED dùng ít năng lượng hơn.|⚡
+electricity|/ɪˌlekˈtrɪsəti/|n|điện|The electricity was off for two hours.|Mất điện hai giờ.|🔌
+solar panel|/ˈsəʊlə ˈpænl/|n|tấm pin mặt trời|We installed solar panels on the factory roof.|Chúng tôi đã lắp pin mặt trời trên mái nhà máy.|☀️
+electric vehicle|/ɪˈlektrɪk ˈviːəkl/|n|xe điện|More people are buying electric vehicles.|Ngày càng nhiều người mua xe điện.|🚗
+emission|/iˈmɪʃn/|n|khí thải|The goal is to reduce carbon emissions.|Mục tiêu là giảm khí thải carbon.|🏭
+pollution|/pəˈluːʃn/|n|ô nhiễm|Air pollution is bad in big cities.|Ô nhiễm không khí rất tệ ở các thành phố lớn.|🌫️
+conserve|/kənˈsɜːv/|v|bảo tồn, tiết kiệm|Turn off the lights to conserve energy.|Tắt đèn để tiết kiệm năng lượng.|💡
+supply chain|/səˈplaɪ tʃeɪn/|n|chuỗi cung ứng|The storm disrupted our supply chain.|Cơn bão làm gián đoạn chuỗi cung ứng của chúng tôi.|⛓️
+disrupt|/dɪsˈrʌpt/|v|làm gián đoạn|Heavy rain disrupted the delivery schedule.|Mưa lớn làm gián đoạn lịch giao hàng.|🚧
+lead time|/ˈliːd taɪm/|n|thời gian chờ giao hàng|The lead time for these parts is six weeks.|Thời gian giao các linh kiện này là sáu tuần.|⏳
+freight|/freɪt/|n|hàng hóa vận chuyển; cước vận chuyển|Freight costs went up this year.|Cước vận chuyển đã tăng năm nay.|🚢
+container|/kənˈteɪnə(r)/|n|công-te-nơ|Two containers arrived at the port.|Hai công-te-nơ đã đến cảng.|📦
+port|/pɔːt/|n|cảng|The ship is waiting at the port.|Con tàu đang chờ ở cảng.|⚓
+cargo|/ˈkɑːɡəʊ/|n|hàng hóa (trên tàu, máy bay)|The cargo was loaded onto the plane.|Hàng hóa đã được chất lên máy bay.|✈️
+load|/ləʊd/|v,n|chất hàng; khối lượng|Workers load the truck every morning.|Công nhân chất hàng lên xe tải mỗi sáng.|🚛
+unload|/ʌnˈləʊd/|v|dỡ hàng|They unloaded the boxes in the warehouse.|Họ dỡ các thùng hàng trong kho.|📤
+forklift|/ˈfɔːklɪft/|n|xe nâng|Only trained staff can drive the forklift.|Chỉ nhân viên được đào tạo mới được lái xe nâng.|🚜
+pallet|/ˈpælət/|n|tấm kê hàng (pa-lét)|Put the boxes on a pallet.|Đặt các thùng hàng lên pa-lét.|🪵
+conveyor belt|/kənˈveɪə belt/|n|băng chuyền|Products move along the conveyor belt.|Sản phẩm di chuyển trên băng chuyền.|➡️
+assembly line|/əˈsembli laɪn/|n|dây chuyền lắp ráp|The assembly line runs 16 hours a day.|Dây chuyền lắp ráp chạy 16 giờ mỗi ngày.|🔧
+spare part|/speə pɑːt/|n|phụ tùng thay thế|We keep spare parts for every machine.|Chúng tôi giữ phụ tùng thay thế cho mọi máy.|⚙️
+tool box|/ˈtuːl bɒks/|n|hộp dụng cụ|The screwdriver is in the tool box.|Tua vít ở trong hộp dụng cụ.|🧰
+measure|/ˈmeʒə(r)/|v,n|đo; biện pháp|Please measure the length of this pipe.|Vui lòng đo chiều dài ống này.|📏
+weigh|/weɪ/|v|cân, nặng|How much does this package weigh?|Gói hàng này nặng bao nhiêu?|⚖️
+dimension|/daɪˈmenʃn/|n|kích thước|Check the dimensions on the drawing.|Kiểm tra kích thước trên bản vẽ.|📐
+drawing|/ˈdrɔːɪŋ/|n|bản vẽ|The engineer updated the technical drawing.|Kỹ sư đã cập nhật bản vẽ kỹ thuật.|📐
+precise|/prɪˈsaɪs/|adj|chính xác|This machine is very precise.|Chiếc máy này rất chính xác.|🎯
+tolerance|/ˈtɒlərəns/|n|dung sai|The tolerance is plus or minus 0.1 millimeters.|Dung sai là cộng trừ 0,1 mi-li-mét.|📏
+prototype|/ˈprəʊtətaɪp/|n|mẫu thử nghiệm|We built a prototype for the customer.|Chúng tôi đã làm mẫu thử cho khách hàng.|🧪
+mass production|/ˌmæs prəˈdʌkʃn/|n|sản xuất hàng loạt|Mass production will start in March.|Sản xuất hàng loạt sẽ bắt đầu vào tháng Ba.|🏭
+batch|/bætʃ/|n|lô (sản xuất)|This batch failed the quality check.|Lô hàng này không đạt kiểm tra chất lượng.|📦
+quality control|/ˈkwɒləti kənˈtrəʊl/|n|kiểm soát chất lượng|Quality control checks every batch.|Bộ phận kiểm soát chất lượng kiểm tra từng lô.|🔍
+inspection|/ɪnˈspekʃn/|n|sự kiểm tra|The safety inspection is on Monday.|Đợt kiểm tra an toàn diễn ra vào thứ Hai.|🔎
+certificate|/səˈtɪfɪkət/|n|chứng chỉ, giấy chứng nhận|Our factory has an ISO certificate.|Nhà máy chúng tôi có chứng chỉ ISO.|📜
+certified|/ˈsɜːtɪfaɪd/|adj|được chứng nhận|He is a certified electrician.|Anh ấy là thợ điện có chứng chỉ.|✅
+protective equipment|/prəˈtektɪv ɪˈkwɪpmənt/|n|đồ bảo hộ|Wear protective equipment in the workshop.|Mặc đồ bảo hộ trong xưởng.|🦺
+helmet|/ˈhelmɪt/|n|mũ bảo hộ|Everyone must wear a helmet on site.|Mọi người phải đội mũ bảo hộ tại công trường.|⛑️
+gloves|/ɡlʌvz/|n|găng tay|Put on gloves before you touch the chemicals.|Đeo găng tay trước khi chạm vào hóa chất.|🧤
+hazard|/ˈhæzəd/|n|mối nguy hiểm|Wet floors are a safety hazard.|Sàn ướt là một mối nguy về an toàn.|⚠️
+emergency exit|/iˈmɜːdʒənsi ˈeksɪt/|n|lối thoát hiểm|Keep the emergency exit clear.|Giữ lối thoát hiểm thông thoáng.|🚪
+fire drill|/ˈfaɪə drɪl/|n|diễn tập phòng cháy|We have a fire drill every six months.|Chúng tôi diễn tập phòng cháy sáu tháng một lần.|🔥
+evacuate|/ɪˈvækjueɪt/|v|sơ tán|All staff evacuated the building in five minutes.|Toàn bộ nhân viên đã sơ tán khỏi tòa nhà trong năm phút.|🏃
+injury|/ˈɪndʒəri/|n|chấn thương|There were no injuries in the accident.|Không có ai bị thương trong tai nạn.|🩹
+accident|/ˈæksɪdənt/|n|tai nạn|Report every accident to the supervisor.|Báo cáo mọi tai nạn cho người giám sát.|🚑
+first aid|/ˌfɜːst ˈeɪd/|n|sơ cứu|There is a first aid kit in every room.|Mỗi phòng đều có hộp sơ cứu.|🩺
+precaution|/prɪˈkɔːʃn/|n|biện pháp phòng ngừa|Take precautions when you use the cutter.|Hãy cẩn thận phòng ngừa khi dùng máy cắt.|🛡️

@@ -1,5 +1,12 @@
 # Hướng dẫn cài đặt — TOEIC Thương Lộc 🍰
 
+## 🆕 Cập nhật lên bản 2 (nếu anh đã cài bản 1)
+1. **GitHub:** giải nén zip → vào repo → **Add file → Upload files** → kéo **tất cả** file và **cả các thư mục** (`css`, `js`, `data`, `icons`, `src`, `worker`) vào → **Commit changes**. File trùng tên sẽ được ghi đè.
+2. **Cloudflare:** vào Worker `toeic-thuongloc` → **Edit code** → xóa hết, dán nội dung mới của `worker/worker.js` → **Deploy**. (KV, Secret, Cron giữ nguyên, không cần làm lại.)
+3. Trên iPhone: đóng hẳn app 🍰 rồi mở lại 1–2 lần để nhận bản mới.
+
+---
+
 Tổng thời gian cài đặt khoảng 30 phút, làm một lần là xong. Có 4 bước:
 
 | Bước | Làm gì | Ở đâu |
@@ -115,9 +122,21 @@ Mở địa chỉ Worker trên trình duyệt. Nếu thấy dòng `{"ok":true,"a
 | AI chấm báo lỗi | Kiểm tra lại `GEMINI_API_KEY`. Nếu lỗi tên model, đổi `GEMINI_MODEL` thành model mới nhất ghi trên trang Google AI Studio. Khi AI lỗi, app tự chuyển sang chấm offline: chỉ kiểm tra câu có đúng từ và đủ 5 từ, không kiểm tra ngữ pháp. |
 | Sửa web xong mà iPhone chưa thấy bản mới | Đóng hẳn app (vuốt lên trong trình đa nhiệm) rồi mở lại 1–2 lần. |
 
+## Bản 2 có gì mới
+- **Kho 1.500 từ (100 ngày)**, mỗi từ có emoji gợi hình; nút **🎬 Video thật** mở YouGlish để nghe người bản xứ nói từ đó trong video YouTube.
+- **Mỗi ngày một tổ hợp bài khác nhau** (lặp lại sau 30 ngày):
+  - Phần 3 xoay vòng: Hội thoại AI · Viết câu AI chấm · Xếp câu · Email công sở · Nghe – chép chính tả
+  - Phần 4 xoay vòng: Nói tự do (AI nhận xét) · Đọc to câu mẫu · Nhập vai hội thoại
+  - Phần 5 xoay vòng: Kiểm tra nhiều dạng · Ghép cặp tốc độ (có kỷ lục)
+  - Ôn trộn: mỗi thẻ một dạng (lật thẻ, gõ, nghe–gõ, chọn nghĩa, chọn từ, ghép chữ)
+- **Bản đồ kiểu Duolingo**: 7 chặng bánh 🍪→🎂, mỗi ô là 1 ngày học trọn vẹn, rương mỗi 7 ngày, cổng 🏆 cuối chặng.
+- **Góc bài hát 🍨** (không bắt buộc): nhúng YouTube, lặp A–B, tốc độ 0.75, ghi âm giọng mình để so.
+- Hội thoại AI được lưu tạm 3 ngày trên Worker nên không tốn lượt Gemini khi mở lại.
+
 ## Thêm từ vựng
-Kho hiện có **907 từ (61 ngày)**, gồm TOEIC, IT và giao tiếp công sở. Danh sách gốc nằm trong `src/words/*.txt`, mỗi dòng có dạng:
+Kho hiện có **1.500 từ (100 ngày)**, gồm TOEIC, IT và giao tiếp công sở. Danh sách gốc nằm trong `src/words/*.txt`, mỗi dòng có dạng:
 ```
-từ|/phiên âm/|loại từ|nghĩa tiếng Việt|câu ví dụ tiếng Anh|dịch câu ví dụ
+từ|/phiên âm/|loại từ|nghĩa tiếng Việt|câu ví dụ tiếng Anh|dịch câu ví dụ|emoji
 ```
+File `src/ids.lock.json` giữ nguyên số thứ tự của các từ cũ — **đừng xóa** file này, nếu không tiến độ học sẽ bị lệch.
 Sau khi thêm dòng mới, chạy `python3 src/build_words.py` để tạo lại `data/words.json`, rồi tải file đó lên GitHub. Hoặc nhờ Claude làm giúp.

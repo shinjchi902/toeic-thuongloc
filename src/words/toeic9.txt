@@ -1,0 +1,80 @@
+reservation|/ˌrezəˈveɪʃn/|n|sự đặt chỗ|I made a reservation for four people.|Tôi đã đặt chỗ cho bốn người.|📅
+book|/bʊk/|v|đặt (vé, phòng)|Please book a hotel near the airport.|Vui lòng đặt khách sạn gần sân bay.|🏨
+fully booked|/ˌfʊli ˈbʊkt/|adj|kín chỗ|The restaurant is fully booked tonight.|Nhà hàng tối nay đã kín chỗ.|🈵
+vacancy|/ˈveɪkənsi/|n|phòng trống; vị trí trống|We have a vacancy for an IT technician.|Chúng tôi có vị trí trống cho kỹ thuật viên IT.|🪑
+suite|/swiːt/|n|phòng hạng sang|The CEO stayed in a suite on the top floor.|Tổng giám đốc ở phòng hạng sang trên tầng cao nhất.|🛏️
+amenities|/əˈmiːnətiz/|n|tiện nghi|The hotel amenities include a pool and a gym.|Tiện nghi khách sạn gồm hồ bơi và phòng tập.|🏊
+complimentary|/ˌkɒmplɪˈmentri/|adj|miễn phí, tặng kèm|Breakfast is complimentary for all guests.|Bữa sáng miễn phí cho tất cả khách.|☕
+check out|/tʃek aʊt/|v|trả phòng|Guests must check out by noon.|Khách phải trả phòng trước 12 giờ trưa.|🧳
+front desk|/ˌfrʌnt ˈdesk/|n|quầy lễ tân|Leave your key at the front desk.|Để lại chìa khóa ở quầy lễ tân.|🛎️
+shuttle bus|/ˈʃʌtl bʌs/|n|xe đưa đón|A free shuttle bus runs to the airport.|Có xe đưa đón miễn phí ra sân bay.|🚌
+terminal|/ˈtɜːmɪnl/|n|nhà ga (sân bay)|International flights leave from Terminal 2.|Chuyến bay quốc tế cất cánh từ Nhà ga 2.|🛫
+gate|/ɡeɪt/|n|cổng|Boarding starts at Gate 15.|Việc lên máy bay bắt đầu ở Cổng 15.|🚪
+aisle seat|/ˈaɪl siːt/|n|ghế cạnh lối đi|I'd like an aisle seat, please.|Tôi muốn ghế cạnh lối đi.|💺
+window seat|/ˈwɪndəʊ siːt/|n|ghế cạnh cửa sổ|My son always wants a window seat.|Con trai tôi luôn muốn ngồi cạnh cửa sổ.|🪟
+carry-on|/ˈkæri ɒn/|n|hành lý xách tay|You can bring one carry-on bag.|Anh được mang một túi xách tay.|👜
+baggage claim|/ˈbæɡɪdʒ kleɪm/|n|khu nhận hành lý|Meet me at baggage claim.|Gặp tôi ở khu nhận hành lý.|🛄
+connecting flight|/kəˈnektɪŋ flaɪt/|n|chuyến bay nối chuyến|I missed my connecting flight in Bangkok.|Tôi lỡ chuyến bay nối chuyến ở Bangkok.|🔁
+layover|/ˈleɪəʊvə(r)/|n|thời gian quá cảnh|We have a three-hour layover in Seoul.|Chúng tôi quá cảnh ba tiếng ở Seoul.|⏱️
+passport|/ˈpɑːspɔːt/|n|hộ chiếu|Don't forget your passport.|Đừng quên hộ chiếu.|🛂
+visa|/ˈviːzə/|n|thị thực|You need a visa to visit that country.|Anh cần thị thực để đến nước đó.|🛂
+souvenir|/ˌsuːvəˈnɪə(r)/|n|quà lưu niệm|I bought souvenirs for my kids.|Tôi mua quà lưu niệm cho các con.|🎁
+sightseeing|/ˈsaɪtsiːɪŋ/|n|tham quan|We went sightseeing after the conference.|Chúng tôi đi tham quan sau hội nghị.|📸
+landmark|/ˈlændmɑːk/|n|địa danh nổi tiếng|The bridge is a famous landmark.|Cây cầu là một địa danh nổi tiếng.|🗼
+guided tour|/ˌɡaɪdɪd ˈtʊə(r)/|n|chuyến tham quan có hướng dẫn|There is a guided tour of the museum at ten.|Có chuyến tham quan bảo tàng có hướng dẫn lúc mười giờ.|🧭
+admission|/ədˈmɪʃn/|n|vé vào cửa; sự cho vào|Admission is free for children.|Trẻ em được vào cửa miễn phí.|🎟️
+museum|/mjuˈziːəm/|n|bảo tàng|The museum is closed on Mondays.|Bảo tàng đóng cửa vào thứ Hai.|🏛️
+gallery|/ˈɡæləri/|n|phòng trưng bày|The gallery shows local artists.|Phòng trưng bày giới thiệu nghệ sĩ địa phương.|🖼️
+performance hall|/pəˈfɔːməns hɔːl/|n|nhà hát, khán phòng|The concert is in the main performance hall.|Buổi hòa nhạc ở khán phòng chính.|🎭
+audience|/ˈɔːdiəns/|n|khán giả|The audience clapped for five minutes.|Khán giả vỗ tay suốt năm phút.|👏
+appetizer|/ˈæpɪtaɪzə(r)/|n|món khai vị|We ordered spring rolls as an appetizer.|Chúng tôi gọi chả giò làm món khai vị.|🥟
+dessert|/dɪˈzɜːt/|n|món tráng miệng|Would you like some dessert?|Anh có muốn ăn tráng miệng không?|🍰
+vegetarian|/ˌvedʒəˈteəriən/|adj,n|ăn chay|Do you have any vegetarian dishes?|Anh có món chay nào không?|🥗
+bill please|/bɪl pliːz/|phr|cho xin hóa đơn|Excuse me, could we have the bill, please?|Xin lỗi, cho chúng tôi xin hóa đơn được không?|🧾
+tip|/tɪp/|n,v|tiền boa; mẹo|Is the tip included in the bill?|Tiền boa đã tính trong hóa đơn chưa?|💁
+takeout|/ˈteɪkaʊt/|n|đồ mang đi|Let's order takeout for lunch.|Hãy đặt đồ mang đi cho bữa trưa.|🥡
+grocery|/ˈɡrəʊsəri/|n|tạp hóa, thực phẩm|I buy groceries on Saturday mornings.|Tôi mua thực phẩm vào sáng thứ Bảy.|🛒
+cashier|/kæˈʃɪə(r)/|n|thu ngân|Please pay at the cashier.|Vui lòng thanh toán tại quầy thu ngân.|🧑‍💼
+aisle|/aɪl/|n|lối đi (giữa các kệ)|Milk is in aisle five.|Sữa ở lối đi số năm.|🛒
+shelf|/ʃelf/|n|kệ, giá|Put the files on the top shelf.|Đặt các tập hồ sơ lên kệ trên cùng.|🗄️
+on sale|/ɒn seɪl/|phr|đang giảm giá|These shoes are on sale this week.|Đôi giày này đang giảm giá tuần này.|🏷️
+exchange|/ɪksˈtʃeɪndʒ/|v,n|đổi; sự trao đổi|Can I exchange this shirt for a bigger size?|Tôi có thể đổi áo này lấy cỡ lớn hơn không?|🔄
+out of stock|/aʊt əv stɒk/|phr|hết hàng|Sorry, that model is out of stock.|Xin lỗi, mẫu đó đã hết hàng.|🚫
+in stock soon|/ɪn stɒk suːn/|phr|sắp có hàng|The new phones will be in stock soon.|Điện thoại mới sắp có hàng.|📦
+online order|/ˈɒnlaɪn ˈɔːdə(r)/|n|đơn đặt hàng trực tuyến|Online orders are delivered within two days.|Đơn hàng trực tuyến được giao trong hai ngày.|🛍️
+delivery fee|/dɪˈlɪvəri fiː/|n|phí giao hàng|There is no delivery fee for orders over $50.|Không mất phí giao hàng cho đơn trên 50 đô.|🚚
+doctor's appointment|/ˈdɒktəz əˈpɔɪntmənt/|n|lịch hẹn khám bệnh|I have a doctor's appointment at 4 p.m.|Tôi có lịch khám bệnh lúc 4 giờ chiều.|🩺
+dentist|/ˈdentɪst/|n|nha sĩ|I took my daughter to the dentist.|Tôi đưa con gái đi nha sĩ.|🦷
+medicine|/ˈmedsn/|n|thuốc|Take this medicine twice a day.|Uống thuốc này hai lần mỗi ngày.|💊
+recover from|/rɪˈkʌvə frəm/|phr|hồi phục sau|He is recovering from a cold.|Anh ấy đang hồi phục sau cơn cảm lạnh.|🤧
+fitness center|/ˈfɪtnəs ˈsentə(r)/|n|trung tâm thể dục|The office has a small fitness center.|Văn phòng có một phòng tập nhỏ.|🏋️
+membership|/ˈmembəʃɪp/|n|tư cách thành viên|My gym membership expires next month.|Thẻ thành viên phòng tập của tôi hết hạn tháng sau.|🪪
+apartment|/əˈpɑːtmənt/|n|căn hộ|We live in a two-bedroom apartment.|Chúng tôi sống trong một căn hộ hai phòng ngủ.|🏢
+real estate|/ˈrɪəl ɪsteɪt/|n|bất động sản|Real estate prices are very high in the city.|Giá bất động sản trong thành phố rất cao.|🏘️
+mortgage|/ˈmɔːɡɪdʒ/|n|khoản vay thế chấp|They pay the mortgage every month.|Họ trả khoản vay mua nhà hằng tháng.|🏠
+move in|/muːv ɪn/|phr|dọn vào ở|We moved in last weekend.|Chúng tôi dọn vào ở cuối tuần trước.|📦
+relocate|/ˌriːləʊˈkeɪt/|v|di dời, chuyển địa điểm|The company relocated its office to Thu Duc.|Công ty đã chuyển văn phòng về Thủ Đức.|🚚
+office space|/ˈɒfɪs speɪs/|n|diện tích văn phòng|We need more office space next year.|Năm sau chúng tôi cần thêm diện tích văn phòng.|🏢
+plumber|/ˈplʌmə(r)/|n|thợ sửa ống nước|Call a plumber; the sink is leaking.|Gọi thợ sửa ống nước đi; bồn rửa bị rò.|🔧
+electrician|/ɪˌlekˈtrɪʃn/|n|thợ điện|An electrician is fixing the lights.|Một thợ điện đang sửa đèn.|💡
+leak|/liːk/|v,n|rò rỉ|There is a leak in the roof.|Mái nhà bị dột.|💧
+janitor|/ˈdʒænɪtə(r)/|n|nhân viên vệ sinh, bảo trì tòa nhà|The janitor cleans the office every evening.|Nhân viên vệ sinh dọn văn phòng mỗi tối.|🧹
+security guard|/sɪˈkjʊərəti ɡɑːd/|n|bảo vệ|Show your badge to the security guard.|Xuất trình thẻ cho bảo vệ.|💂
+badge|/bædʒ/|n|thẻ đeo, phù hiệu|I forgot my badge at home.|Tôi quên thẻ ở nhà.|🪪
+elevator|/ˈelɪveɪtə(r)/|n|thang máy|Take the elevator to the fifth floor.|Đi thang máy lên tầng năm.|🛗
+stairs|/steəz/|n|cầu thang|I take the stairs for exercise.|Tôi đi cầu thang bộ để tập thể dục.|🪜
+hallway|/ˈhɔːlweɪ/|n|hành lang|The printer is at the end of the hallway.|Máy in ở cuối hành lang.|🚶
+meeting room|/ˈmiːtɪŋ ruːm/|n|phòng họp|The meeting room is booked all afternoon.|Phòng họp đã được đặt cả buổi chiều.|🪑
+projector|/prəˈdʒektə(r)/|n|máy chiếu|The projector isn't working.|Máy chiếu không hoạt động.|📽️
+whiteboard|/ˈwaɪtbɔːd/|n|bảng trắng|He drew the network diagram on the whiteboard.|Anh ấy vẽ sơ đồ mạng lên bảng trắng.|📋
+stapler|/ˈsteɪplə(r)/|n|cái dập ghim|Can I use your stapler?|Tôi dùng cái dập ghim của anh được không?|📎
+binder|/ˈbaɪndə(r)/|n|bìa còng (đựng tài liệu)|Keep the contracts in a blue binder.|Lưu các hợp đồng trong bìa còng màu xanh.|📒
+ink cartridge|/ɪŋk ˈkɑːtrɪdʒ/|n|hộp mực|We need a new ink cartridge.|Chúng ta cần một hộp mực mới.|🖨️
+paperwork|/ˈpeɪpəwɜːk/|n|giấy tờ|I spend too much time on paperwork.|Tôi tốn quá nhiều thời gian cho giấy tờ.|📄
+filing|/ˈfaɪlɪŋ/|n|việc lưu trữ hồ sơ|She is in charge of filing and scanning.|Cô ấy phụ trách lưu trữ và quét tài liệu.|🗂️
+memo board|/ˈmeməʊ bɔːd/|n|bảng thông báo|Check the memo board for news.|Xem bảng thông báo để biết tin mới.|📌
+bulletin|/ˈbʊlətɪn/|n|bản tin, thông báo|The weekly bulletin is sent by email.|Bản tin hằng tuần được gửi qua email.|📰
+press release|/ˈpres rɪliːs/|n|thông cáo báo chí|The company issued a press release this morning.|Công ty đã ra thông cáo báo chí sáng nay.|🗞️
+spokesperson|/ˈspəʊkspɜːsn/|n|người phát ngôn|A spokesperson answered questions from reporters.|Một người phát ngôn đã trả lời câu hỏi của phóng viên.|🎤
+reporter|/rɪˈpɔːtə(r)/|n|phóng viên|A reporter visited our factory.|Một phóng viên đã đến thăm nhà máy của chúng tôi.|📝
+interview a candidate|/ˈɪntəvjuː ə ˈkændɪdət/|v|phỏng vấn ứng viên|We will interview a candidate at 3 p.m.|Chúng tôi sẽ phỏng vấn một ứng viên lúc 3 giờ chiều.|🗣️
