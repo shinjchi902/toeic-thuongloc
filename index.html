@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>TOEIC Thương Lộc — Mỗi ngày một miếng bánh</title>
+  <meta name="description" content="Học từ vựng TOEIC mỗi ngày: flashcard, ôn cách quãng, viết câu, đọc to." />
+  <meta name="theme-color" content="#f4ede1" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+  <meta name="apple-mobile-web-app-title" content="Miếng Bánh" />
+  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="icons/icon-192.png" />
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar" aria-label="Điều hướng">
+      <a class="brand" href="#/">
+        <span class="brand-logo" aria-hidden="true"></span>
+        <span class="brand-text"><b>Thương Lộc</b><small>TOEIC · mỗi ngày một miếng</small></span>
+      </a>
+      <nav class="nav">
+        <a href="#/" data-nav="home"><span class="ni ni-home">🏠</span>Trang chủ</a>
+        <a href="#/words" data-nav="words"><span class="ni ni-words">📚</span>Từ của tôi</a>
+        <a href="#/roadmap" data-nav="roadmap"><span class="ni ni-road">🗺️</span>Lộ trình</a>
+        <a href="#/settings" data-nav="settings"><span class="ni ni-set">⚙️</span>Cài đặt</a>
+      </nav>
+      <div class="side-user" id="sideUser"></div>
+    </aside>
+
+    <main class="main" id="view" tabindex="-1"></main>
+
+    <nav class="tabbar" aria-label="Điều hướng nhanh">
+      <a href="#/" data-nav="home"><span>🏠</span>Hôm nay</a>
+      <a href="#/words" data-nav="words"><span>📚</span>Từ</a>
+      <a href="#/roadmap" data-nav="roadmap"><span>🗺️</span>Lộ trình</a>
+      <a href="#/settings" data-nav="settings"><span>⚙️</span>Cài đặt</a>
+    </nav>
+  </div>
+
+  <div class="study" id="study" hidden></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
